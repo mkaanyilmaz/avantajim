@@ -4,7 +4,9 @@ Akış: alışverişle ilgisizleri ele -> bankaya özgü kurallarla mağaza, kar
 kaynak metinle karşılaştır -> data/site/ klasörüne yaz.
 Kuralın okuyamadığı kampanya yayınlanmaz, data/browser/report.json dosyasında gerekçesiyle listelenir.
 
-Kullanım: python tools/structure_browser.py [--verbose]
+Her çalışma yalnızca topladığı kaynakları yeniler, ötekilerin yayındaki kayıtlarını korur.
+
+Kullanım: python tools/structure_browser.py [--verbose] [--sources paraf,allianz] [--out KLASÖR] [--force]
 """
 import argparse
 import hashlib
@@ -17,7 +19,7 @@ from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from import_browser_scan import MONTHS, find_dates, iso, lower  # noqa: E402
+from import_browser_scan import MIN_RATIO, MONTHS, find_dates, iso, lower  # noqa: E402
 
 if __name__ == "__main__":  # rules_banks bu modülü adıyla yükler; iki kopya oluşmasın
     sys.modules["structure_browser"] = sys.modules["__main__"]
@@ -29,6 +31,8 @@ PILOT = ROOT / "data/pilot"
 OUT = ROOT / "data/site"
 BANK = {"paraf": "Halkbank", "kuveytturk": "Kuveyt Türk", "denizbank": "DenizBank", "allianz": "Allianz 365",
         "garanti": "Garanti BBVA", "akbank": "Akbank", "axess": "Akbank", "teb": "TEB"}
+HOSTS = {"paraf.com.tr": "paraf", "kuveytturk.com.tr": "kuveytturk", "denizbank.com": "denizbank", "allianz.com.tr": "allianz",
+         "bonus.com.tr": "garanti", "akbank.com": "akbank", "axess.com.tr": "axess", "teb.com.tr": "teb"}
 
 CARDS = {
     "paraf": ("Halkbank", "Paraf"), "paraf-premium": ("Halkbank", "Paraf Premium"), "paraf-platinum": ("Halkbank", "Paraf Platinum, Parafly Platinum"),
@@ -259,7 +263,7 @@ def record(url, c, kind, tiers, *, merchants=(), categories=(), all_merchants=Fa
         "eligibility": {"any_card": list(cards), "networks": list(networks), "any_membership": list(members)},
         "payment_method": pay,
         "participation": {"required": bool(join or code), "channel": join, "sms": list(sms) if sms else None, "code": code, "paid_for": paid_for},
-        "starts_on": start, "ends_on": end, "sources": [{"id": url.rstrip("/").split("/")[-1].removesuffix(".html"), "url": url, "seen_at": c["last_seen"]}],
+        "starts_on": start, "ends_on": end, "sources": [{"id": url.rstrip("/").split("/")[-1].removesuffix(".html"), "url": url, "seen_at": c["last_seen"][:10]}],
         "notes": notes, "review": {"status": "needs_review" if issues else "ready", "issues": list(issues)},
     }
 
@@ -688,7 +692,7 @@ def structure(items, merchants, today):
             r["title"] = r["title"] or make_title(r, b.merchants)
             r.pop("label"), r.pop("derived", None)
             records.append(r)
-    return merge_troy(records), b.merchants, report
+    return records, b.merchants, report
 
 
 def merge_troy(records):
@@ -720,26 +724,76 @@ def dump(path, value):
     os.replace(tmp, path)
 
 
+def source_of(url):
+    host = url.split("/")[2].removeprefix("www.")
+    return next(src for part, src in HOSTS.items() if host.endswith(part))
+
+
+def combine(previous, records, unread, own, today, force=False):
+    """Yeni kayıtları yayındakilerle birleştirir; (kampanyalar, okunamayanlar, yenilenen kaynaklar, uyarılar) döndürür.
+
+    GitHub ile bu bilgisayar farklı kaynakları toplar: bu çalışmada okunmayan kaynağın yayındaki kayıtları korunur.
+    Kampanyası birden azalan kaynak da yenilenmez; sayfa yapısı değişmiş ya da tarama yarım kalmış olabilir.
+    """
+    alive = [r for r in previous["campaigns"] if not r["ends_on"] or r["ends_on"] >= today]
+    before = Counter(src for r in alive for src in {source_of(s["url"]) for s in r["sources"]})
+    after = Counter(src for r in records for src in {source_of(s["url"]) for s in r["sources"]})
+    warnings, fresh = [], set(own)
+    for src in sorted(own):
+        if not force and before[src] >= 5 and after[src] < MIN_RATIO * before[src]:
+            fresh.discard(src)
+            warnings.append(f"{src}: {before[src]} kampanyadan {after[src]} kampanyaya düştü; yayındaki kayıtları korundu")
+
+    def only(rows, keep):
+        for r in rows:
+            sources = [s for s in r["sources"] if keep(source_of(s["url"]))]
+            if sources:
+                yield {**r, "bank": BANK[source_of(sources[0]["url"])], "sources": sources}
+
+    merged = [*only(alive, lambda src: src not in fresh), *only(records, lambda src: src in fresh)]
+    order = list(BANK)
+    merged.sort(key=lambda r: order.index(source_of(r["sources"][0]["url"])))
+    left = [{"title": x["title"], "url": x["url"]} for x in previous.get("unread", []) if source_of(x["url"]) not in fresh]
+    left += [{"title": x["title"], "url": x["url"]} for x in unread if x["source"] in fresh]
+    return merge_troy(merged), left, fresh, warnings
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     args = argparse.ArgumentParser()
     args.add_argument("--verbose", action="store_true")
+    args.add_argument("--sources", default="", help="yalnızca bu kaynakları yenile, ör. paraf,allianz")
+    args.add_argument("--out", type=Path, default=OUT)
+    args.add_argument("--force", action="store_true", help="kampanya sayısı çok düşse de yenile")
     args = args.parse_args()
     items = load(STORE)["campaigns"] if STORE.exists() else {}
+    if args.sources:
+        items = {u: c for u, c in items.items() if c["source"] in args.sources.split(",")}
+    if not items:
+        print("Toplanmış kampanya yok; site verisi değişmedi.")
+        return
     base = {m["id"]: (m["name"], m["category"]) for m in load(PILOT / "merchants.json")}
-    as_of = max(c["last_seen"][:10] for c in items.values())
-    records, merchants, report = structure(items, base, as_of)
-    campaigns = records
-    ids = Counter(c["id"] for c in campaigns)
-    if max(ids.values()) > 1:
+    today = max(c["last_seen"][:10] for c in items.values())
+    built, merchants, report = structure(items, base, today)
+    old = args.out / "campaigns.json"
+    previous = load(old) if old.exists() else {"campaigns": []}
+    records, unread, fresh, warnings = combine(previous, built, report["unread"], {c["source"] for c in items.values()}, today, args.force)
+    ids = Counter(c["id"] for c in records)
+    if max(ids.values(), default=0) > 1:
         sys.exit(f"Tekrarlanan kimlik: {[k for k, n in ids.items() if n > 1]}")
-    used = {m for c in campaigns for m in c["scope"]["merchants"]}
-    dump(OUT / "campaigns.json", {"as_of": as_of, "currency": "TRY", "campaigns": campaigns,
-                                  "unread": [{k: x[k] for k in ("title", "url")} for x in report["unread"]]})
-    dump(OUT / "merchants.json", [{"id": k, "name": n, "category": g} for k, (n, g) in merchants.items() if k in used])
-    dump(OUT / "cards.json", [{"id": k, "bank": x, "name": n} for k, (x, n) in CARDS.items()])
-    dump(OUT / "memberships.json", [{"id": k, "name": n} for k, n in MEMBERSHIPS.items()])
+    seen_on = {src: previous.get("updated", {}).get(src, previous.get("as_of")) for src in BANK if src not in fresh}
+    seen_on |= {src: max(c["last_seen"][:10] for c in items.values() if c["source"] == src) for src in fresh}
+    seen_on = {src: seen_on[src] for src in BANK if seen_on.get(src)}
+    if (args.out / "merchants.json").exists():  # korunan kayıtların mağaza adları
+        merchants = {**{m["id"]: (m["name"], m["category"]) for m in load(args.out / "merchants.json")}, **merchants}
+    used = {m for c in records for m in c["scope"]["merchants"]}
+    dump(args.out / "campaigns.json", {"as_of": max(seen_on.values()), "updated": seen_on, "currency": "TRY", "campaigns": records, "unread": unread})
+    dump(args.out / "merchants.json", [{"id": k, "name": n, "category": g} for k, (n, g) in sorted(merchants.items()) if k in used])
+    dump(args.out / "cards.json", [{"id": k, "bank": x, "name": n} for k, (x, n) in CARDS.items()])
+    dump(args.out / "memberships.json", [{"id": k, "name": n} for k, n in MEMBERSHIPS.items()])
     dump(REPORT, report)
+    for w in warnings:
+        print(("::warning::" if os.environ.get("GITHUB_ACTIONS") else "Uyarı: ") + w)
     if args.verbose:
         for r in records:
             b, e = r["benefit"], r["eligibility"]
@@ -751,7 +805,7 @@ def main():
             print("\n==", kind)
             for x in report[kind]:
                 print(x["source"], "|", x["title"][:80], "|", x["url"].split("/")[-1][:60], "|", x["reason"])
-    print(f"{len(records)} kampanya yapılandırıldı {dict(Counter(r['bank'] for r in records))}; elenen {len(report['skipped'])}, okunamayan {len(report['unread'])}. Sitede toplam {len(campaigns)}.")
+    print(f"{len(built)} kampanya yapılandırıldı {dict(Counter(r['bank'] for r in built))}; elenen {len(report['skipped'])}, okunamayan {len(report['unread'])}. Sitede toplam {len(records)}.")
 
 
 import rules_banks  # noqa: E402  (bu dosyadaki yardımcıları kullanır)

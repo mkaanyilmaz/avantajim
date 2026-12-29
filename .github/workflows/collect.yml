@@ -1,0 +1,86 @@
+name: Kampanyaları topla
+
+# Garanti, Akbank, Axess ve TEB'i okur, site verisini yeniler ve siteyi yayınlar.
+# İkinci saat yedektir: sabah okunan siteye yeniden istek atılmaz, yalnızca hata vermiş olan denenir.
+on:
+  schedule:
+    - cron: '17 3 * * *'   # 06.17 Türkiye
+    - cron: '47 9 * * *'   # 12.47 Türkiye
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.save.outputs.changed }}
+      errors: ${{ steps.scan.outputs.errors }}
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      # Okunan sayfa metinleri depoya girmez; önbellek boşalırsa hepsi yeniden okunur.
+      - uses: actions/cache/restore@v6
+        with:
+          path: data/browser
+          key: pages-${{ github.run_id }}
+          restore-keys: pages-
+      - run: python -m unittest discover -s tools/tests
+      - id: scan
+        run: |
+          python tools/fetch_sites.py
+          echo "errors=$(python -c "import json; print('; '.join(f'{k}: {v[\"error\"]}' for k, v in json.load(open('data/browser/fetch.json')).items() if v['error']))")" >> "$GITHUB_OUTPUT"
+      - run: python tools/import_browser_scan.py
+      - uses: actions/cache/save@v6
+        if: always()
+        with:
+          path: data/browser
+          key: pages-${{ github.run_id }}-${{ github.run_attempt }}
+      # Tarama sürerken bilgisayardan veri gelmiş olabilir: en güncel yayının üstüne yaz.
+      - run: |
+          git fetch -q origin main
+          git reset -q --hard origin/main
+          python tools/structure_browser.py
+      - id: save
+        run: |
+          git add data/site
+          if git diff --cached --quiet; then echo "Değişiklik yok."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Kampanyaları güncelle"
+          git push -q origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  # Bu işin push'u pages.yml'i kendiliğinden başlatmaz, bu yüzden buradan çağrılır.
+  publish:
+    needs: collect
+    if: needs.collect.outputs.changed == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml
+
+  # Okunan bankalar yayınlanır; okunamayan varsa iş kırmızı biter ve GitHub e-posta atar.
+  report:
+    needs: collect
+    if: needs.collect.outputs.errors != ''
+    runs-on: ubuntu-latest
+    env:
+      ERRORS: ${{ needs.collect.outputs.errors }}
+    steps:
+      - run: echo "::error::Okunamayan kaynak var, $ERRORS"; exit 1

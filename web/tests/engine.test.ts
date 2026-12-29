@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { normalize, places } from '../src/lib/data';
+import { CATEGORY_NAMES, normalize } from '../src/lib/data';
 import { findOffers, rewardFor, type Campaign, type OwnedCard, type Query } from '../src/lib/engine';
 // Kampanyalar her gün değişir; hesap kuralları 30 Aralık 2026'da dondurulmuş veriyle sınanır.
 import frozen from './fixtures/campaigns.json';
@@ -93,6 +93,7 @@ describe('arama', () => {
     expect(after.expired.map((c) => c.id)).toContain('cb2d58');
   });
   it('her kampanyaya en az bir yerden ulaşılır', () => {
+    const places = [...merchants.map((m) => ({ merchantId: m.id, category: m.category })), ...Object.keys(CATEGORY_NAMES).map((c) => ({ merchantId: '', category: c }))];
     const reachable = new Set(places.flatMap((p) => campaigns.filter((c) =>
       c.scope.all_merchants || c.scope.merchants.includes(p.merchantId ?? '') || c.scope.categories.includes(p.category ?? '')).map((c) => c.id)));
     expect(reachable.size).toBe(campaigns.length);
