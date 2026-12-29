@@ -1,0 +1,82 @@
+[
+  {
+    "id": "garanti-bonus",
+    "bank": "Garanti BBVA",
+    "name": "Bonus"
+  },
+  {
+    "id": "garanti-money-bonus",
+    "bank": "Garanti BBVA",
+    "name": "Money Bonus"
+  },
+  {
+    "id": "garanti-bonus-genc",
+    "bank": "Garanti BBVA",
+    "name": "Bonus Genç"
+  },
+  {
+    "id": "garanti-flexi",
+    "bank": "Garanti BBVA",
+    "name": "Flexi"
+  },
+  {
+    "id": "garanti-bonus-amex",
+    "bank": "Garanti BBVA",
+    "name": "Bonus American Express"
+  },
+  {
+    "id": "garanti-amex",
+    "bank": "Garanti BBVA",
+    "name": "American Express"
+  },
+  {
+    "id": "garanti-shop-fly",
+    "bank": "Garanti BBVA",
+    "name": "Shop&Fly"
+  },
+  {
+    "id": "garanti-miles-smiles",
+    "bank": "Garanti BBVA",
+    "name": "Miles&Smiles"
+  },
+  {
+    "id": "garanti-bonus-business",
+    "bank": "Garanti BBVA",
+    "name": "Bonus Business"
+  },
+  {
+    "id": "garanti-paracard",
+    "bank": "Garanti BBVA",
+    "name": "Paracard Bonus"
+  },
+  {
+    "id": "garanti-fenerbahce-bonus",
+    "bank": "Garanti BBVA",
+    "name": "Fenerbahçe Bonus"
+  },
+  {
+    "id": "teb-bonus",
+    "bank": "TEB",
+    "name": "TEB Bonus"
+  },
+  {
+    "id": "teb-infinite",
+    "bank": "TEB",
+    "name": "TEB Infinite"
+  },
+  {
+    "id": "teb-signature",
+    "bank": "TEB",
+    "name": "TEB Signature"
+  },
+  {
+    "id": "teb-she",
+    "bank": "TEB",
+    "name": "She Card"
+  },
+  {
+    "id": "akbank-kart",
+    "bank": "Akbank",
+    "name": "Akbank Kart"
+  }
+]

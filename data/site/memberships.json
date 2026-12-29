@@ -1,0 +1,54 @@
+[
+ {
+  "id": "mobildeniz",
+  "name": "MobilDeniz müşterisi"
+ },
+ {
+  "id": "allianz-365",
+  "name": "Allianz 365 üyesi"
+ },
+ {
+  "id": "allianz-365-bronze",
+  "name": "Allianz 365 Bronze"
+ },
+ {
+  "id": "allianz-365-silver",
+  "name": "Allianz 365 Silver"
+ },
+ {
+  "id": "allianz-365-gold",
+  "name": "Allianz 365 Gold"
+ },
+ {
+  "id": "allianz-365-platinum",
+  "name": "Allianz 365 Platinum"
+ },
+ {
+  "id": "akbank-mobil",
+  "name": "Akbank Mobil müşterisi"
+ },
+ {
+  "id": "mobilin-akbanklisi-baslangic",
+  "name": "Mobilin Akbanklısı Başlangıç"
+ },
+ {
+  "id": "mobilin-akbanklisi-bronz",
+  "name": "Mobilin Akbanklısı Bronz"
+ },
+ {
+  "id": "mobilin-akbanklisi-gumus",
+  "name": "Mobilin Akbanklısı Gümüş"
+ },
+ {
+  "id": "mobilin-akbanklisi-altin",
+  "name": "Mobilin Akbanklısı Altın"
+ },
+ {
+  "id": "avansas-kurumsal",
+  "name": "Avansas kurumsal hesap"
+ },
+ {
+  "id": "cepteteb",
+  "name": "CEPTETEB müşterisi"
+ }
+]

@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "turkcell-campaigns",
+      "brand": "Turkcell",
+      "category": "telco",
+      "kind": "directory",
+      "url": "https://www.turkcell.com.tr/kampanyalar",
+      "brand_url": "https://www.turkcell.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "turkcell-brands",
+      "brand": "Turkcell",
+      "category": "telco",
+      "kind": "directory",
+      "url": "https://www.turkcell.com.tr/kampanyalar/marka-kampanyalari/faturali-hat",
+      "brand_url": "https://www.turkcell.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "vodafone-happy",
+      "brand": "Vodafone",
+      "category": "telco",
+      "kind": "loyalty_catalog",
+      "url": "https://www.vodafone.com.tr/happy",
+      "brand_url": "https://www.vodafone.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "turk-telekom-business-mobile",
+      "brand": "Türk Telekom",
+      "category": "telco",
+      "kind": "directory",
+      "url": "https://kurumsal.turktelekom.com.tr/mobil/kampanyalar",
+      "brand_url": "https://www.turktelekom.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "bonus",
+      "brand": "Garanti BBVA / Bonus",
+      "category": "bank",
+      "kind": "directory",
+      "url": "https://www.bonus.com.tr/kampanyalar",
+      "brand_url": "https://www.garantibbva.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "akbank-axess",
+      "brand": "Akbank / Axess",
+      "category": "bank",
+      "kind": "directory",
+      "url": "https://www.akbank.com/kampanyalar",
+      "brand_url": "https://www.akbank.com",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "worldcard",
+      "brand": "Yapı Kredi / World",
+      "category": "bank",
+      "kind": "directory",
+      "url": "https://www.worldcard.com.tr/kampanyalar/genel-kampanyalar",
+      "brand_url": "https://www.yapikredi.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "maximum",
+      "brand": "İş Bankası / Maximum",
+      "category": "bank",
+      "kind": "directory",
+      "url": "https://www.isbank.com.tr/kampanyalar/maximum-kart-kampanyalari",
+      "brand_url": "https://www.isbank.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "bankkart",
+      "brand": "Ziraat Bankası / Bankkart",
+      "category": "bank",
+      "kind": "directory",
+      "url": "https://www.bankkart.com.tr/kampanyalar",
+      "brand_url": "https://www.ziraatbank.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "paraf",
+      "brand": "Halkbank / Paraf",
+      "category": "bank",
+      "kind": "directory",
+      "url": "https://www.paraf.com.tr/content/parafcard/tr/kampanyalar.html",
+      "brand_url": "https://www.halkbank.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "vakifbank",
+      "brand": "VakıfBank",
+      "category": "bank",
+      "kind": "directory",
+      "url": "https://www.vakifbank.com.tr/tr/kampanyalar",
+      "brand_url": "https://www.vakifbank.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "kuveytturk",
+      "brand": "Kuveyt Türk / Sağlam Kart",
+      "category": "bank",
+      "kind": "directory",
+      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar",
+      "brand_url": "https://www.kuveytturk.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "qnb",
+      "brand": "QNB",
+      "category": "bank",
+      "kind": "directory",
+      "url": "https://www.qnb.com.tr/kampanyalar",
+      "brand_url": "https://www.qnb.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "denizbank",
+      "brand": "DenizBank",
+      "category": "bank",
+      "kind": "directory",
+      "url": "https://www.denizbank.com/kampanya/kart-kampanyalari",
+      "brand_url": "https://www.denizbank.com",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "teb",
+      "brand": "TEB",
+      "category": "bank",
+      "kind": "directory",
+      "url": "https://www.teb.com.tr/sizin-icin/kampanyalar/",
+      "brand_url": "https://www.teb.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "enpara",
+      "brand": "Enpara",
+      "category": "bank",
+      "kind": "directory",
+      "url": "https://www.enpara.com/kampanyalar/",
+      "brand_url": "https://www.enpara.com",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "turkiye-finans",
+      "brand": "Türkiye Finans",
+      "category": "bank",
+      "kind": "directory",
+      "url": "https://www.turkiyefinans.com.tr/tr-tr/kampanyalar/Sayfalar/default.aspx",
+      "brand_url": "https://www.turkiyefinans.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "albaraka",
+      "brand": "Albaraka Türk",
+      "category": "bank",
+      "kind": "directory",
+      "url": "https://www.albaraka.com.tr/tr/kampanyalar",
+      "brand_url": "https://www.albaraka.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "ing",
+      "brand": "ING",
+      "category": "bank",
+      "kind": "directory",
+      "url": "https://www.ing.com.tr/tr/sizin-icin/kampanyalar",
+      "brand_url": "https://www.ing.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "hayat-finans",
+      "brand": "Hayat Finans",
+      "category": "bank",
+      "kind": "directory",
+      "url": "https://hayatfinans.com.tr/kampanyalar",
+      "brand_url": "https://hayatfinans.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "allianz-campaigns",
+      "brand": "Allianz",
+      "category": "insurance",
+      "kind": "directory",
+      "url": "https://www.allianz.com.tr/tr_TR/faaliyetlerimiz/kampanyalar.html",
+      "brand_url": "https://www.allianz.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "allianz-365",
+      "brand": "Allianz",
+      "category": "insurance",
+      "kind": "loyalty_catalog",
+      "url": "https://www.allianz.com.tr/tr_TR/allianz-365.html",
+      "brand_url": "https://www.allianz.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "allianz-ispark",
+      "brand": "Allianz",
+      "category": "insurance",
+      "kind": "campaign_detail",
+      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/ispark-kampanyasi.html",
+      "brand_url": "https://www.allianz.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "aksigorta",
+      "brand": "Aksigorta",
+      "category": "insurance",
+      "kind": "loyalty_catalog",
+      "url": "https://www.aksigorta.com.tr/ayricaliklar",
+      "brand_url": "https://www.aksigorta.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "anadolu-sigorta",
+      "brand": "Anadolu Sigorta",
+      "category": "insurance",
+      "kind": "directory",
+      "url": "https://www.anadolusigorta.com.tr/kampanyalar-firsatlar",
+      "brand_url": "https://www.anadolusigorta.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "axa-sigorta",
+      "brand": "AXA Sigorta",
+      "category": "insurance",
+      "kind": "directory",
+      "url": "https://www.axasigorta.com.tr/kampanyalar",
+      "brand_url": "https://www.axasigorta.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "turkiye-sigorta",
+      "brand": "Türkiye Sigorta",
+      "category": "insurance",
+      "kind": "directory",
+      "url": "https://www.turkiyesigorta.com.tr/aktif-kampanyalar",
+      "brand_url": "https://www.turkiyesigorta.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "quick-sigorta",
+      "brand": "Quick Sigorta",
+      "category": "insurance",
+      "kind": "directory",
+      "url": "https://www.quicksigorta.com/kampanyalar",
+      "brand_url": "https://www.quicksigorta.com",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "mapfre",
+      "brand": "Mapfre Sigorta",
+      "category": "insurance",
+      "kind": "directory",
+      "url": "https://www.mapfre.com.tr/sigorta-tr/iletisim/kampanya-ve-duyurular/",
+      "brand_url": "https://www.mapfre.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "neova",
+      "brand": "Neova Katılım Sigorta",
+      "category": "insurance",
+      "kind": "directory",
+      "url": "https://www.neova.com.tr/kampanyalar",
+      "brand_url": "https://www.neova.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "sompo",
+      "brand": "Sompo Sigorta",
+      "category": "insurance",
+      "kind": "directory",
+      "url": "https://www.somposigorta.com.tr/kampanyalar/",
+      "brand_url": "https://www.somposigorta.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "garanti-emeklilik",
+      "brand": "Garanti BBVA Emeklilik",
+      "category": "pension",
+      "kind": "directory",
+      "url": "https://www.garantibbvaemeklilik.com.tr/kampanyalar",
+      "brand_url": "https://www.garantibbvaemeklilik.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "agesa",
+      "brand": "AgeSA",
+      "category": "pension",
+      "kind": "loyalty_catalog",
+      "url": "https://www.agesa.com.tr/iyi-ki-dunyasi",
+      "brand_url": "https://www.agesa.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "anadolu-hayat",
+      "brand": "Anadolu Hayat Emeklilik",
+      "category": "pension",
+      "kind": "directory",
+      "url": "https://www.anadoluhayat.com.tr/kampanyalar",
+      "brand_url": "https://www.anadoluhayat.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "metlife",
+      "brand": "MetLife Emeklilik",
+      "category": "pension",
+      "kind": "directory",
+      "url": "https://www.metlife.com.tr/kampanya-kosullari/BES-Cekilis-2026Q4/",
+      "brand_url": "https://www.metlife.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "hdi-fiba-emeklilik",
+      "brand": "HDI Fiba Emeklilik",
+      "category": "pension",
+      "kind": "directory",
+      "url": "https://www.hdifibaemeklilik.com.tr/hakkimizda/kampanyalar",
+      "brand_url": "https://www.hdifibaemeklilik.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "zurich-yasam",
+      "brand": "Zurich Yaşam ve Emeklilik",
+      "category": "pension",
+      "kind": "loyalty_catalog",
+      "url": "https://www.zurichyasam.com.tr/zurichteyasam",
+      "brand_url": "https://www.zurichyasam.com.tr",
+      "enabled": true,
+      "notes": ""
+    },
+    {
+      "id": "katilim-emeklilik",
+      "brand": "Katılım Emeklilik",
+      "category": "pension",
+      "kind": "directory",
+      "url": "https://www.katilimemeklilik.com.tr/hakkimizda/haber-ve-duyurular/duyurular",
+      "brand_url": "https://www.katilimemeklilik.com.tr",
+      "enabled": true,
+      "notes": ""
+    }
+  ]
+}
+

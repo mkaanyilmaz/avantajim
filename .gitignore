@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+.venv/
+*.log
+
+# Toplanan kampanya içerikleri: yalnızca yerelde kalır
+data/campaigns.*
+.astro/
+data/browser/

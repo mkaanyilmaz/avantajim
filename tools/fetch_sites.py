@@ -1,0 +1,234 @@
+"""Eklenti gerektirmeyen bankaları (Garanti, Akbank, Axess, TEB) doğrudan okur.
+
+Sonucu eklentiyle aynı biçimde data/browser/scans/ klasörüne yazar; import_browser_scan.py oradan içeri alır.
+robots.txt'ye uyar, aynı siteye 2 saniyede en çok bir istek atar, site reddederse o sitede durur.
+Yarıda kesilirse okunan sayfalar kaybolmaz: sonraki çalışma kaldığı yerden sürer.
+
+Kullanım: python tools/fetch_sites.py [--only garanti,teb] [--force]
+"""
+import argparse
+import json
+import os
+import re
+import sys
+import time
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urljoin
+from urllib.robotparser import RobotFileParser
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from access_check import AGENT, BLOCK, fetch  # noqa: E402
+
+ROOT = Path(__file__).resolve().parents[1]
+STORE = ROOT / "data/browser/campaigns.json"
+SCANS = ROOT / "data/browser/scans"
+STATE = ROOT / "data/browser/fetch.json"
+LOCK = ROOT / "data/browser/fetch.lock"
+DELAY, BATCH = 2.0, 30
+FRESH, RETRY, REREAD = timedelta(hours=20), timedelta(hours=3), timedelta(days=7)
+
+AXESS_CATEGORIES = ("akaryakit--otomotiv|biten-kampanyalar|chip-para-kampanyalari|diger|e-ticarette-9-taksit-firsatlari|egitim-kampanyalari|elektronik--iletisim|"
+                    "ev--mobilya--beyaz-esya|genel-kampanyalar|gida--market--restoran|giyim--kozmetik--aksesuar|indirim-kampanyalari|juzdana-ozel|market-firsatlari|"
+                    "nakit-ihtiyaclar|ogrenci-karti|online-alisveris--eglence|sigorta--saglik--egitim|taksit-kampanyalari|troy-kampanyalari|turizm--seyahat|"
+                    "yilbasi-kampanyalari|yurt-disi-kampanyalari|zubizu-kampanyalari")
+# links: listedeki kampanya adresleri. Metnin sınırları: başlık start'tan (varsa after'dan sonraki ilk), metin body'den ya da başlıktan başlar, end'de biter.
+SITES = {
+    "garanti": {"root": "https://www.bonus.com.tr", "lists": ["/kampanyalar"], "links": r'<a itemprop="url" href="(/kampanyalar/[^"/]+)"',
+                "start": "<h1", "body": "campaign-detail__brand-sector", "end": r"İLGİNİZİ ÇEKEBİLECEK|<footer"},
+    "akbank": {"root": "https://www.akbank.com", "lists": ["/kampanyalar"], "links": r'href="(/kampanyalar/[^"/?#]+)"', "start": "<h1", "end": r"İlgili Kampanyalar|<footer"},
+    # Tam listeyi yükleyen /ajax/ adresini robots.txt yasaklıyor: yalnızca açık sayfalarda görünen öne çıkan kampanyalar alınır.
+    "axess": {"root": "https://www.axess.com.tr", "lists": ["/", "/axess/kampanyalar"], "links": rf'href="(/axess/kampanyalar/(?!(?:{AXESS_CATEGORIES})")[^"/?#]+)"',
+              "start": 'class="pageTitle"', "end": r"Limitinizi Art|class=\"monthCampaing|<footer"},
+    "teb": {"root": "https://www.teb.com.tr", "lists": ["/sizin-icin/kampanyalar/"], "links": r'<div class="mhContBox kContBox">\s*<a href="(/[^"?#]+)"',
+            "start": "<h1", "after": "headerIcerikKategoriListe", "end": r"Favorilere Ekle|Yazdır|Sayfa içeriğini puanla"},
+}
+
+
+class Stop(Exception):
+    """Site erişimi kapattı ya da yapı değişti; tarama bu sitede biter."""
+
+
+class Text(HTMLParser):
+    BLOCKS = {"p", "li", "div", "br", "tr", "section", "h1", "h2", "h3", "h4", "h5", "h6", "ul", "ol", "table"}
+
+    def __init__(self):
+        super().__init__()
+        self.out, self.skip = [], 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag in ("script", "style", "noscript"):
+            self.skip += 1
+        elif tag in self.BLOCKS:
+            self.out.append("\n")
+        elif tag == "td":
+            self.out.append(" ")
+
+    def handle_endtag(self, tag):
+        if tag in ("script", "style", "noscript"):
+            self.skip = max(0, self.skip - 1)
+        elif tag in self.BLOCKS:
+            self.out.append("\n")
+
+    def handle_data(self, data):
+        if not self.skip:
+            self.out.append(re.sub(r"\s+", " ", data))
+
+
+def to_text(html):
+    """Satırları noktayla kapatır: maddeler birleştirilince cümle sınırı kaybolmasın."""
+    p = Text()
+    p.feed(html)
+    p.close()
+    lines = [re.sub(r"[\u200b\ufeff\xa0 ]+", " ", x).strip() for x in "".join(p.out).split("\n")]
+    return "\n".join(x if x[-1] in ".:!?;," else x + "." for x in lines if x)
+
+
+def read_campaign(site, html):
+    """(başlık, metin); sınırlar bulunamazsa sayfa yapısı değişmiş demektir."""
+    at = html.find(site["start"], max(0, html.find(site.get("after", ""))))
+    if at < 0:
+        return None
+    at = html.rfind("<", 0, at + 1)
+    m = re.search(site["end"], html[at:])
+    part = html[at:html.rfind("<", 0, at + m.start() + 1)] if m else html[at:]
+    head = re.search(r"<(h[12])\b.*?</\1>", part, re.S)
+    heading = " ".join(to_text(head[0]).split("\n")).rstrip(".") if head else ""
+    begin = part.rfind("<", 0, part.find(site["body"])) if site.get("body", "\0") in part else head.end() if head else 0
+    return heading, to_text(part[begin:])
+
+
+def links_of(site, html):
+    return list(dict.fromkeys(urljoin(site["root"], h).rstrip("/") for h in re.findall(site["links"], html)))
+
+
+def to_read(links, known, now):
+    """Okunacaklar: önce yeni sayfalar, sonra süresi dolanlar (aynı adres yeni ayda yeni metinle açılır), sonra eskiyenler."""
+    today = now.date().isoformat()
+    new, ended, old = [], [], []
+    for url in links:
+        c = known.get(url)
+        if not c:
+            new.append(url)
+            continue
+        read = datetime.fromisoformat(c["last_read"])
+        end = c["extracted"]["ends_on"]
+        month_turned = (read.year, read.month) != (now.year, now.month)
+        if month_turned or (end and end < today and now - read > FRESH):
+            ended.append(url)
+        elif now - read > REREAD:
+            old.append(url)
+    return new + ended + old
+
+
+class Site:
+    def __init__(self, name, known):
+        self.name, self.site, self.known = name, SITES[name], known
+        self.robots, self.last, self.links = RobotFileParser(), 0.0, []
+
+    def get(self, url, check=True):
+        if check and not self.robots.can_fetch(AGENT, url):
+            raise Stop("robots.txt izin vermiyor")
+        time.sleep(max(0.0, self.last + DELAY - time.monotonic()))
+        out, html = fetch(url)
+        self.last = time.monotonic()
+        if out["status"] in (401, 403, 429) or (len(html) < 5000 and BLOCK.search(html)):
+            raise Stop(f"site erişimi reddetti (HTTP {out['status']})")
+        return out, html
+
+    def write(self, pages, failed, list_ok=False, error=None):
+        at = datetime.now(timezone.utc).isoformat()
+        SCANS.mkdir(parents=True, exist_ok=True)
+        path = SCANS / f"{self.name}-{re.sub(r'[^0-9]', '', at)[:18]}.json"
+        tmp = path.with_suffix(".tmp")
+        tmp.write_text(json.dumps({"version": 1, "source": self.name, "scanned_at": at, "part": 1, "parts": 1, "list_ok": list_ok, "error": error,
+                                   "links": self.links, "failed": failed, "pages": pages}, ensure_ascii=False), encoding="utf-8")
+        os.replace(tmp, path)
+
+    def run(self):
+        pages, failed, count, streak = [], [], 0, 0
+        try:
+            out, body = self.get(self.site["root"] + "/robots.txt", check=False)
+            if out["status"] != 200:
+                raise Stop("robots.txt okunamadı")
+            self.robots.parse(body.lstrip("\ufeff").splitlines())
+            for path in self.site["lists"]:
+                out, html = self.get(self.site["root"] + path)
+                if out["status"] != 200:
+                    raise Stop(f"liste açılamadı ({out['status'] or out['error']})")
+                self.links += [u for u in links_of(self.site, html) if u not in self.links]
+            if not self.links:
+                raise Stop("listede kampanya bulunamadı; sayfa yapısı değişmiş olabilir")
+            queue = to_read(self.links, self.known, datetime.now(timezone.utc))
+            print(f"{self.name}: listede {len(self.links)} kampanya, {len(queue)} sayfa okunacak", flush=True)
+            for url in queue:
+                if not self.robots.can_fetch(AGENT, url):
+                    failed.append({"url": url, "error": "robots.txt izin vermiyor"})
+                    continue
+                out, html = self.get(url + ("/" if self.name == "teb" else ""))
+                page = read_campaign(self.site, html) if out["status"] == 200 else None
+                # Başlığı olup metni olmayan sayfa (bankanın boş bıraktığı) hata değildir; okuma kuralında elenir.
+                if not page or not (page[0] or len(page[1]) >= 120):
+                    failed.append({"url": url, "error": f"HTTP {out['status']}" if out["status"] != 200 else out["error"] or "metin bulunamadı"})
+                    streak += 1
+                    if streak >= 5:
+                        raise Stop("art arda 5 sayfa okunamadı")
+                    continue
+                streak = 0
+                count += 1
+                pages.append({"url": url, "read_at": datetime.now(timezone.utc).isoformat(), "title": page[0], "heading": page[0], "text": page[0] + "\n" + page[1]})
+                if len(pages) == BATCH:
+                    self.write(pages, [])
+                    pages = []
+            self.write(pages, failed, list_ok=True)
+            error = None
+        except Stop as e:
+            error = str(e)
+            if pages or failed:
+                self.write(pages, failed, error=error)
+        for f in failed:
+            print(f"{self.name}: okunamadı {f['url']} ({f['error']})", flush=True)
+        print(f"{self.name}: {count} sayfa okundu" + (f"; durdu: {error}" if error else ""), flush=True)
+        return error
+
+
+def due(state, name, now):
+    s = state.get(name)
+    return not s or now - datetime.fromisoformat(s["at"]) > (RETRY if s["error"] else FRESH)
+
+
+def main():
+    sys.stdout.reconfigure(encoding="utf-8")
+    args = argparse.ArgumentParser()
+    args.add_argument("--only", default="")
+    args.add_argument("--force", action="store_true", help="son taramanın üzerinden süre geçmesini beklemez")
+    args = args.parse_args()
+    state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
+    now = datetime.now(timezone.utc)
+    names = [n for n in SITES if (not args.only or n in args.only.split(",")) and (args.force or due(state, n, now))]
+    if not names:
+        return
+    # İki tarama aynı anda siteye yüklenmesin; yarıda kalan taramanın kilidi yarım saatte geçersizleşir.
+    if LOCK.exists() and time.time() - LOCK.stat().st_mtime < 1800:
+        print("Başka bir tarama sürüyor.")
+        return
+    LOCK.parent.mkdir(parents=True, exist_ok=True)
+    LOCK.touch()
+    try:
+        scan(names, state)
+    finally:
+        LOCK.unlink(missing_ok=True)
+
+
+def scan(names, state):
+    items = json.loads(STORE.read_text(encoding="utf-8"))["campaigns"] if STORE.exists() else {}
+    with ThreadPoolExecutor(len(names)) as pool:  # farklı siteler aynı anda, aynı site içinde sırayla
+        for name, error in zip(names, pool.map(lambda n: Site(n, {u: c for u, c in items.items() if c["source"] == n}).run(), names)):
+            state[name] = {"at": datetime.now(timezone.utc).isoformat(), "error": error}
+    STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

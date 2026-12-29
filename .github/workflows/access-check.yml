@@ -1,0 +1,30 @@
+name: Erişim denemesi
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: access-check
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/access_check.py --out "$RUNNER_TEMP/result.json" | tee -a "$GITHUB_STEP_SUMMARY"
+      # Sonuç ayrı bir dala yazılır; sayfa içeriği yoktur.
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch origin access-results; then git switch -C access-results FETCH_HEAD; else git switch --orphan access-results; fi
+          mkdir -p results
+          cp "$RUNNER_TEMP/result.json" "results/$(date -u +%Y%m%dT%H%M%SZ).json"
+          git add results
+          git commit -m "Access check result"
+          git push origin access-results

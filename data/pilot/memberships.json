@@ -1,0 +1,30 @@
+[
+  {
+    "id": "akbank-mobil",
+    "name": "Akbank Mobil müşterisi"
+  },
+  {
+    "id": "mobilin-akbanklisi-baslangic",
+    "name": "Mobilin Akbanklısı Başlangıç"
+  },
+  {
+    "id": "mobilin-akbanklisi-bronz",
+    "name": "Mobilin Akbanklısı Bronz"
+  },
+  {
+    "id": "mobilin-akbanklisi-gumus",
+    "name": "Mobilin Akbanklısı Gümüş"
+  },
+  {
+    "id": "mobilin-akbanklisi-altin",
+    "name": "Mobilin Akbanklısı Altın"
+  },
+  {
+    "id": "ikea-aile",
+    "name": "IKEA Aile"
+  },
+  {
+    "id": "avansas-kurumsal",
+    "name": "Avansas kurumsal hesap"
+  }
+]

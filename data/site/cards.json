@@ -1,0 +1,207 @@
+[
+ {
+  "id": "paraf",
+  "bank": "Halkbank",
+  "name": "Paraf"
+ },
+ {
+  "id": "paraf-premium",
+  "bank": "Halkbank",
+  "name": "Paraf Premium"
+ },
+ {
+  "id": "paraf-platinum",
+  "bank": "Halkbank",
+  "name": "Paraf Platinum, Parafly Platinum"
+ },
+ {
+  "id": "parafly",
+  "bank": "Halkbank",
+  "name": "Parafly"
+ },
+ {
+  "id": "paraf-kadin",
+  "bank": "Halkbank",
+  "name": "Paraf Kadın"
+ },
+ {
+  "id": "paraf-genc",
+  "bank": "Halkbank",
+  "name": "Paraf Genç"
+ },
+ {
+  "id": "paraf-degerlimiz",
+  "bank": "Halkbank",
+  "name": "Paraf Değerlimiz"
+ },
+ {
+  "id": "paraf-dogal",
+  "bank": "Halkbank",
+  "name": "Paraf Doğal"
+ },
+ {
+  "id": "parafree",
+  "bank": "Halkbank",
+  "name": "Parafree"
+ },
+ {
+  "id": "paraf-ticari",
+  "bank": "Halkbank",
+  "name": "Paraf Esnaf, KOBİ, Business"
+ },
+ {
+  "id": "kt-saglam",
+  "bank": "Kuveyt Türk",
+  "name": "Sağlam Kart"
+ },
+ {
+  "id": "kt-saglam-kampus",
+  "bank": "Kuveyt Türk",
+  "name": "Sağlam Kart Kampüs"
+ },
+ {
+  "id": "kt-saglam-genc",
+  "bank": "Kuveyt Türk",
+  "name": "Sağlam Kart Genç"
+ },
+ {
+  "id": "kt-miles-smiles",
+  "bank": "Kuveyt Türk",
+  "name": "Miles&Smiles Kuveyt Türk"
+ },
+ {
+  "id": "kt-ozel",
+  "bank": "Kuveyt Türk",
+  "name": "Özel Bankacılık World Elite"
+ },
+ {
+  "id": "kt-saglam-nakit",
+  "bank": "Kuveyt Türk",
+  "name": "Sağlam Nakit Kart"
+ },
+ {
+  "id": "deniz-bireysel",
+  "bank": "DenizBank",
+  "name": "DenizBank bireysel kredi kartı"
+ },
+ {
+  "id": "deniz-isletme",
+  "bank": "DenizBank",
+  "name": "DenizBank İşletme Kart (Mastercard)"
+ },
+ {
+  "id": "deniz-afili",
+  "bank": "DenizBank",
+  "name": "DenizBank Afili, Private veya Black Kart"
+ },
+ {
+  "id": "garanti-bonus",
+  "bank": "Garanti BBVA",
+  "name": "Bonus"
+ },
+ {
+  "id": "garanti-money-bonus",
+  "bank": "Garanti BBVA",
+  "name": "Money Bonus"
+ },
+ {
+  "id": "garanti-bonus-genc",
+  "bank": "Garanti BBVA",
+  "name": "Bonus Genç"
+ },
+ {
+  "id": "garanti-flexi",
+  "bank": "Garanti BBVA",
+  "name": "Flexi"
+ },
+ {
+  "id": "garanti-bonus-amex",
+  "bank": "Garanti BBVA",
+  "name": "Bonus American Express"
+ },
+ {
+  "id": "garanti-amex",
+  "bank": "Garanti BBVA",
+  "name": "American Express"
+ },
+ {
+  "id": "garanti-shop-fly",
+  "bank": "Garanti BBVA",
+  "name": "Shop&Fly"
+ },
+ {
+  "id": "garanti-miles-smiles",
+  "bank": "Garanti BBVA",
+  "name": "Miles&Smiles"
+ },
+ {
+  "id": "garanti-bonus-business",
+  "bank": "Garanti BBVA",
+  "name": "Bonus Business"
+ },
+ {
+  "id": "garanti-paracard",
+  "bank": "Garanti BBVA",
+  "name": "Paracard Bonus"
+ },
+ {
+  "id": "garanti-fenerbahce-bonus",
+  "bank": "Garanti BBVA",
+  "name": "Fenerbahçe Bonus"
+ },
+ {
+  "id": "garanti-cevreci-bonus",
+  "bank": "Garanti BBVA",
+  "name": "Çevreci Bonus"
+ },
+ {
+  "id": "teb-bonus",
+  "bank": "TEB",
+  "name": "TEB Bonus"
+ },
+ {
+  "id": "teb-infinite",
+  "bank": "TEB",
+  "name": "TEB Infinite"
+ },
+ {
+  "id": "teb-signature",
+  "bank": "TEB",
+  "name": "TEB Signature"
+ },
+ {
+  "id": "teb-she",
+  "bank": "TEB",
+  "name": "She Card"
+ },
+ {
+  "id": "teb-emekli",
+  "bank": "TEB",
+  "name": "TEB Emekli Kredi Kartı"
+ },
+ {
+  "id": "teb-banka-karti",
+  "bank": "TEB",
+  "name": "TEB banka kartı"
+ },
+ {
+  "id": "akbank-axess",
+  "bank": "Akbank",
+  "name": "Axess"
+ },
+ {
+  "id": "akbank-wings",
+  "bank": "Akbank",
+  "name": "Wings"
+ },
+ {
+  "id": "akbank-free",
+  "bank": "Akbank",
+  "name": "Free"
+ },
+ {
+  "id": "akbank-kart",
+  "bank": "Akbank",
+  "name": "Akbank Kart (banka kartı)"
+ }
+]

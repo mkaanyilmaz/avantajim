@@ -1,0 +1,955 @@
+{
+  "as_of": "2026-12-10",
+  "reference_sources": {
+    "banks": "https://www.bddk.org.tr/Kurulus/Liste/77",
+    "insurance_and_pension": "https://www.seddk.gov.tr/tr/kuruluslar/sigorta-reasurans-ve-bes-sirketleri",
+    "mobile_operators": "https://www.btk.gov.tr/haberler/turkiye-yi-iletisimde-ileriye-tasiyacak-5g-ihalesi-tamamlandi"
+  },
+  "brands": [
+    {
+      "slug": "turkcell",
+      "name": "Turkcell",
+      "category": "telco",
+      "subtype": "mobile_operator",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "turk-telekom",
+      "name": "Türk Telekom",
+      "category": "telco",
+      "subtype": "mobile_operator",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "vodafone",
+      "name": "Vodafone",
+      "category": "telco",
+      "subtype": "mobile_operator",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "akbank",
+      "name": "Akbank",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "alternatifbank",
+      "name": "Alternatifbank",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "anadolubank",
+      "name": "Anadolubank",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "arap-turk-bankasi",
+      "name": "Arap Türk Bankası",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "bank-of-china-turkey",
+      "name": "Bank of China Turkey",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "burgan-bank",
+      "name": "Burgan Bank",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "citibank",
+      "name": "Citibank",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "colendi-bank",
+      "name": "Colendi Bank",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "denizbank",
+      "name": "DenizBank",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "deutsche-bank",
+      "name": "Deutsche Bank",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "enpara-bank",
+      "name": "Enpara Bank",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "fibabanka",
+      "name": "Fibabanka",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "freedom-bank",
+      "name": "Freedom Bank",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "fups-bank",
+      "name": "FUPS Bank",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "hepsi-bank",
+      "name": "Hepsi Bank",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "hsbc",
+      "name": "HSBC",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "icbc-turkey",
+      "name": "ICBC Turkey",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "ing",
+      "name": "ING",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "intesa-sanpaolo-istanbul-subesi",
+      "name": "Intesa Sanpaolo İstanbul Şubesi",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "jpmorgan-chase-istanbul-subesi",
+      "name": "JPMorgan Chase İstanbul Şubesi",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "mufg-bank-turkey",
+      "name": "MUFG Bank Turkey",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "odeabank",
+      "name": "Odeabank",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "qnb-bank",
+      "name": "QNB Bank",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "societe-generale-turkiye-subesi",
+      "name": "Société Générale Türkiye Şubesi",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "sekerbank",
+      "name": "Şekerbank",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "ziraat-bankasi",
+      "name": "Ziraat Bankası",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "turkland-bank",
+      "name": "Turkland Bank",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "teb",
+      "name": "TEB",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "turk-ticaret-bankasi",
+      "name": "Türk Ticaret Bankası",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "garanti-bbva",
+      "name": "Garanti BBVA",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "halkbank",
+      "name": "Halkbank",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "is-bankasi",
+      "name": "İş Bankası",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "vakifbank",
+      "name": "VakıfBank",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "yapi-kredi",
+      "name": "Yapı Kredi",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "ziraat-dinamik",
+      "name": "Ziraat Dinamik",
+      "category": "bank",
+      "subtype": "deposit",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "aktif-yatirim-bankasi",
+      "name": "Aktif Yatırım Bankası",
+      "category": "bank",
+      "subtype": "development_investment",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "aytemiz-yatirim-bankasi",
+      "name": "Aytemiz Yatırım Bankası",
+      "category": "bank",
+      "subtype": "development_investment",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "bank-of-america-yatirim-bankasi",
+      "name": "Bank of America Yatırım Bankası",
+      "category": "bank",
+      "subtype": "development_investment",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "bankpozitif",
+      "name": "BankPozitif",
+      "category": "bank",
+      "subtype": "development_investment",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "d-yatirim-bankasi",
+      "name": "D Yatırım Bankası",
+      "category": "bank",
+      "subtype": "development_investment",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "destek-yatirim-bankasi",
+      "name": "Destek Yatırım Bankası",
+      "category": "bank",
+      "subtype": "development_investment",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "diler-yatirim-bankasi",
+      "name": "Diler Yatırım Bankası",
+      "category": "bank",
+      "subtype": "development_investment",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "gsd-yatirim-bankasi",
+      "name": "GSD Yatırım Bankası",
+      "category": "bank",
+      "subtype": "development_investment",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "hedef-yatirim-bankasi",
+      "name": "Hedef Yatırım Bankası",
+      "category": "bank",
+      "subtype": "development_investment",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "iller-bankasi",
+      "name": "İller Bankası",
+      "category": "bank",
+      "subtype": "development_investment",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "takasbank",
+      "name": "Takasbank",
+      "category": "bank",
+      "subtype": "development_investment",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "misyon-yatirim-bankasi",
+      "name": "Misyon Yatırım Bankası",
+      "category": "bank",
+      "subtype": "development_investment",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "nurol-yatirim-bankasi",
+      "name": "Nurol Yatırım Bankası",
+      "category": "bank",
+      "subtype": "development_investment",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "pasha-yatirim-bankasi",
+      "name": "Pasha Yatırım Bankası",
+      "category": "bank",
+      "subtype": "development_investment",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "q-yatirim-bankasi",
+      "name": "Q Yatırım Bankası",
+      "category": "bank",
+      "subtype": "development_investment",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "standard-chartered-yatirim-bankasi",
+      "name": "Standard Chartered Yatırım Bankası",
+      "category": "bank",
+      "subtype": "development_investment",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "tera-yatirim-bankasi",
+      "name": "Tera Yatırım Bankası",
+      "category": "bank",
+      "subtype": "development_investment",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "turk-eximbank",
+      "name": "Türk Eximbank",
+      "category": "bank",
+      "subtype": "development_investment",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "turkiye-kalkinma-ve-yatirim-bankasi",
+      "name": "Türkiye Kalkınma ve Yatırım Bankası",
+      "category": "bank",
+      "subtype": "development_investment",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "tskb",
+      "name": "TSKB",
+      "category": "bank",
+      "subtype": "development_investment",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "albaraka-turk",
+      "name": "Albaraka Türk",
+      "category": "bank",
+      "subtype": "participation",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "dunya-katilim",
+      "name": "Dünya Katılım",
+      "category": "bank",
+      "subtype": "participation",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "tom-katilim-hadi",
+      "name": "TOM Katılım (Hadi)",
+      "category": "bank",
+      "subtype": "participation",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "hayat-finans",
+      "name": "Hayat Finans",
+      "category": "bank",
+      "subtype": "participation",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "kuveyt-turk",
+      "name": "Kuveyt Türk",
+      "category": "bank",
+      "subtype": "participation",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "emlak-katilim",
+      "name": "Emlak Katılım",
+      "category": "bank",
+      "subtype": "participation",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "turkiye-finans",
+      "name": "Türkiye Finans",
+      "category": "bank",
+      "subtype": "participation",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "vakif-katilim",
+      "name": "Vakıf Katılım",
+      "category": "bank",
+      "subtype": "participation",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "ziraat-katilim",
+      "name": "Ziraat Katılım",
+      "category": "bank",
+      "subtype": "participation",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "adil-katilim-bankasi",
+      "name": "Adil Katılım Bankası",
+      "category": "bank",
+      "subtype": "tmsf",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "birlesik-fon-bankasi",
+      "name": "Birleşik Fon Bankası",
+      "category": "bank",
+      "subtype": "tmsf",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "aksigorta",
+      "name": "AKSigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "allianz-sigorta",
+      "name": "Allianz Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "ana-sigorta",
+      "name": "Ana Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "anadolu-sigorta",
+      "name": "Anadolu Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "ankara-sigorta",
+      "name": "Ankara Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "arex",
+      "name": "Arex",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "atradius-turkiye",
+      "name": "Atradius Türkiye",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "atlas-sigorta-kooperatifi",
+      "name": "Atlas Sigorta Kooperatifi",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "axa-sigorta",
+      "name": "AXA Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "bereket-sigorta",
+      "name": "Bereket Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "bnp-paribas-cardif-sigorta",
+      "name": "BNP Paribas Cardif Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "bupa-acibadem",
+      "name": "Bupa Acıbadem",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "chubb-turkiye",
+      "name": "Chubb Türkiye",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "coface",
+      "name": "Coface",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "corpus",
+      "name": "Corpus",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "doga-sigorta",
+      "name": "Doğa Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "emaa",
+      "name": "Emaa",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "ethica",
+      "name": "Ethica",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "euler-hermes-allianz-trade",
+      "name": "Euler Hermes / Allianz Trade",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "eureko",
+      "name": "Eureko",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "fiba-sigorta",
+      "name": "Fiba Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "global-world",
+      "name": "Global World",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "gri",
+      "name": "GRI",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "gig",
+      "name": "GIG",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "hdi-sigorta",
+      "name": "HDI Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "hdi-katilim",
+      "name": "HDI Katılım",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "hepiyi-sigorta",
+      "name": "Hepiyi Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "koru-sigorta",
+      "name": "Koru Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "magdeburger-sigorta",
+      "name": "Magdeburger Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "mapfre-sigorta",
+      "name": "Mapfre Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "medisa",
+      "name": "Medisa",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "neova-katilim",
+      "name": "Neova Katılım",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "orient-sigorta",
+      "name": "Orient Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "quick-sigorta",
+      "name": "Quick Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "prive-sigorta",
+      "name": "Prive Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "ray-sigorta",
+      "name": "Ray Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "referans-sigorta",
+      "name": "Referans Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "sompo-sigorta",
+      "name": "Sompo Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "seker-sigorta",
+      "name": "Şeker Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "mellce-karsilikli-sigorta",
+      "name": "Mellce Karşılıklı Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "turkcell-dijital-wiyo",
+      "name": "Turkcell Dijital / Wiyo",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "veha",
+      "name": "Veha",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "turk-p-i",
+      "name": "Türk P&I",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "turkiye-katilim-sigorta",
+      "name": "Türkiye Katılım Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "turkiye-sigorta",
+      "name": "Türkiye Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "unico-sigorta",
+      "name": "Unico Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "zurich-sigorta",
+      "name": "Zurich Sigorta",
+      "category": "insurance",
+      "subtype": "insurance_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "allianz-hayat-ve-emeklilik",
+      "name": "Allianz Hayat ve Emeklilik",
+      "category": "pension",
+      "subtype": "pension_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "allianz-yasam-ve-emeklilik",
+      "name": "Allianz Yaşam ve Emeklilik",
+      "category": "pension",
+      "subtype": "pension_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "anadolu-hayat-emeklilik",
+      "name": "Anadolu Hayat Emeklilik",
+      "category": "pension",
+      "subtype": "pension_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "agesa",
+      "name": "AgeSA",
+      "category": "pension",
+      "subtype": "pension_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "axa-hayat-ve-emeklilik",
+      "name": "AXA Hayat ve Emeklilik",
+      "category": "pension",
+      "subtype": "pension_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "bereket-emeklilik-ve-hayat",
+      "name": "Bereket Emeklilik ve Hayat",
+      "category": "pension",
+      "subtype": "pension_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "bnp-paribas-cardif-emeklilik",
+      "name": "BNP Paribas Cardif Emeklilik",
+      "category": "pension",
+      "subtype": "pension_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "bnp-paribas-cardif-hayat",
+      "name": "BNP Paribas Cardif Hayat",
+      "category": "pension",
+      "subtype": "pension_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "demir-saglik-ve-hayat",
+      "name": "Demir Sağlık ve Hayat",
+      "category": "pension",
+      "subtype": "pension_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "hdi-fiba-emeklilik-ve-hayat",
+      "name": "HDI Fiba Emeklilik ve Hayat",
+      "category": "pension",
+      "subtype": "pension_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "garanti-emeklilik-ve-hayat",
+      "name": "Garanti Emeklilik ve Hayat",
+      "category": "pension",
+      "subtype": "pension_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "katilim-emeklilik-ve-hayat",
+      "name": "Katılım Emeklilik ve Hayat",
+      "category": "pension",
+      "subtype": "pension_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "metlife-emeklilik",
+      "name": "MetLife Emeklilik",
+      "category": "pension",
+      "subtype": "pension_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "turkiye-hayat-ve-emeklilik",
+      "name": "Türkiye Hayat ve Emeklilik",
+      "category": "pension",
+      "subtype": "pension_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "turkiye-katilim-hayat",
+      "name": "Türkiye Katılım Hayat",
+      "category": "pension",
+      "subtype": "pension_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "qnb-saglik-hayat-sigorta-ve-emeklilik",
+      "name": "QNB Sağlık Hayat Sigorta ve Emeklilik",
+      "category": "pension",
+      "subtype": "pension_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "quick-hayat",
+      "name": "Quick Hayat",
+      "category": "pension",
+      "subtype": "pension_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "viennalife",
+      "name": "Viennalife",
+      "category": "pension",
+      "subtype": "pension_company",
+      "source_status": "not_found_yet"
+    },
+    {
+      "slug": "zurich-yasam-ve-emeklilik",
+      "name": "Zurich Yaşam ve Emeklilik",
+      "category": "pension",
+      "subtype": "pension_company",
+      "source_status": "not_found_yet"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+import sys
+import unittest
+from datetime import datetime, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from fetch_sites import SITES, due, links_of, read_campaign, to_read  # noqa: E402
+
+
+def known(read, end):
+    return {"last_read": read, "extracted": {"ends_on": end}}
+
+
+class Fetch(unittest.TestCase):
+    now = datetime(2026, 12, 30, tzinfo=timezone.utc)
+
+    def test_only_new_and_ended_pages_are_read(self):
+        k = {"a": known("2026-12-29T10:00:00+00:00", "2026-12-31"), "b": known("2026-12-28T10:00:00+00:00", "2026-12-28")}
+        self.assertEqual(to_read(["a", "b", "c"], k, self.now), ["c", "b"])
+
+    def test_every_page_is_read_again_in_new_month(self):
+        k = {"a": known("2026-12-31T10:00:00+00:00", "2027-06-30")}
+        self.assertEqual(to_read(["a"], k, datetime(2027, 1, 1, 9, tzinfo=timezone.utc)), ["a"])
+        self.assertEqual(to_read(["a"], {"a": known("2027-01-01T08:00:00+00:00", None)}, datetime(2027, 1, 1, 9, tzinfo=timezone.utc)), [])
+
+    def test_site_is_visited_once_a_day(self):
+        self.assertTrue(due({}, "teb", self.now))
+        self.assertFalse(due({"teb": {"at": "2026-12-29T10:00:00+00:00", "error": None}}, "teb", self.now))
+        self.assertTrue(due({"teb": {"at": "2026-12-29T20:00:00+00:00", "error": "HTTP 500"}}, "teb", self.now))
+
+    def test_page_text_stops_before_related_campaigns(self):
+        html = '<nav>Menü</nav><h1>Başlık</h1><ul><li>Birinci madde</li><li>İkinci</li></ul><h3>İlgili Kampanyalar</h3><p>Başka kampanya</p>'
+        self.assertEqual(read_campaign(SITES["akbank"], html), ("Başlık", "Birinci madde.\nİkinci."))
+        self.assertIsNone(read_campaign(SITES["akbank"], "<p>Yapı değişti</p>"))
+
+    def test_links_are_unique(self):
+        html = '<a href="/kampanyalar/bir">x</a><a href="/kampanyalar/bir">y</a><a href="/kampanyalar/iki?x=1">z</a>'
+        self.assertEqual(links_of(SITES["akbank"], html), ["https://www.akbank.com/kampanyalar/bir"])
+
+
+if __name__ == "__main__":
+    unittest.main()
