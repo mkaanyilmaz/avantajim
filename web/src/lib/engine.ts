@@ -2,7 +2,7 @@ export type BenefitKind =
   | 'discount' | 'statement_credit' | 'bonus' | 'chip_para' | 'points' | 'store_bonus' | 'installment'
   /** Tutarı hesaplanamayan ayrıcalık: ücretsiz üyelik, otopark, oranı uygulamada yazan kod */
   | 'perk';
-export type PaymentMethod = 'garantipay' | 'bonusflas' | 'mobile_contactless_or_qr' | 'mobile_contactless' | 'juzdan_qr' | 'teb_qr';
+export type PaymentMethod = 'garantipay' | 'bonusflas' | 'mobile_contactless_or_qr' | 'mobile_contactless' | 'juzdan_qr' | 'teb_qr' | 'chippin';
 export type Channel = 'store' | 'online';
 
 export interface Tier {

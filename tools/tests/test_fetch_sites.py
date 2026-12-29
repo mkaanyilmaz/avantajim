@@ -23,6 +23,10 @@ class Fetch(unittest.TestCase):
         self.assertEqual(to_read(["a"], k, datetime(2027, 1, 1, 9, tzinfo=timezone.utc)), ["a"])
         self.assertEqual(to_read(["a"], {"a": known("2027-01-01T08:00:00+00:00", None)}, datetime(2027, 1, 1, 9, tzinfo=timezone.utc)), [])
 
+    def test_archive_does_not_reread_ended_pages_daily(self):
+        k = {"a": known("2026-12-28T10:00:00+00:00", "2026-11-30"), "b": known("2026-12-20T10:00:00+00:00", "2026-11-30")}
+        self.assertEqual(to_read(["a", "b"], k, self.now, archive=True), ["b"])
+
     def test_site_is_visited_once_a_day(self):
         self.assertTrue(due({}, "teb", self.now))
         self.assertFalse(due({"teb": {"at": "2026-12-29T10:00:00+00:00", "error": None}}, "teb", self.now))

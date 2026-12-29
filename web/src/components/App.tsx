@@ -1,33 +1,15 @@
 import { useEffect, useId, useMemo, useState, type ReactNode } from 'react';
 import {
-  AKBANK_LEVELS, ALLIANZ_LEVELS, campaigns, cards, EMPTY, formatDate, membershipsOf, places, tl, todayInIstanbul, type PlaceOption, type Saved,
+  campaigns, EMPTY, formatDate, membershipsOf, places, tl, todayInIstanbul, type PlaceOption, type Saved,
 } from '../lib/data';
 import { findOffers, type Channel, type Offer } from '../lib/engine';
+import { loadWallet, saveWallet } from '../lib/wallet';
 import { BestOffer, OfferRow } from './OfferView';
 import PlacePicker from './PlacePicker';
 import WalletPanel from './WalletPanel';
 
-const STORAGE_KEY = 'avantajim.cuzdan.v1';
 const NARROW = '(max-width: 859px)';
 const CHANNELS: [Channel | null, string][] = [[null, 'Fark etmez'], ['store', 'Mağazada'], ['online', 'İnternette']];
-
-function loadWallet(): Saved {
-  try {
-    const raw = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? 'null');
-    if (!raw || !Array.isArray(raw.cards)) return EMPTY;
-    const known = new Set(cards.map((c) => c.id));
-    return {
-      cards: raw.cards.filter((c: { id: string }) => known.has(c?.id)).map((c: { id: string; troy?: boolean }) => ({ id: c.id, troy: !!c.troy })),
-      akbank: AKBANK_LEVELS.some((l) => l.id === raw.akbank) ? raw.akbank : 'none',
-      allianz: ALLIANZ_LEVELS.some((l) => l.id === raw.allianz) ? raw.allianz : 'none',
-      avansas: !!raw.avansas,
-      mobildeniz: !!raw.mobildeniz,
-      cepteteb: !!raw.cepteteb,
-    };
-  } catch {
-    return EMPTY;
-  }
-}
 
 /** "7.500", "7500" ve "7.500,50" yazımlarını okur. */
 const parseAmount = (s: string) => Number(s.replace(/\./g, '').replace(',', '.')) || 0;
@@ -57,11 +39,11 @@ export default function App() {
   }, []);
   useEffect(() => {
     if (!loaded) return;
-    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(wallet)); } catch { /* gizli pencerede kayıt kapalı olabilir */ }
+    saveWallet(wallet);
   }, [wallet, loaded]);
 
   const amount = parseAmount(amountText);
-  const walletSize = wallet.cards.length + [wallet.akbank !== 'none', wallet.allianz !== 'none', wallet.avansas, wallet.mobildeniz].filter(Boolean).length;
+  const walletSize = wallet.cards.length + [wallet.akbank !== 'none', wallet.allianz !== 'none', wallet.avansas, wallet.mobildeniz, wallet.cepteteb].filter(Boolean).length;
 
   const results = useMemo(() => {
     if (!place) return null;

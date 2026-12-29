@@ -203,5 +203,75 @@
   "id": "akbank-kart",
   "bank": "Akbank",
   "name": "Akbank Kart (banka kartı)"
+ },
+ {
+  "id": "yk-world",
+  "bank": "Yapı Kredi",
+  "name": "Worldcard, World Gold"
+ },
+ {
+  "id": "yk-platinum",
+  "bank": "Yapı Kredi",
+  "name": "World Platinum"
+ },
+ {
+  "id": "yk-crystal",
+  "bank": "Yapı Kredi",
+  "name": "Crystal"
+ },
+ {
+  "id": "yk-adios",
+  "bank": "Yapı Kredi",
+  "name": "Adios"
+ },
+ {
+  "id": "yk-adios-premium",
+  "bank": "Yapı Kredi",
+  "name": "Adios Premium"
+ },
+ {
+  "id": "yk-play",
+  "bank": "Yapı Kredi",
+  "name": "Play"
+ },
+ {
+  "id": "yk-opet",
+  "bank": "Yapı Kredi",
+  "name": "Opet Worldcard"
+ },
+ {
+  "id": "yk-fenerbahce",
+  "bank": "Yapı Kredi",
+  "name": "Fenerbahçe Worldcard"
+ },
+ {
+  "id": "yk-hepsiburada",
+  "bank": "Yapı Kredi",
+  "name": "Hepsiburada Premium Worldcard"
+ },
+ {
+  "id": "yk-yemeksepeti",
+  "bank": "Yapı Kredi",
+  "name": "Yemeksepeti Worldcard"
+ },
+ {
+  "id": "yk-koctas",
+  "bank": "Yapı Kredi",
+  "name": "Koçtaş Ustabilir Worldcard"
+ },
+ {
+  "id": "yk-eko",
+  "bank": "Yapı Kredi",
+  "name": "World Eko"
+ },
+ {
+  "id": "yk-tlcard",
+  "bank": "Yapı Kredi",
+  "name": "TLcard (banka kartı)"
+ },
+ {
+  "id": "yk-business",
+  "bank": "Yapı Kredi",
+  "name": "World Business"
  }
 ]

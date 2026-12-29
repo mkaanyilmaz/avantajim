@@ -1,0 +1,47 @@
+---
+import '@fontsource/barlow/400.css';
+import '@fontsource/barlow/600.css';
+import '@fontsource/barlow-condensed/600.css';
+import '@fontsource/barlow-condensed/800.css';
+import '../styles/global.css';
+import data from '../../../data/site/campaigns.json';
+
+interface Props { title: string; description: string }
+const { title, description } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const day = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', timeZone: 'UTC' });
+// Kaynaklar farklı yerlerde toplanır; hangisinin eskidiği görünsün.
+const NAMES: Record<string, string> = { paraf: 'Halkbank', kuveytturk: 'Kuveyt Türk', denizbank: 'DenizBank', allianz: 'Allianz 365', garanti: 'Garanti BBVA', akbank: 'Akbank', axess: 'Axess', teb: 'TEB', world: 'Yapı Kredi' };
+const updated = Object.entries(data.updated as Record<string, string>);
+const groups = [...new Set(updated.map(([, d]) => d))].sort().reverse()
+  .map((d) => `${day(d)}: ${updated.filter(([, x]) => x === d).map(([k]) => NAMES[k] ?? k).join(', ')}`).join('; ');
+const unread = data.unread as { title: string; url: string }[];
+---
+
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#ffd60a" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23ffd60a'/><path d='M7 25 14 7h4l7 18' fill='none' stroke='%23151515' stroke-width='4'/></svg>" />
+  </head>
+  <body>
+    <header class="top">
+      <div><a class="brand" href={base}>Avantajım</a><a href={`${base}tum-kampanyalar/`}>Tüm kampanyalar</a></div>
+    </header>
+    <main><slot /></main>
+    <footer>
+      <p>{data.campaigns.length} kampanya. Son güncelleme {groups}. Ödemeden önce koşulları bankanın sayfasından kontrol et.</p>
+      {unread.length > 0 && (
+        <details>
+          <summary>{unread.length} yeni kampanya kurallarla okunamadı, listeye girmedi</summary>
+          <ul>{unread.map((u) => <li><a href={u.url} target="_blank" rel="noopener noreferrer">{u.title}</a></li>)}</ul>
+        </details>
+      )}
+    </footer>
+  </body>
+</html>

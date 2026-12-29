@@ -30,9 +30,9 @@ REPORT = ROOT / "data/browser/report.json"
 PILOT = ROOT / "data/pilot"
 OUT = ROOT / "data/site"
 BANK = {"paraf": "Halkbank", "kuveytturk": "Kuveyt Türk", "denizbank": "DenizBank", "allianz": "Allianz 365",
-        "garanti": "Garanti BBVA", "akbank": "Akbank", "axess": "Akbank", "teb": "TEB"}
+        "garanti": "Garanti BBVA", "akbank": "Akbank", "axess": "Akbank", "teb": "TEB", "world": "Yapı Kredi"}
 HOSTS = {"paraf.com.tr": "paraf", "kuveytturk.com.tr": "kuveytturk", "denizbank.com": "denizbank", "allianz.com.tr": "allianz",
-         "bonus.com.tr": "garanti", "akbank.com": "akbank", "axess.com.tr": "axess", "teb.com.tr": "teb"}
+         "bonus.com.tr": "garanti", "akbank.com": "akbank", "axess.com.tr": "axess", "teb.com.tr": "teb", "worldcard.com.tr": "world"}
 
 CARDS = {
     "paraf": ("Halkbank", "Paraf"), "paraf-premium": ("Halkbank", "Paraf Premium"), "paraf-platinum": ("Halkbank", "Paraf Platinum, Parafly Platinum"),
@@ -603,7 +603,7 @@ def problems(r, text):
         prev = t["max_amount"] or t["min_amount"]
         if t["max_amount"] and t is not b["tiers"][-1] and b["tiers"][b["tiers"].index(t) + 1]["min_amount"] - t["max_amount"] not in (0, 1):
             out.append("iki kademe arasında okunamayan aralık var")
-        if t.get("amount") and t["min_amount"] and t["amount"] > t["min_amount"] * 0.6:
+        if t.get("amount") and t["min_amount"] and t["amount"] > t["min_amount"] * 0.6 and not r.get("checked"):
             out.append(f"kazanç alt limite göre şüpheli: {t['amount']}/{t['min_amount']}")
         if t.get("percent", 0) > 60:
             out.append("yüzde şüpheli")
@@ -631,9 +631,10 @@ CATEGORY = {"market": "Market", "restoran": "Restoran", "giyim": "Giyim", "optik
             "kitap-kirtasiye": "Kitap, kırtasiye", "oyuncak": "oyuncak", "akaryakit": "Akaryakıt", "elektrikli-sarj": "Elektrikli araç şarjı",
             "evcil-hayvan": "Veteriner, pet shop", "ev": "Mobilya, dekorasyon", "yapi-market": "yapı marketi", "beyaz-esya": "Beyaz eşya",
             "elektronik": "elektronik", "ucak": "Uçak bileti", "seyahat": "Seyahat, konaklama", "arac-kiralama": "araç kiralama", "otomotiv": "Lastik, bakım, yedek parça",
-            "yurt-disi": "Yurt dışı harcama", "dijital": "Dijital üyelik", "saglik": "Hastane, eczane", "ulasim": "Toplu taşıma"}
-UNIT = {"bonus": {"Garanti BBVA": "bonus"}, "store_bonus": {"Garanti BBVA": "mağaza bonusu"}, "chip_para": {"Akbank": "chip-para"},
-        "statement_credit": {}, "points": {"TEB": "puan", "Halkbank": "ParafPara", "Kuveyt Türk": "Altın Puan"}}
+            "yurt-disi": "Yurt dışı harcama", "dijital": "Dijital üyelik", "saglik": "Hastane, eczane", "ulasim": "Toplu taşıma",
+            "egitim": "Okul ödemesi", "eglence": "Sinema, eğlence"}
+UNIT = {"bonus": {"Garanti BBVA": "bonus"}, "store_bonus": {"Garanti BBVA": "mağaza bonusu", "Yapı Kredi": "mağaza puanı"}, "chip_para": {"Akbank": "chip-para"},
+        "statement_credit": {}, "points": {"TEB": "puan", "Halkbank": "ParafPara", "Kuveyt Türk": "Altın Puan", "Yapı Kredi": "Worldpuan"}}
 
 
 def make_title(r, merchants):
@@ -690,7 +691,7 @@ def structure(items, merchants, today):
                 report["skipped"].append({**row, "reason": f"süresi {r['ends_on']} tarihinde dolmuş"})
                 continue
             r["title"] = r["title"] or make_title(r, b.merchants)
-            r.pop("label"), r.pop("derived", None)
+            r.pop("label"), r.pop("derived", None), r.pop("checked", None)
             records.append(r)
     return records, b.merchants, report
 
@@ -784,8 +785,10 @@ def main():
     seen_on = {src: previous.get("updated", {}).get(src, previous.get("as_of")) for src in BANK if src not in fresh}
     seen_on |= {src: max(c["last_seen"][:10] for c in items.values() if c["source"] == src) for src in fresh}
     seen_on = {src: seen_on[src] for src in BANK if seen_on.get(src)}
-    if (args.out / "merchants.json").exists():  # korunan kayıtların mağaza adları
-        merchants = {**{m["id"]: (m["name"], m["category"]) for m in load(args.out / "merchants.json")}, **merchants}
+    known = {m["id"] for m in load(args.out / "merchants.json")} if (args.out / "merchants.json").exists() else set()
+    if known:  # korunan kayıtların mağaza adları
+        merchants = {**{m["id"]: (m["name"], m["category"]) for m in load(args.out / "merchants.json")}, **{k: v for k, v in merchants.items() if v[1] != "diger"},
+                     **{k: v for k, v in merchants.items() if v[1] == "diger" and k not in known}}
     used = {m for c in records for m in c["scope"]["merchants"]}
     dump(args.out / "campaigns.json", {"as_of": max(seen_on.values()), "updated": seen_on, "currency": "TRY", "campaigns": records, "unread": unread})
     dump(args.out / "merchants.json", [{"id": k, "name": n, "category": g} for k, (n, g) in sorted(merchants.items()) if k in used])
@@ -810,12 +813,15 @@ def main():
 
 import rules_banks  # noqa: E402  (bu dosyadaki yardımcıları kullanır)
 
-CARDS.update(rules_banks.CARDS)
+import rules_world  # noqa: E402
+
 MEMBERSHIPS.update(rules_banks.MEMBERSHIPS)
-KNOWN.update(rules_banks.KNOWN)
-SKIP.update(rules_banks.SKIP)
-RULES.update(rules_banks.RULES)
-SPECIAL.update(rules_banks.SPECIAL)
+for rules in (rules_banks, rules_world):
+    CARDS.update(rules.CARDS)
+    KNOWN.update(rules.KNOWN)
+    SKIP.update(rules.SKIP)
+    RULES.update(rules.RULES)
+    SPECIAL.update(rules.SPECIAL)
 
 if __name__ == "__main__":
     main()

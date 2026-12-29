@@ -12,7 +12,7 @@ Adres: `https://mkaanyilmaz.github.io/avantajim/`
 
 | Kaynak | Nerede toplanır | Siteye nasıl geçer |
 |---|---|---|
-| Garanti, Akbank, Axess, TEB | GitHub, her gün 06.17 ([collect.yml](../.github/workflows/collect.yml)); 12.47'de yalnızca sabah hata veren yeniden denenir | Kendiliğinden |
+| Garanti, Akbank, Axess, TEB, Yapı Kredi (World) | GitHub, her gün 06.17 ([collect.yml](../.github/workflows/collect.yml)); 12.47'de yalnızca sabah hata veren yeniden denenir | Kendiliğinden |
 | Halkbank, Kuveyt Türk, DenizBank, Allianz | Bu bilgisayardaki Chrome eklentisi | `python tools/publish.py` (`--dry-run` göndermeden gösterir) |
 
 - İki taraf yalnızca kendi kaynaklarını yeniler, ötekinin kayıtlarını korur.

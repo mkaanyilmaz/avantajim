@@ -8,7 +8,8 @@
   "garanti": "2026-12-29",
   "akbank": "2026-12-29",
   "axess": "2026-12-29",
-  "teb": "2026-12-29"
+  "teb": "2026-12-29",
+  "world": "2026-12-29"
  },
  "currency": "TRY",
  "campaigns": [
@@ -9465,7 +9466,7 @@
   },
   {
    "id": "05d257",
-   "title": "Ipekyol: 4 taksit",
+   "title": "İpekyol: 4 taksit",
    "bank": "Halkbank",
    "benefit": {
     "kind": "installment",
@@ -27481,6 +27482,11 @@
      "id": "turkcell-pasaj",
      "url": "https://www.teb.com.tr/sizin-icin/turkcell-pasaj",
      "seen_at": "2026-12-29"
+    },
+    {
+     "id": "troy-kartla-turkcell-pasajda-5000-tl-ve-uzeri-alisverise-500-tl-ticari-troy-kartla-50000-tl-ve-uzeri",
+     "url": "https://www.worldcard.com.tr/kampanyalar/troy-kartla-turkcell-pasajda-5000-tl-ve-uzeri-alisverise-500-tl-ticari-troy-kartla-50000-tl-ve-uzeri",
+     "seen_at": "2026-12-29"
     }
    ],
    "notes": [
@@ -28180,6 +28186,11 @@
      "id": "getir-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/getir-indirim",
      "seen_at": "2026-12-29"
+    },
+    {
+     "id": "troy-kart-sahipleri-getir-market-alisverisinde-250-tl-getirbuyuk-market-alisverisinde-500-tl-indirim",
+     "url": "https://www.worldcard.com.tr/kampanyalar/troy-kart-sahipleri-getir-market-alisverisinde-250-tl-getirbuyuk-market-alisverisinde-500-tl-indirim",
+     "seen_at": "2026-12-29"
     }
    ],
    "notes": [],
@@ -28247,6 +28258,11 @@
      "id": "getir-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/getir-indirim",
      "seen_at": "2026-12-29"
+    },
+    {
+     "id": "troy-kart-sahipleri-getir-market-alisverisinde-250-tl-getirbuyuk-market-alisverisinde-500-tl-indirim",
+     "url": "https://www.worldcard.com.tr/kampanyalar/troy-kart-sahipleri-getir-market-alisverisinde-250-tl-getirbuyuk-market-alisverisinde-500-tl-indirim",
+     "seen_at": "2026-12-29"
     }
    ],
    "notes": [],
@@ -28313,6 +28329,11 @@
     {
      "id": "idefix-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/idefix-indirim",
+     "seen_at": "2026-12-29"
+    },
+    {
+     "id": "troy-kartla-idefixte-5000-tl-ve-uzeri-alisverise-500-tl-ticari-troy-kartla-50000-tl-ve-uzeri-alisver",
+     "url": "https://www.worldcard.com.tr/kampanyalar/troy-kartla-idefixte-5000-tl-ve-uzeri-alisverise-500-tl-ticari-troy-kartla-50000-tl-ve-uzeri-alisver",
      "seen_at": "2026-12-29"
     }
    ],
@@ -37408,6 +37429,11 @@
      "id": "avansas-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/avansas-indirim",
      "seen_at": "2026-12-29"
+    },
+    {
+     "id": "troy-kartla-avansascomda-6000-tl-ve-uzeri-alisverise-1000-tl-indirim-avansasprocomda-15000-tl-ve-uze",
+     "url": "https://www.worldcard.com.tr/kampanyalar/troy-kartla-avansascomda-6000-tl-ve-uzeri-alisverise-1000-tl-indirim-avansasprocomda-15000-tl-ve-uze",
+     "seen_at": "2026-12-29"
     }
    ],
    "notes": [
@@ -37483,6 +37509,11 @@
     {
      "id": "chippin",
      "url": "https://www.teb.com.tr/sizin-icin/chippin",
+     "seen_at": "2026-12-29"
+    },
+    {
+     "id": "troy-kartla-chippin-uye-isyerlerinden-chippin-uzerinden-yapilan-alisverislerde-1500-tlye-varan-chipp",
+     "url": "https://www.worldcard.com.tr/kampanyalar/troy-kartla-chippin-uye-isyerlerinden-chippin-uzerinden-yapilan-alisverislerde-1500-tlye-varan-chipp",
      "seen_at": "2026-12-29"
     }
    ],
@@ -40257,7 +40288,8050 @@
      "Kampanya yalnızca bankanın mesajla haber verdiği müşterilere açık; sana gelip gelmediğine bak."
     ]
    }
+  },
+  {
+   "id": "739bda",
+   "title": "Özdilekteyim: 350 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 3500,
+      "max_amount": null,
+      "amount": 350
+     }
+    ],
+    "max_total": 350,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "ozdilekteyim"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-18",
+   "ends_on": "2027-01-20",
+   "sources": [
+    {
+     "id": "18-aralik-2026-–-20-ocak-2027-tarihleri-arasinda-worldcard-ile-ozdilek-magazalarindan-ve-marketlerin",
+     "url": "https://www.worldcard.com.tr/kampanyalar/18-aralik-2026-–-20-ocak-2027-tarihleri-arasinda-worldcard-ile-ozdilek-magazalarindan-ve-marketlerin",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "517542",
+   "title": "Penti: 235 TL mağaza puanı",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 1500,
+      "max_amount": null,
+      "amount": 235
+     }
+    ],
+    "max_total": 235,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "penti"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-14",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worldun-35-yilina-ozel-pentide-235-tl-penti-puan-aralik",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-pentide-235-tl-penti-puan-aralik",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "6d72a4",
+   "title": "Beko: 750 TL'ye varan Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 40000,
+      "max_amount": null,
+      "amount": 500
+     },
+     {
+      "min_amount": 60000,
+      "max_amount": null,
+      "amount": 750
+     }
+    ],
+    "max_total": 750,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "beko"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "chippin",
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-04",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "chippin-beko-islemlerinde-750-tl-ye-varan-worldpuan-firsati-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/chippin-beko-islemlerinde-750-tl-ye-varan-worldpuan-firsati-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "36ba04",
+   "title": "Adidas: 635 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 6000,
+      "max_amount": null,
+      "amount": 635
+     }
+    ],
+    "max_total": 635,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "adidas"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-21",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "adidasta-635-tl-worldpuan",
+     "url": "https://www.worldcard.com.tr/kampanyalar/adidasta-635-tl-worldpuan",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "d537b2",
+   "title": "MediaMarkt: 2.035 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 25000,
+      "max_amount": null,
+      "amount": 2035
+     }
+    ],
+    "max_total": 2035,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "mediamarkt"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-21",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worlde-ozel-mediamarktta-2035-tl-worldpuan",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worlde-ozel-mediamarktta-2035-tl-worldpuan",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Ayrıca 9 taksite kadar seçenek var."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "e0fbc8",
+   "title": "Tüm alışverişler: 500 TL'ye varan Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 1500,
+      "max_amount": null,
+      "amount": 50
+     }
+    ],
+    "max_total": 500,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [],
+    "all_merchants": true,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard",
+     "yk-business"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "mobile_contactless_or_qr",
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "posta-tr-karekod-veya-nfc-mobil-odeme-ile-world-uye-isyerlerinden-yapacaginiz-1500-tl",
+     "url": "https://www.worldcard.com.tr/kampanyalar/posta-tr-karekod-veya-nfc-mobil-odeme-ile-world-uye-isyerlerinden-yapacaginiz-1500-tl",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "933657",
+   "title": "Arçelik: 750 TL'ye varan Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 40000,
+      "max_amount": null,
+      "amount": 500
+     },
+     {
+      "min_amount": 60000,
+      "max_amount": null,
+      "amount": 750
+     }
+    ],
+    "max_total": 750,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "arcelik"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "chippin",
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-04",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "chippin-arcelik-islemlerinde-750-tl-ye-varan-worldpuan-firsati-aralik",
+     "url": "https://www.worldcard.com.tr/kampanyalar/chippin-arcelik-islemlerinde-750-tl-ye-varan-worldpuan-firsati-aralik",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "707497",
+   "title": "D&R: 1.000 TL'ye varan indirim",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 1000,
+      "max_amount": null,
+      "amount": 200
+     }
+    ],
+    "max_total": 1000,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "dr"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [
+     "troy"
+    ],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-11-25",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "troy-kartla-dandrda-1000-tl-ve-uzeri-alisverislerinize-200-tl-toplamda-1000-tl-indirim-kazanma-firsa",
+     "url": "https://www.worldcard.com.tr/kampanyalar/troy-kartla-dandrda-1000-tl-ve-uzeri-alisverislerinize-200-tl-toplamda-1000-tl-indirim-kazanma-firsa",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "a31f40",
+   "title": "Koçtaş: 335 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 3500,
+      "max_amount": null,
+      "amount": 335
+     }
+    ],
+    "max_total": 335,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "koctas"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-04",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "koctasta-3500-tl-ve-uzeri-alisveriste-335-tl-worldpuan",
+     "url": "https://www.worldcard.com.tr/kampanyalar/koctasta-3500-tl-ve-uzeri-alisveriste-335-tl-worldpuan",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "f89934",
+   "title": "Çift Geyik Karaca: 1.035 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 15000,
+      "max_amount": null,
+      "amount": 1035
+     }
+    ],
+    "max_total": 1035,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "cift-geyik-karaca"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worldun-35-yilina-ozel-cift-geyik-karaca-1035-tl-worldpuan-ustelik-4-taksit-aralik",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-cift-geyik-karaca-1035-tl-worldpuan-ustelik-4-taksit-aralik",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Ayrıca 4 taksite kadar seçenek var."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "a63fac",
+   "title": "Penti: 235 TL mağaza puanı",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 2000,
+      "max_amount": null,
+      "amount": 235
+     }
+    ],
+    "max_total": 235,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "penti"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-07",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worldun-35-yilina-ozel-penticomda-235-tl-penti-puan",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-penticomda-235-tl-penti-puan",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "0653f3",
+   "title": "Kanyon: 1.335 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 10000,
+      "max_amount": null,
+      "amount": 1335
+     }
+    ],
+    "max_total": 1335,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": true,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "kanyon"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-10",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "kanyonda-yapacaginiz-toplamda-10000-tl-ve-uzeri-alisverislerinize-1300-tl-worldpuan-worldun-35-yilin",
+     "url": "https://www.worldcard.com.tr/kampanyalar/kanyonda-yapacaginiz-toplamda-10000-tl-ve-uzeri-alisverislerinize-1300-tl-worldpuan-worldun-35-yilin",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "cf9dca",
+   "title": "idefix: 235 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 3500,
+      "max_amount": null,
+      "amount": 235
+     }
+    ],
+    "max_total": 235,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "idefix"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-03",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worldun-35-yilina-ozel-wwwidefixcomda-ve-idefix-mobil-uygulamasinda-235-tl-worldpuan-ustelik-4-taksi",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-wwwidefixcomda-ve-idefix-mobil-uygulamasinda-235-tl-worldpuan-ustelik-4-taksi",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Ayrıca 4 taksite kadar seçenek var."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "229cf3",
+   "title": "WAT Mobilite: 435 TL'ye varan Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 400,
+      "max_amount": null,
+      "amount": 100
+     }
+    ],
+    "max_total": 435,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "wat-mobilite"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worldun-35-yilina-ozel-wat-mobilitede-400-tl-ve-uzeri-harcamaya-435-tlye-varan-worldpuan-aralik",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-wat-mobilitede-400-tl-ve-uzeri-harcamaya-435-tlye-varan-worldpuan-aralik",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "452b9a",
+   "title": "Continental: 6 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "continental"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worlde-ozel-continentalde-6-aya-varan-taksit-firsati-aralik",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worlde-ozel-continentalde-6-aya-varan-taksit-firsati-aralik",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "4a39cc",
+   "title": "A101: 6 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "a101"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "a101de-pesin-fiyatina-6-aya-varan-taksit-aralik",
+     "url": "https://www.worldcard.com.tr/kampanyalar/a101de-pesin-fiyatina-6-aya-varan-taksit-aralik",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Taksit sayısı ürüne göre değişebilir."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "847d2e",
+   "title": "Jo Malone London: %25 indirim",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 25
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "jo-malone-london"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-adios-premium",
+     "yk-adios",
+     "yk-crystal",
+     "yk-platinum"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "jo-malone-london-alisverisinize-25-indirim",
+     "url": "https://www.worldcard.com.tr/kampanyalar/jo-malone-london-alisverisinize-25-indirim",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "74cf3c",
+   "title": "CarrefourSA: 150 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 1000,
+      "max_amount": null,
+      "amount": 150
+     }
+    ],
+    "max_total": 150,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 3,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "carrefoursa"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "chippin",
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "carrefoursada-chippin-uygulamasi-uzerinden-3-farkli-gunde-yapacaginiz-1000-tl-ve-uzeri-alisverisiniz",
+     "url": "https://www.worldcard.com.tr/kampanyalar/carrefoursada-chippin-uygulamasi-uzerinden-3-farkli-gunde-yapacaginiz-1000-tl-ve-uzeri-alisverisiniz",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "c5c066",
+   "title": "Network: 2.000 TL'ye varan Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 15000,
+      "max_amount": null,
+      "amount": 1000
+     },
+     {
+      "min_amount": 30000,
+      "max_amount": null,
+      "amount": 2000
+     }
+    ],
+    "max_total": 2000,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "network"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-03",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worlde-ozel-networkte-3000-tlye-varan-worldpuan",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worlde-ozel-networkte-3000-tlye-varan-worldpuan",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Chippin ile ödersen ek 1.000 TL kazanabilirsin; koşulu sayfada."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "524201",
+   "title": "Beymen Club: 3.035 TL'ye varan Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 15000,
+      "max_amount": null,
+      "amount": 1035
+     },
+     {
+      "min_amount": 30000,
+      "max_amount": null,
+      "amount": 3035
+     }
+    ],
+    "max_total": 3035,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "beymen-club"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-03",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worldun-35yilina-ozel-beymen-clubda-3035-tlye-varan-worldpuan-kasim",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35yilina-ozel-beymen-clubda-3035-tlye-varan-worldpuan-kasim",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "390db0",
+   "title": "Yurt dışı siteler: 250 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 5000,
+      "max_amount": null,
+      "amount": 250
+     }
+    ],
+    "max_total": 250,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "yurt-disi"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [
+     "mastercard"
+    ],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "mastercard-logolu-kartiniz-ile-yapacaginiz-yurt-disi-online-alisverislerde-250-tl-puan-aralik",
+     "url": "https://www.worldcard.com.tr/kampanyalar/mastercard-logolu-kartiniz-ile-yapacaginiz-yurt-disi-online-alisverislerde-250-tl-puan-aralik",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Yalnızca bankada 1 milyon TL ve üzeri varlığı olanlara."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "9702e4",
+   "title": "LCW Cafe: 250 TL indirim",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 250,
+      "max_amount": null,
+      "amount": 250
+     }
+    ],
+    "max_total": 250,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "lcw-cafe"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worlde-ozel-lcw-cafede-250-tl-indirim",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worlde-ozel-lcw-cafede-250-tl-indirim",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Yalnızca Malatya'daki LCW Cafe'de."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "f7cfdb",
+   "title": "Migros: 150 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 1000,
+      "max_amount": null,
+      "amount": 150
+     }
+    ],
+    "max_total": 150,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 3,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "migros"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "chippin",
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "migrosta-chippin-uygulamasi-uzerinden-3-farkli-gunde-yapacaginiz-1000-tl-ve-uzeri-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/migrosta-chippin-uygulamasi-uzerinden-3-farkli-gunde-yapacaginiz-1000-tl-ve-uzeri-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "bf4426",
+   "title": "LC Waikiki: 500 TL'ye varan Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 2500,
+      "max_amount": null,
+      "amount": 250
+     },
+     {
+      "min_amount": 5000,
+      "max_amount": null,
+      "amount": 500
+     }
+    ],
+    "max_total": 500,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "lc-waikiki"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "koctas-ustabilir-worldcarda-ozel-lc-waikiki-magazalarinda-500-tlye-varan-worldpuan-ustelik-pesin",
+     "url": "https://www.worldcard.com.tr/kampanyalar/koctas-ustabilir-worldcarda-ozel-lc-waikiki-magazalarinda-500-tlye-varan-worldpuan-ustelik-pesin",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Ayrıca 6 taksite kadar seçenek var."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "a9b971",
+   "title": "Kahve Dünyası: 50 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 250,
+      "max_amount": null,
+      "amount": 50
+     }
+    ],
+    "max_total": 50,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "kahve-dunyasi"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "chippin",
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "kahve-dunyasinda-chippin-uygulamasi-uzerinden-yapacaginiz-250-tl-ve-uzeri-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/kahve-dunyasinda-chippin-uygulamasi-uzerinden-yapacaginiz-250-tl-ve-uzeri-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "f72158",
+   "title": "D&R: 335 TL mağaza puanı",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 1500,
+      "max_amount": null,
+      "amount": 335
+     }
+    ],
+    "max_total": 335,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "dr"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worldun-35-yilina-ozel-dandrda-335-tl-dandr-puan-ustelik-7-taksit-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-dandrda-335-tl-dandr-puan-ustelik-7-taksit-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Ayrıca 7 taksite kadar seçenek var."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "fde849",
+   "title": "World Cinezone sinemaları: %10 indirim",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 10
+     }
+    ],
+    "max_total": 500,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "world-cinezone"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "world-cinezone-sinema-biletlerinde-10-indirim-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/world-cinezone-sinema-biletlerinde-10-indirim-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "37fa02",
+   "title": "Divan Pastaneleri: 335 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 2500,
+      "max_amount": null,
+      "amount": 335
+     }
+    ],
+    "max_total": 335,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "divanpastaneleri"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "divanpastanelericomtrde-335-tl-worldpuan-aralik",
+     "url": "https://www.worldcard.com.tr/kampanyalar/divanpastanelericomtrde-335-tl-worldpuan-aralik",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "ccfb84",
+   "title": "Machka: 900 TL mağaza puanı",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 6000,
+      "max_amount": null,
+      "amount": 900
+     }
+    ],
+    "max_total": 900,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "machka"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "machkada-900-tl-machka-puan-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/machkada-900-tl-machka-puan-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Chippin ile ödersen ek 50 TL kazanabilirsin; koşulu sayfada."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "474083",
+   "title": "Twist: 750 TL mağaza puanı",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 4500,
+      "max_amount": null,
+      "amount": 750
+     }
+    ],
+    "max_total": 750,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "twist"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "twistte-750-tl-twist-puan-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/twistte-750-tl-twist-puan-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Chippin ile ödersen ek 50 TL kazanabilirsin; koşulu sayfada."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "926150",
+   "title": "İpekyol: 750 TL mağaza puanı",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 4500,
+      "max_amount": null,
+      "amount": 750
+     }
+    ],
+    "max_total": 750,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "ipekyol"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "ipekyolda-750-tl-ipekyol-puan-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/ipekyolda-750-tl-ipekyol-puan-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Chippin ile ödersen ek 50 TL kazanabilirsin; koşulu sayfada."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "27c2d7",
+   "title": "e-Hamal: 535 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 3000,
+      "max_amount": null,
+      "amount": 535
+     }
+    ],
+    "max_total": 535,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "e-hamal"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worldun-35-yilina-ozel-e-hamalcomda-3000-tl-alisverisinize-535-tl-worldpuan-ve-500-tl-indirim",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-e-hamalcomda-3000-tl-alisverisinize-535-tl-worldpuan-ve-500-tl-indirim",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "0ced83",
+   "title": "Kiğılı: 635 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 5000,
+      "max_amount": null,
+      "amount": 635
+     }
+    ],
+    "max_total": 635,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "kigili"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worldun-35-yilina-ozel-kigilida-635-tl-worldpuan-ustelik-6-taksit-aralik",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-kigilida-635-tl-worldpuan-ustelik-6-taksit-aralik",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Ayrıca 6 taksite kadar seçenek var."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "00ab8f",
+   "title": "Zsa Zsa Zsu: 535 TL mağaza puanı",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 5000,
+      "max_amount": null,
+      "amount": 535
+     }
+    ],
+    "max_total": 535,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "zsa-zsa-zsu"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "30015750313-zsa-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/30015750313-zsa-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "6a9894",
+   "title": "Casper: 5.035 TL'ye varan Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 35000,
+      "max_amount": null,
+      "amount": 3535
+     },
+     {
+      "min_amount": 50000,
+      "max_amount": null,
+      "amount": 5035
+     }
+    ],
+    "max_total": 5035,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "casper"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-02",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worldun-35-yilina-ozel-caspercomtrde-5035-tlye-varan-worldpuan-ustelik-pesin-fiyatina-6-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-caspercomtrde-5035-tlye-varan-worldpuan-ustelik-pesin-fiyatina-6-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Ayrıca 6 taksite kadar seçenek var."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "f4e03b",
+   "title": "Okul ödemesi: 3 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 100000,
+      "max_amount": null,
+      "installments": 3
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "egitim"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "30015700379-pit-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/30015700379-pit-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Yalnızca seçili okullarda."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "f50dcc",
+   "title": "Yapı Kredi Yayınları: 4 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 4
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "yapi-kredi-yayinlari"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "yapi-kredi-yayinlarinda-pesin-fiyatina-4-aya-varan-taksit-aralik",
+     "url": "https://www.worldcard.com.tr/kampanyalar/yapi-kredi-yayinlarinda-pesin-fiyatina-4-aya-varan-taksit-aralik",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Taksit sayısı ürüne göre değişebilir."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "701144",
+   "title": "Divarese: 500 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 10000,
+      "max_amount": null,
+      "amount": 500
+     }
+    ],
+    "max_total": 500,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "divarese"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-03",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worlde-ozel-divaresede-1000-tlye-varan-worldpuan",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worlde-ozel-divaresede-1000-tlye-varan-worldpuan",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Chippin ile ödersen ek 500 TL kazanabilirsin; koşulu sayfada."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "56f4f0",
+   "title": "Saat&Saat: 3.035 TL mağaza puanı",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 15000,
+      "max_amount": null,
+      "amount": 3035
+     }
+    ],
+    "max_total": 3035,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "saat-saat"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worldun-35-yilina-ozel-saatandsaatte-3035-tl-saatandsaat-puan",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-saatandsaatte-3035-tl-saatandsaat-puan",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "545f4e",
+   "title": "Setur: 1.000 TL'ye varan Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 45000,
+      "max_amount": 69999,
+      "amount": 500
+     },
+     {
+      "min_amount": 70000,
+      "max_amount": 119999,
+      "amount": 500
+     },
+     {
+      "min_amount": 120000,
+      "max_amount": null,
+      "amount": 1000
+     }
+    ],
+    "max_total": 1000,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "setur"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "seturdan-yapilacak-secili-otel-ve-tur-rezervasyonlarina-size-ozel-1000-tlye-varan-ek-worldpuan",
+     "url": "https://www.worldcard.com.tr/kampanyalar/seturdan-yapilacak-secili-otel-ve-tur-rezervasyonlarina-size-ozel-1000-tlye-varan-ek-worldpuan",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Yalnızca seçili otel ve turlarda.",
+    "Ayrıca 3 taksite kadar seçenek var."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "12a627",
+   "title": "Yurt dışında kartla ödeme: 2.500 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 60000,
+      "max_amount": null,
+      "amount": 2500
+     }
+    ],
+    "max_total": 2500,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": true,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "yurt-disi"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [
+     "mastercard"
+    ],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "mastercard-logolu-kartiniz-ile-yurt-disinda-yapacaginiz-alisverislerde-toplamda-2500-tl-puan-aralik",
+     "url": "https://www.worldcard.com.tr/kampanyalar/mastercard-logolu-kartiniz-ile-yurt-disinda-yapacaginiz-alisverislerde-toplamda-2500-tl-puan-aralik",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Yalnızca bankada 1 milyon TL ve üzeri varlığı olanlara."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "f8253f",
+   "title": "Restoran: 600 TL'ye varan Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 2000,
+      "max_amount": null,
+      "amount": 100
+     }
+    ],
+    "max_total": 600,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "restoran"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "restoran-harcamalariniza-toplamda-600-tlye-varan-worldpuan-hediye-aralik",
+     "url": "https://www.worldcard.com.tr/kampanyalar/restoran-harcamalariniza-toplamda-600-tlye-varan-worldpuan-hediye-aralik",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "194840",
+   "title": "Setur Duty Free: 1.035 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 5000,
+      "max_amount": null,
+      "amount": 1035
+     }
+    ],
+    "max_total": 1035,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "setur-duty-free"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worldun-35-yilina-ozel-setur-duty-freelerde-1035-tlye-varan-worldpuan",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-setur-duty-freelerde-1035-tlye-varan-worldpuan",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "dd140f",
+   "title": "Setur: 5.535 TL'ye varan Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 35000,
+      "max_amount": 69999,
+      "amount": 2535
+     },
+     {
+      "min_amount": 70000,
+      "max_amount": null,
+      "amount": 5535
+     }
+    ],
+    "max_total": 5535,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "setur"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worldun-35-yilina-ozel-seturdan-yapi-kredi-mobil-seyahat-planla-rezervasyonlarina-5535-tlye-varan-wo",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-seturdan-yapi-kredi-mobil-seyahat-planla-rezervasyonlarina-5535-tlye-varan-wo",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "094460",
+   "title": "Setur: 7.535 TL'ye varan Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 45000,
+      "max_amount": 69999,
+      "amount": 2535
+     },
+     {
+      "min_amount": 70000,
+      "max_amount": 119999,
+      "amount": 5535
+     },
+     {
+      "min_amount": 120000,
+      "max_amount": null,
+      "amount": 7535
+     }
+    ],
+    "max_total": 7535,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "setur"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worldun-35-yilina-ozel-seturdan-yapilacak-secili-otel-ve-tur-rezervasyonlarina-7535-tlye-varan-world",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-seturdan-yapilacak-secili-otel-ve-tur-rezervasyonlarina-7535-tlye-varan-world",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Yalnızca seçili otel ve turlarda.",
+    "Ayrıca 3 taksite kadar seçenek var."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "679db3",
+   "title": "TatilBudur: 7.535 TL'ye varan Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 45000,
+      "max_amount": 69999,
+      "amount": 2535
+     },
+     {
+      "min_amount": 70000,
+      "max_amount": 119999,
+      "amount": 5535
+     },
+     {
+      "min_amount": 120000,
+      "max_amount": null,
+      "amount": 7535
+     }
+    ],
+    "max_total": 7535,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "tatilbudur"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worldun-35-yilina-ozel-tatilbudurdan-yapilacak-rezervasyonlarda-7535-tlye-varan-worldpuan-aralik",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-tatilbudurdan-yapilacak-rezervasyonlarda-7535-tlye-varan-worldpuan-aralik",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Ayrıca 3 taksite kadar seçenek var."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "e170cb",
+   "title": "Restoran: 100 TL'ye varan Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 200,
+      "max_amount": null,
+      "amount": 50
+     }
+    ],
+    "max_total": 100,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "restoran"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "chippin",
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "burger-king®-popeyes®-arbys®-usta-donerci®-sbarro®-subway®-ve-usta-pideci®-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/burger-king®-popeyes®-arbys®-usta-donerci®-sbarro®-subway®-ve-usta-pideci®-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "89ad70",
+   "title": "Kim Market: 150 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 500,
+      "max_amount": null,
+      "amount": 150
+     }
+    ],
+    "max_total": 150,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 3,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "kim-market"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "chippin",
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "kim-markette-chippin-uygulamasi-uzerinden-3-farkli-gunde-tek-seferde-yapilacak-500-tl-ve-uzeri",
+     "url": "https://www.worldcard.com.tr/kampanyalar/kim-markette-chippin-uygulamasi-uzerinden-3-farkli-gunde-tek-seferde-yapilacak-500-tl-ve-uzeri",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "ab181a",
+   "title": "LC Waikiki: 1.035 TL'ye varan Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 2500,
+      "max_amount": null,
+      "amount": 535
+     },
+     {
+      "min_amount": 5000,
+      "max_amount": null,
+      "amount": 1035
+     }
+    ],
+    "max_total": 1035,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "lc-waikiki"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worldun-35yilina-ozel-lc-waikikide-1035-tlye-varan-worldpuan-ustelik-pesin-fiyatina-6-taksit-aralik",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35yilina-ozel-lc-waikikide-1035-tlye-varan-worldpuan-ustelik-pesin-fiyatina-6-taksit-aralik",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Ayrıca 6 taksite kadar seçenek var."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "4758de",
+   "title": "AVIS: 3 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 3
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "avis"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "yapi-kredi-worlde-ozel-aviste-sabit-fiyatla-arac-kiralama-ve-pesin-fiyatina-3-taksit-firsati-aralik",
+     "url": "https://www.worldcard.com.tr/kampanyalar/yapi-kredi-worlde-ozel-aviste-sabit-fiyatla-arac-kiralama-ve-pesin-fiyatina-3-taksit-firsati-aralik",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "a1a2c0",
+   "title": "Duty Free: 1.500 TL'ye varan Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 5000,
+      "max_amount": null,
+      "amount": 750
+     }
+    ],
+    "max_total": 1500,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "yurt-disi"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [
+     "mastercard"
+    ],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "mastercard-logolu-kartiniz-ile-yurt-disindaki-duty-freelerde-toplamda-1500-tlye-varan-puan-aralik",
+     "url": "https://www.worldcard.com.tr/kampanyalar/mastercard-logolu-kartiniz-ile-yurt-disindaki-duty-freelerde-toplamda-1500-tlye-varan-puan-aralik",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Yalnızca bankada 1 milyon TL ve üzeri varlığı olanlara."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "b1604e",
+   "title": "Yurt dışında kartla ödeme: 1.250 TL indirim",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 30000,
+      "max_amount": null,
+      "amount": 1250
+     }
+    ],
+    "max_total": 1250,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": true,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "yurt-disi"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [
+     "mastercard"
+    ],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "mastercard-logolu-kartiniz-ile-yurt-disindaki-fiziki-poslardan-toplamda-yapacaginiz-30000-tl-aralik",
+     "url": "https://www.worldcard.com.tr/kampanyalar/mastercard-logolu-kartiniz-ile-yurt-disindaki-fiziki-poslardan-toplamda-yapacaginiz-30000-tl-aralik",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Yalnızca bankada 1 milyon TL ve üzeri varlığı olanlara.",
+    "Önce Yapı Kredi Mobil'den yurt dışı çıkış harcını ödemen gerekir."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "29e221",
+   "title": "Happy Center: 150 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 500,
+      "max_amount": null,
+      "amount": 150
+     }
+    ],
+    "max_total": 150,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 3,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "happy-center"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "chippin",
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "happy-centerda-chippin-uygulamasi-uzerinden-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/happy-centerda-chippin-uygulamasi-uzerinden-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "91b9c1",
+   "title": "Biletix: 335 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 2500,
+      "max_amount": null,
+      "amount": 335
+     }
+    ],
+    "max_total": 335,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "biletix"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worldun-35-yilina-ozel-biletixte-335-tl-worldpuan-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-biletixte-335-tl-worldpuan-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "f852d3",
+   "title": "North Sails: 835 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 8000,
+      "max_amount": null,
+      "amount": 835
+     }
+    ],
+    "max_total": 835,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "north-sails"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worldun-35-yilina-ozel-north-sailste-835-tl-worldpuan",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-north-sailste-835-tl-worldpuan",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "f6baca",
+   "title": "Abdullah Kiğılı: 1.035 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 8000,
+      "max_amount": null,
+      "amount": 1035
+     }
+    ],
+    "max_total": 1035,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "abdullah-kigili"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worldun-35-yilina-ozel-abdullah-kigilida-1035-tl-worldpuan-ustelik-6-taksit-firsati-aralik",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-abdullah-kigilida-1035-tl-worldpuan-ustelik-6-taksit-firsati-aralik",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Ayrıca 6 taksite kadar seçenek var."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "135aff",
+   "title": "Jo Malone London: 1.035 TL'ye varan Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 3500,
+      "max_amount": null,
+      "amount": 385
+     },
+     {
+      "min_amount": 7000,
+      "max_amount": null,
+      "amount": 1035
+     }
+    ],
+    "max_total": 1035,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "jo-malone-london"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worldun-35-yilina-ozel-jo-malone-londonda-1035-tlye-varan-worldpuan-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-jo-malone-londonda-1035-tlye-varan-worldpuan-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "8724b9",
+   "title": "Opet: 120 TL'ye varan mağaza puanı",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 800,
+      "max_amount": null,
+      "amount": 40
+     }
+    ],
+    "max_total": 120,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "opet"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-opet"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "opet-worldcard-ile-800-tl-ve-uzeri-akaryakit-veya-otogaz-aliminda-40-tl-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/opet-worldcard-ile-800-tl-ve-uzeri-akaryakit-veya-otogaz-aliminda-40-tl-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "d31a26",
+   "title": "Uçak bileti: 400 TL mağaza puanı",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 4000,
+      "max_amount": null,
+      "amount": 400
+     }
+    ],
+    "max_total": 400,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "ucak"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-opet"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "turk-hava-yollari-ajet-pegasus-ve-sunexpresste-4000-tl-ve-uzeri-harcamaniza-400-tl-opet-puan-aralik",
+     "url": "https://www.worldcard.com.tr/kampanyalar/turk-hava-yollari-ajet-pegasus-ve-sunexpresste-4000-tl-ve-uzeri-harcamaniza-400-tl-opet-puan-aralik",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Kazanç Opet Puan olarak yüklenir, Opet'te harcanır."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "a4e49f",
+   "title": "Lastik, bakım, yedek parça: 45 TL'ye varan mağaza puanı",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 200,
+      "max_amount": null,
+      "amount": 15
+     }
+    ],
+    "max_total": 45,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "otomotiv"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-opet"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "arac-yikama-sektorundeki-her-200-tl-ve-uzeri-harcamaniza-15-tl-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/arac-yikama-sektorundeki-her-200-tl-ve-uzeri-harcamaniza-15-tl-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Kazanç Opet Puan olarak yüklenir, Opet'te harcanır."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "fac905",
+   "title": "Araç kiralama: 200 TL mağaza puanı",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 3000,
+      "max_amount": null,
+      "amount": 200
+     }
+    ],
+    "max_total": 200,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "arac-kiralama"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-opet"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "arac-kiralama-sektorundeki-3000-tl-ve-uzeri-harcamaniza-200-tl-opet-puan-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/arac-kiralama-sektorundeki-3000-tl-ve-uzeri-harcamaniza-200-tl-opet-puan-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Kazanç Opet Puan olarak yüklenir, Opet'te harcanır."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "7374f2",
+   "title": "Lastik, bakım, yedek parça: 150 TL mağaza puanı",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 3000,
+      "max_amount": null,
+      "amount": 150
+     }
+    ],
+    "max_total": 150,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "otomotiv"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-opet"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "arac-bakim-sektorundeki-3000-tl-ve-uzeri-harcamaniza-150-tl-opet-puan-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/arac-bakim-sektorundeki-3000-tl-ve-uzeri-harcamaniza-150-tl-opet-puan-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Kazanç Opet Puan olarak yüklenir, Opet'te harcanır."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "c72956",
+   "title": "Hatemoğlu: 1.035 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 10000,
+      "max_amount": null,
+      "amount": 1035
+     }
+    ],
+    "max_total": 1035,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "hatemoglu"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worldun-35-yilina-ozel-hatemoglunda-1035-tl-worldpuan-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worldun-35-yilina-ozel-hatemoglunda-1035-tl-worldpuan-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "4003b5",
+   "title": "Vakko: 4.000 TL'ye varan Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 20000,
+      "max_amount": null,
+      "amount": 2000
+     },
+     {
+      "min_amount": 40000,
+      "max_amount": null,
+      "amount": 4000
+     }
+    ],
+    "max_total": 4000,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "vakko"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-03",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "vakkoda-4000-tlye-varan-worldpuan-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/vakkoda-4000-tlye-varan-worldpuan-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "b4e19f",
+   "title": "W Collection: 4.000 TL'ye varan Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 20000,
+      "max_amount": null,
+      "amount": 2000
+     },
+     {
+      "min_amount": 40000,
+      "max_amount": null,
+      "amount": 4000
+     }
+    ],
+    "max_total": 4000,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "w-collection"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-03",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "w-collectionda-4000-tlye-varan-worldpuan-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/w-collectionda-4000-tlye-varan-worldpuan-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "43c78e",
+   "title": "Lastik, bakım, yedek parça: 250 TL mağaza puanı",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 4500,
+      "max_amount": null,
+      "amount": 250
+     }
+    ],
+    "max_total": 250,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "otomotiv"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-opet"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "lastik-sektorundeki-4500-tl-ve-uzeri-harcamaniza-250-tl-opet-puan-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/lastik-sektorundeki-4500-tl-ve-uzeri-harcamaniza-250-tl-opet-puan-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Kazanç Opet Puan olarak yüklenir, Opet'te harcanır."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "a05626",
+   "title": "Vakkorama: 4.000 TL'ye varan Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 20000,
+      "max_amount": null,
+      "amount": 2000
+     },
+     {
+      "min_amount": 40000,
+      "max_amount": null,
+      "amount": 4000
+     }
+    ],
+    "max_total": 4000,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "vakkorama"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-03",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "vakkoramada-4000-tlye-varan-worldpuan-aralik-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/vakkoramada-4000-tlye-varan-worldpuan-aralik-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "b084d0",
+   "title": "Opet: 400 TL mağaza puanı",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 1600,
+      "max_amount": null,
+      "amount": 400
+     }
+    ],
+    "max_total": 400,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 4,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "opet"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-11-16",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worlde-ozel-opet-ve-sunpet-istasyonlarinda-aracta-ode-veya-world-pay-posta-qr-ile-odemelerde",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worlde-ozel-opet-ve-sunpet-istasyonlarinda-aracta-ode-veya-world-pay-posta-qr-ile-odemelerde",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "3d7b19",
+   "title": "Opet: 400 TL mağaza puanı",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 1600,
+      "max_amount": null,
+      "amount": 400
+     }
+    ],
+    "max_total": 400,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 4,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "opet"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-11-16",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "opet-ve-sunpet-istasyonlarinda-400-tl-opet-puan",
+     "url": "https://www.worldcard.com.tr/kampanyalar/opet-ve-sunpet-istasyonlarinda-400-tl-opet-puan",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "841658",
+   "title": "Opet: 450 TL mağaza puanı",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 1600,
+      "max_amount": null,
+      "amount": 450
+     }
+    ],
+    "max_total": 450,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 4,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "opet"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "chippin",
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-11-16",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worlde-ozel-opet-istasyonlarinda-chippin-uygulamasi-uzerinden-1600-tl-ve-uzeri-harcamaya-450tl-deger",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worlde-ozel-opet-istasyonlarinda-chippin-uygulamasi-uzerinden-1600-tl-ve-uzeri-harcamaya-450tl-deger",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "fca9db",
+   "title": "Michelin: 6 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "michelin"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-11-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worlde-ozel-michelinde-6-aya-varan-taksit-firsati-kasim",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worlde-ozel-michelinde-6-aya-varan-taksit-firsati-kasim",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "af33b0",
+   "title": "Arçelik: 8 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 8
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "arcelik"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-11-02",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "arcelikte-pesin-fiyatina-8-aya-varan-taksit",
+     "url": "https://www.worldcard.com.tr/kampanyalar/arcelikte-pesin-fiyatina-8-aya-varan-taksit",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "e17e17",
+   "title": "Fenerbahçe müze ve stat turu: %20 indirim",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 20
+     }
+    ],
+    "max_total": 100,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "fenerbahce-muze-ve-stat-turu"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-fenerbahce"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-11-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "fenerbahce-worldcard-ile-lacivert-tur-sari-tur-ve-muze-turunda-20-toplamda-100-tlye-varan-indirim-26",
+     "url": "https://www.worldcard.com.tr/kampanyalar/fenerbahce-worldcard-ile-lacivert-tur-sari-tur-ve-muze-turunda-20-toplamda-100-tlye-varan-indirim-26",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "9fcc68",
+   "title": "Topuk Yaylası: 300 TL Worldpuan",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 5800,
+      "max_amount": null,
+      "amount": 300
+     }
+    ],
+    "max_total": 300,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "topuk-yaylasi"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-fenerbahce"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-11-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "fenerbahce-worldcarda-ozel-fenerbahce-sk-serkan-acar-resort-and-sports-topuk-yaylasinda-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/fenerbahce-worldcarda-ozel-fenerbahce-sk-serkan-acar-resort-and-sports-topuk-yaylasinda-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "f8867f",
+   "title": "Çift Geyik Karaca: 4 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 4
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "cift-geyik-karaca"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-08-24",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "cift-geyik-karaca-magazalarinda-ve-www-karaca-com-tr’da-pesin-fiyatina-4-taksit-firsati!",
+     "url": "https://www.worldcard.com.tr/kampanyalar/cift-geyik-karaca-magazalarinda-ve-www-karaca-com-tr’da-pesin-fiyatina-4-taksit-firsati!",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "c2b8bc",
+   "title": "MediaMarkt: 9 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 9
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "mediamarkt"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-01-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "mediamarkt-magazalarinda-ve-mediamarktcomtrde-pesin-fiyatina-9-aya-varan-taksit-firsati",
+     "url": "https://www.worldcard.com.tr/kampanyalar/mediamarkt-magazalarinda-ve-mediamarktcomtrde-pesin-fiyatina-9-aya-varan-taksit-firsati",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Taksit sayısı ürüne göre değişebilir."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "001568",
+   "title": "Dagi: 5 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 5
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "dagi"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-06-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "dagide-pesin-fiyatina-5-aya-varan-taksit",
+     "url": "https://www.worldcard.com.tr/kampanyalar/dagide-pesin-fiyatina-5-aya-varan-taksit",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "75d256",
+   "title": "Mango: 6 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "mango"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-06-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "mangoda-pesin-fiyatina-6-taksit",
+     "url": "https://www.worldcard.com.tr/kampanyalar/mangoda-pesin-fiyatina-6-taksit",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "8c4ea8",
+   "title": "Peugeot yetkili servisi: 6 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "peugeot-yetkili-servisi"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-01-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worlde-ozel-peugeot-yetkili-servislerde-pesin-fiyatina-6-taksit-firsati",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worlde-ozel-peugeot-yetkili-servislerde-pesin-fiyatina-6-taksit-firsati",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "9cdf9f",
+   "title": "Alfa Romeo yetkili servisi: 6 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "alfa-romeo-yetkili-servisi"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-01-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worlde-ozel-alfa-romeo-yetkili-servislerde-pesin-fiyatina-6-taksit-firsati-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worlde-ozel-alfa-romeo-yetkili-servislerde-pesin-fiyatina-6-taksit-firsati-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "a1fedd",
+   "title": "Ayyıldız: 5 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 5
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "ayyildiz"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-07-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "ayyildizda-pesin-fiyatina-5-aya-varan-taksit",
+     "url": "https://www.worldcard.com.tr/kampanyalar/ayyildizda-pesin-fiyatina-5-aya-varan-taksit",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "dfb41b",
+   "title": "Biletix: 6 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "biletix"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-01-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "biletixte-pesin-fiyatina-6-taksit-firsati",
+     "url": "https://www.worldcard.com.tr/kampanyalar/biletixte-pesin-fiyatina-6-taksit-firsati",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "d75ad4",
+   "title": "SPX: 6 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "spx"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-06-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "spxte-pesin-fiyatina-6-taksit-eylul",
+     "url": "https://www.worldcard.com.tr/kampanyalar/spxte-pesin-fiyatina-6-taksit-eylul",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "fec735",
+   "title": "Opel yetkili servisi: 6 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "opel-yetkili-servisi"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-07-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worlde-ozel-opel-yetkili-servislerde-pesin-fiyatina-6-taksit-firsati",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worlde-ozel-opel-yetkili-servislerde-pesin-fiyatina-6-taksit-firsati",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "d78df1",
+   "title": "Jeep yetkili servisi: 6 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "jeep-yetkili-servisi"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-01-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worlde-ozel-jeep-yetkili-servislerde-pesin-fiyatina-6-taksit-firsati-eylul",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worlde-ozel-jeep-yetkili-servislerde-pesin-fiyatina-6-taksit-firsati-eylul",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "4b1221",
+   "title": "Fiat yetkili servisi: 6 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "fiat-yetkili-servisi"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-01-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worlde-ozel-fiat-yetkili-servislerde-pesin-fiyatina-6-taksit-firsati-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worlde-ozel-fiat-yetkili-servislerde-pesin-fiyatina-6-taksit-firsati-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "a46bf7",
+   "title": "Citroen yetkili servisi: 6 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "citroen-yetkili-servisi"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-01-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worlde-ozel-citroen-yetkili-servislerde-pesin-fiyatina-6-taksit-firsati",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worlde-ozel-citroen-yetkili-servislerde-pesin-fiyatina-6-taksit-firsati",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "5a5164",
+   "title": "East Marine: 9 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 9
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "east-marine"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-01-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "worlde-ozel-east-marinede-pesin-fiyatina-9-taksit-firsati",
+     "url": "https://www.worldcard.com.tr/kampanyalar/worlde-ozel-east-marinede-pesin-fiyatina-9-taksit-firsati",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "f7151a",
+   "title": "Hatemoğlu: 4 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 4
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "hatemoglu"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-01-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "hatemoglu-magazalarinda-ve-wwwhatemoglucomdan-pesin-fiyatina-4-taksit-firsati",
+     "url": "https://www.worldcard.com.tr/kampanyalar/hatemoglu-magazalarinda-ve-wwwhatemoglucomdan-pesin-fiyatina-4-taksit-firsati",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "a5068a",
+   "title": "Carter's: 4 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 4
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "carter-s"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-01-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "carters-magazalarinda-pesin-fiyatina-4-aya-varan-taksit",
+     "url": "https://www.worldcard.com.tr/kampanyalar/carters-magazalarinda-pesin-fiyatina-4-aya-varan-taksit",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "3b6664",
+   "title": "Minycenter: 4 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 4
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "minycenter"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-01-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "minycenter-magazalarinda-pesin-fiyatina-4-aya-varan-taksit",
+     "url": "https://www.worldcard.com.tr/kampanyalar/minycenter-magazalarinda-pesin-fiyatina-4-aya-varan-taksit",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "f487ec",
+   "title": "Saat&Saat: 7 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 7
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "saat-saat"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-01-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "saatandsaatte-pesin-fiyatina-7-aya-varan-taksit-eylul",
+     "url": "https://www.worldcard.com.tr/kampanyalar/saatandsaatte-pesin-fiyatina-7-aya-varan-taksit-eylul",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "6b8e6a",
+   "title": "Vakko: 5 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 5
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "vakko"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-07-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "vvakkoda-pesin-fiyatina-5-taksit!",
+     "url": "https://www.worldcard.com.tr/kampanyalar/vvakkoda-pesin-fiyatina-5-taksit!",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "f73b23",
+   "title": "W Collection: 5 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 5
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "w-collection"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-07-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "w-collectionda-pesin-fiyatina-5-taksit",
+     "url": "https://www.worldcard.com.tr/kampanyalar/w-collectionda-pesin-fiyatina-5-taksit",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "e0e8b8",
+   "title": "Vakkorama: 5 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 5
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "vakkorama"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-07-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "vakkoramada-pesin-fiyatina-5-taksit",
+     "url": "https://www.worldcard.com.tr/kampanyalar/vakkoramada-pesin-fiyatina-5-taksit",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "2acca1",
+   "title": "Mudo: 8 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 8
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "mudo"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-01-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "mudoda-pesin-fiyatina-8-aya-varan-taksit",
+     "url": "https://www.worldcard.com.tr/kampanyalar/mudoda-pesin-fiyatina-8-aya-varan-taksit",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "14d604",
+   "title": "English Home: 6 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "english-home"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-01-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "english-homeda-pesin-fiyatina-6-taksit-temmuz",
+     "url": "https://www.worldcard.com.tr/kampanyalar/english-homeda-pesin-fiyatina-6-taksit-temmuz",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "b15739",
+   "title": "Knitss: 6 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "knitss"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-07-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "knitsste-pesin-fiyatina-6-taksit",
+     "url": "https://www.worldcard.com.tr/kampanyalar/knitsste-pesin-fiyatina-6-taksit",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "f439e3",
+   "title": "Hemington: 6 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "hemington"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-07-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "hemingtonda-pesin-fiyatina-6-taksit",
+     "url": "https://www.worldcard.com.tr/kampanyalar/hemingtonda-pesin-fiyatina-6-taksit",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "be0a63",
+   "title": "Türk Hava Yolları: 6 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "turk-hava-yollari"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-06-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "turk-hava-yollarinda-pesin-fiyatina-6-taksit-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/turk-hava-yollarinda-pesin-fiyatina-6-taksit-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "7007e9",
+   "title": "Adidas: 6 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "adidas"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-06-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "adidasta-pesin-fiyatina-6-taksit-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/adidasta-pesin-fiyatina-6-taksit-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "5693ae",
+   "title": "Restoran: %10 indirim",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 10
+     }
+    ],
+    "max_total": 500,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "restoran"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-platinum"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2027-12-31",
+   "sources": [
+    {
+     "id": "world-platinum-ile-restoranda-10-indirim",
+     "url": "https://www.worldcard.com.tr/kampanyalar/world-platinum-ile-restoranda-10-indirim",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Yalnızca bankada 1 milyon TL ve üzeri varlığı olanlara."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "89ec76",
+   "title": "Penti: 6 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "penti"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-01-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "pentide-pesin-fiyatina-6-taksit-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/pentide-pesin-fiyatina-6-taksit-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "f44afb",
+   "title": "Opmar Optik: 6 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "opmar-optik"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-01-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "opmar-optikte-pesin-fiyatina-6-aya-varan-taksit",
+     "url": "https://www.worldcard.com.tr/kampanyalar/opmar-optikte-pesin-fiyatina-6-aya-varan-taksit",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "d66390",
+   "title": "Civil: 6 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "civil"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-01-06",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "civilde-pesin-fiyatina-6-aya-varan-taksit",
+     "url": "https://www.worldcard.com.tr/kampanyalar/civilde-pesin-fiyatina-6-aya-varan-taksit",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "7b9eb8",
+   "title": "IKEA: 6 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 7500,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "ikea"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-01-05",
+   "ends_on": "2027-01-03",
+   "sources": [
+    {
+     "id": "ikeada-pesin-fiyatina-6-taksit-firsati-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/ikeada-pesin-fiyatina-6-taksit-firsati-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "70f2a2",
+   "title": "World Cinezone sinemaları: %10 indirim",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 10
+     }
+    ],
+    "max_total": 500,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "world-cinezone"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas",
+     "yk-tlcard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-01-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "world-cinezone-sinema-bufelerindeki-yeme-icme-harcamalarinda-10-indirim-2026",
+     "url": "https://www.worldcard.com.tr/kampanyalar/world-cinezone-sinema-bufelerindeki-yeme-icme-harcamalarinda-10-indirim-2026",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "21e475",
+   "title": "Sneaks Up: 6 taksit",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "sneaks-up"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-world",
+     "yk-platinum",
+     "yk-crystal",
+     "yk-adios",
+     "yk-adios-premium",
+     "yk-play",
+     "yk-opet",
+     "yk-fenerbahce",
+     "yk-hepsiburada",
+     "yk-yemeksepeti",
+     "yk-koctas"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "World Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2025-06-04",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "sneaks-upta-pesin-fiyatina-6-taksit",
+     "url": "https://www.worldcard.com.tr/kampanyalar/sneaks-upta-pesin-fiyatina-6-taksit",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "0dffa3",
+   "title": "Fenerbahçe Worldcard ile Fenerium: %10 indirim",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 10
+     }
+    ],
+    "max_total": 1000,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "fenerbahce-worldcard-ile-fenerium"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-fenerbahce"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "fenerbahce-worldcard-ile-fenerium-magazalarinda-10-indirime-ek-10-tek-seferde-500-tl-toplamda-1000-t",
+     "url": "https://www.worldcard.com.tr/kampanyalar/fenerbahce-worldcard-ile-fenerium-magazalarinda-10-indirime-ek-10-tek-seferde-500-tl-toplamda-1000-t",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
   }
  ],
- "unread": []
+ "unread": [
+  {
+   "title": "World Platinum ile USLA'da gerçekleşecek Workshop'larda %10 indirim",
+   "url": "https://www.worldcard.com.tr/kampanyalar/world-platinum-ile-uslada-gerceklesecek-workshoplarda-10-indirim"
+  },
+  {
+   "title": "Toplamda 15.000 TL'ye varan Worldpuan ödüllü Vadaa Şans hafta içi her akşam 20.00'de!",
+   "url": "https://www.worldcard.com.tr/kampanyalar/toplamda-15000-tlye-varan-worldpuan-odullu-vadaa-sans-hafta-ici-her-aksam-2000de"
+  }
+ ]
 }

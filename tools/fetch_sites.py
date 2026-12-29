@@ -1,4 +1,4 @@
-"""Eklenti gerektirmeyen bankaları (Garanti, Akbank, Axess, TEB) doğrudan okur.
+"""Eklenti gerektirmeyen bankaları (Garanti, Akbank, Axess, TEB, Yapı Kredi World) doğrudan okur.
 
 Sonucu eklentiyle aynı biçimde data/browser/scans/ klasörüne yazar; import_browser_scan.py oradan içeri alır.
 robots.txt'ye uyar, aynı siteye 2 saniyede en çok bir istek atar, site reddederse o sitede durur.
@@ -44,6 +44,9 @@ SITES = {
               "start": 'class="pageTitle"', "end": r"Limitinizi Art|class=\"monthCampaing|<footer"},
     "teb": {"root": "https://www.teb.com.tr", "lists": ["/sizin-icin/kampanyalar/"], "links": r'<div class="mhContBox kContBox">\s*<a href="(/[^"?#]+)"',
             "start": "<h1", "after": "headerIcerikKategoriListe", "end": r"Favorilere Ekle|Yazdır|Sayfa içeriğini puanla"},
+    # Kampanya listesi sayfası parça parça yüklenir; site haritası tam listeyi verir (biten kampanyalar da içindedir).
+    "world": {"root": "https://www.worldcard.com.tr", "lists": ["/sitemap.xml"], "links": r"<loc>https://www\.worldcard\.com\.tr(/kampanyalar/(?!genel-kampanyalar<)[^</]+)</loc>",
+              "archive": True, "start": "<h1", "end": r"Tüm Kampanyalar|Öne Çıkan Kampanyalar|<footer"},
 }
 
 
@@ -104,7 +107,7 @@ def links_of(site, html):
     return list(dict.fromkeys(urljoin(site["root"], h).rstrip("/") for h in re.findall(site["links"], html)))
 
 
-def to_read(links, known, now):
+def to_read(links, known, now, archive=False):
     """Okunacaklar: önce yeni sayfalar, sonra süresi dolanlar (aynı adres yeni ayda yeni metinle açılır), sonra eskiyenler."""
     today = now.date().isoformat()
     new, ended, old = [], [], []
@@ -115,6 +118,10 @@ def to_read(links, known, now):
             continue
         read = datetime.fromisoformat(c["last_read"])
         end = c["extracted"]["ends_on"]
+        if archive and end and end < today:  # liste bitenleri de tutuyor; yeni ay yeni adresle geliyor
+            if now - read > REREAD:
+                old.append(url)
+            continue
         month_turned = (read.year, read.month) != (now.year, now.month)
         if month_turned or (end and end < today and now - read > FRESH):
             ended.append(url)
@@ -161,7 +168,7 @@ class Site:
                 self.links += [u for u in links_of(self.site, html) if u not in self.links]
             if not self.links:
                 raise Stop("listede kampanya bulunamadı; sayfa yapısı değişmiş olabilir")
-            queue = to_read(self.links, self.known, datetime.now(timezone.utc))
+            queue = to_read(self.links, self.known, datetime.now(timezone.utc), self.site.get("archive", False))
             print(f"{self.name}: listede {len(self.links)} kampanya, {len(queue)} sayfa okunacak", flush=True)
             for url in queue:
                 if not self.robots.can_fetch(AGENT, url):
@@ -210,8 +217,8 @@ def main():
     names = [n for n in SITES if (not args.only or n in args.only.split(",")) and (args.force or due(state, n, now))]
     if not names:
         return
-    # İki tarama aynı anda siteye yüklenmesin; yarıda kalan taramanın kilidi yarım saatte geçersizleşir.
-    if LOCK.exists() and time.time() - LOCK.stat().st_mtime < 1800:
+    # İki tarama aynı anda siteye yüklenmesin; yarıda kalan taramanın kilidi bir saatte geçersizleşir.
+    if LOCK.exists() and time.time() - LOCK.stat().st_mtime < 3600:
         print("Başka bir tarama sürüyor.")
         return
     LOCK.parent.mkdir(parents=True, exist_ok=True)

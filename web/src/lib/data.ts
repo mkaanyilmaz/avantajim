@@ -59,7 +59,7 @@ export const CATEGORY_NAMES: Record<string, string> = {
   'e-ticaret': 'Alışveriş sitesi', cicek: 'Çiçek', 'evcil-hayvan': 'Evcil hayvan', seyahat: 'Seyahat', hediye: 'Hediye', gida: 'Gıda',
   optik: 'Optik', 'saat-taki': 'Saat, takı', 'yapi-market': 'Yapı marketi', bebek: 'Bebek, çocuk', otomotiv: 'Otomotiv, lastik',
   egitim: 'Eğitim', eglence: 'Eğlence, kültür', otopark: 'Otopark', dijital: 'Dijital üyelik', saglik: 'Sağlık', ulasim: 'Şehir içi ulaşım',
-  ucak: 'Uçak bileti', 'yurt-disi': 'Yurt dışı harcama',
+  ucak: 'Uçak bileti', 'yurt-disi': 'Yurt dışı harcama', diger: 'Diğer',
 };
 
 export interface PlaceOption extends Place { key: string; label: string; hint: string }
@@ -93,6 +93,7 @@ export const METHOD_LABEL: Record<PaymentMethod, string> = {
   mobile_contactless: 'telefonla temassız',
   juzdan_qr: 'Juzdan QR',
   teb_qr: 'CEPTETEB karekod',
+  chippin: 'Chippin',
 };
 
 const money = new Intl.NumberFormat('tr-TR', { maximumFractionDigits: 2 });
