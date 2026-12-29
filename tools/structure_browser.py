@@ -30,9 +30,11 @@ REPORT = ROOT / "data/browser/report.json"
 PILOT = ROOT / "data/pilot"
 OUT = ROOT / "data/site"
 BANK = {"paraf": "Halkbank", "kuveytturk": "Kuveyt Türk", "denizbank": "DenizBank", "allianz": "Allianz 365",
-        "garanti": "Garanti BBVA", "akbank": "Akbank", "axess": "Akbank", "teb": "TEB", "world": "Yapı Kredi"}
+        "garanti": "Garanti BBVA", "akbank": "Akbank", "axess": "Akbank", "teb": "TEB", "world": "Yapı Kredi",
+        "trendyol": "Trendyol Plus", "hepsiburada": "Hepsiburada Premium"}
 HOSTS = {"paraf.com.tr": "paraf", "kuveytturk.com.tr": "kuveytturk", "denizbank.com": "denizbank", "allianz.com.tr": "allianz",
-         "bonus.com.tr": "garanti", "akbank.com": "akbank", "axess.com.tr": "axess", "teb.com.tr": "teb", "worldcard.com.tr": "world"}
+         "bonus.com.tr": "garanti", "akbank.com": "akbank", "axess.com.tr": "axess", "teb.com.tr": "teb", "worldcard.com.tr": "world",
+         "trendyol.com": "trendyol", "hepsiburada.com": "hepsiburada"}
 
 CARDS = {
     "paraf": ("Halkbank", "Paraf"), "paraf-premium": ("Halkbank", "Paraf Premium"), "paraf-platinum": ("Halkbank", "Paraf Platinum, Parafly Platinum"),
@@ -250,6 +252,7 @@ def record(url, c, kind, tiers, *, merchants=(), categories=(), all_merchants=Fa
     start, end = start or a, end or b
     if not end:
         notes.append("Son tarihi Allianz'ım uygulamasından kontrol et." if c["source"] == "allianz"
+                     else "Sayfasında son tarih yazmıyor; son taramada yayındaydı." if c["source"] in ("trendyol", "hepsiburada")
                      else "Banka sayfasında son tarih yazmıyor; son taramada yayındaydı.")
     if kind == "installment" and re.search(r"vade farkı oranı uygulanır", t):
         notes.append("Vade farkı uygulanır; toplam tutar artar.")
@@ -633,8 +636,8 @@ CATEGORY = {"market": "Market", "restoran": "Restoran", "giyim": "Giyim", "optik
             "elektronik": "elektronik", "ucak": "Uçak bileti", "seyahat": "Seyahat, konaklama", "arac-kiralama": "araç kiralama", "otomotiv": "Lastik, bakım, yedek parça",
             "yurt-disi": "Yurt dışı harcama", "dijital": "Dijital üyelik", "saglik": "Hastane, eczane", "ulasim": "Toplu taşıma",
             "egitim": "Okul ödemesi", "eglence": "Sinema, eğlence"}
-UNIT = {"bonus": {"Garanti BBVA": "bonus"}, "store_bonus": {"Garanti BBVA": "mağaza bonusu", "Yapı Kredi": "mağaza puanı"}, "chip_para": {"Akbank": "chip-para"},
-        "statement_credit": {}, "points": {"TEB": "puan", "Halkbank": "ParafPara", "Kuveyt Türk": "Altın Puan", "Yapı Kredi": "Worldpuan"}}
+UNIT = {"bonus": {"Garanti BBVA": "bonus"}, "store_bonus": {"Garanti BBVA": "mağaza bonusu", "Yapı Kredi": "mağaza puanı", "Hepsiburada Premium": "Positive Puan"}, "chip_para": {"Akbank": "chip-para"},
+        "statement_credit": {}, "points": {"TEB": "puan", "Halkbank": "ParafPara", "Kuveyt Türk": "Altın Puan", "Yapı Kredi": "Worldpuan", "Hepsiburada Premium": "Hepsipara"}}
 
 
 def make_title(r, merchants):
@@ -813,10 +816,12 @@ def main():
 
 import rules_banks  # noqa: E402  (bu dosyadaki yardımcıları kullanır)
 
+import rules_plus  # noqa: E402
 import rules_world  # noqa: E402
 
 MEMBERSHIPS.update(rules_banks.MEMBERSHIPS)
-for rules in (rules_banks, rules_world):
+MEMBERSHIPS.update(rules_plus.MEMBERSHIPS)
+for rules in (rules_banks, rules_world, rules_plus):
     CARDS.update(rules.CARDS)
     KNOWN.update(rules.KNOWN)
     SKIP.update(rules.SKIP)

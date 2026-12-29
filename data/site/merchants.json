@@ -225,6 +225,11 @@
   "category": "eglence"
  },
  {
+  "id": "binbin",
+  "name": "BinBin",
+  "category": "ulasim"
+ },
+ {
   "id": "bonaliva",
   "name": "Bonaliva",
   "category": "bebek"
@@ -272,7 +277,7 @@
  {
   "id": "carter-s",
   "name": "Carter's",
-  "category": "diger"
+  "category": "bebek"
  },
  {
   "id": "casper",
@@ -505,6 +510,11 @@
   "category": "seyahat"
  },
  {
+  "id": "enuygun-otobus",
+  "name": "ENUYGUN otobüs bileti",
+  "category": "seyahat"
+ },
+ {
   "id": "enuygun-ucak",
   "name": "ENUYGUN uçak bileti",
   "category": "ucak"
@@ -530,6 +540,11 @@
   "category": "restoran"
  },
  {
+  "id": "exxen",
+  "name": "EXXEN",
+  "category": "dijital"
+ },
+ {
   "id": "fakir",
   "name": "Fakir",
   "category": "elektronik"
@@ -553,11 +568,6 @@
   "id": "fenerbahce-sk-serkan-acar-resort-sports-topuk-yaylasi",
   "name": "Fenerbahçe SK Serkan Acar Resort & Sports Topuk Yaylası",
   "category": "spor"
- },
- {
-  "id": "fenerbahce-worldcard-ile-fenerium",
-  "name": "Fenerbahçe Worldcard ile Fenerium",
-  "category": "diger"
  },
  {
   "id": "fenerium",
@@ -598,6 +608,11 @@
   "id": "gap",
   "name": "GAP",
   "category": "giyim"
+ },
+ {
+  "id": "garenta",
+  "name": "Garenta",
+  "category": "arac-kiralama"
  },
  {
   "id": "gazete-oksijen",
@@ -692,7 +707,7 @@
  {
   "id": "hemington",
   "name": "Hemington",
-  "category": "diger"
+  "category": "giyim"
  },
  {
   "id": "hepsiburada",
@@ -917,7 +932,7 @@
  {
   "id": "knitss",
   "name": "Knitss",
-  "category": "diger"
+  "category": "giyim"
  },
  {
   "id": "koctas",
@@ -1107,7 +1122,7 @@
  {
   "id": "mudo",
   "name": "Mudo",
-  "category": "diger"
+  "category": "giyim"
  },
  {
   "id": "muhiku",
@@ -1232,7 +1247,7 @@
  {
   "id": "opmar-optik",
   "name": "Opmar Optik",
-  "category": "diger"
+  "category": "optik"
  },
  {
   "id": "osevio-com",
@@ -1330,6 +1345,11 @@
   "category": "evcil-hayvan"
  },
  {
+  "id": "petrol-ofisi",
+  "name": "Petrol Ofisi",
+  "category": "akaryakit"
+ },
+ {
   "id": "peugeot-yetkili-servisi",
   "name": "Peugeot yetkili servisi",
   "category": "otomotiv"
@@ -1400,6 +1420,11 @@
   "category": "eglence"
  },
  {
+  "id": "reztoran",
+  "name": "Reztoran",
+  "category": "restoran"
+ },
+ {
   "id": "saat-saat",
   "name": "Saat&Saat",
   "category": "saat-taki"
@@ -1420,6 +1445,11 @@
   "category": "elektronik"
  },
  {
+  "id": "sbarro",
+  "name": "Sbarro",
+  "category": "restoran"
+ },
+ {
   "id": "schafer",
   "name": "Schafer",
   "category": "ev"
@@ -1433,6 +1463,11 @@
   "id": "setur-duty-free",
   "name": "Setur Duty Free",
   "category": "seyahat"
+ },
+ {
+  "id": "shell",
+  "name": "Shell",
+  "category": "akaryakit"
  },
  {
   "id": "shell-recharge",
@@ -1452,7 +1487,7 @@
  {
   "id": "sneaks-up",
   "name": "Sneaks Up",
-  "category": "diger"
+  "category": "giyim"
  },
  {
   "id": "so-chic",
@@ -1473,6 +1508,11 @@
   "id": "sosyopix",
   "name": "Sosyopix",
   "category": "hediye"
+ },
+ {
+  "id": "spotify",
+  "name": "Spotify",
+  "category": "dijital"
  },
  {
   "id": "spx",
@@ -1498,6 +1538,11 @@
   "id": "storytel",
   "name": "Storytel",
   "category": "dijital"
+ },
+ {
+  "id": "subway",
+  "name": "Subway",
+  "category": "restoran"
  },
  {
   "id": "superstep",
@@ -1622,7 +1667,7 @@
  {
   "id": "turk-hava-yollari",
   "name": "Türk Hava Yolları",
-  "category": "diger"
+  "category": "ucak"
  },
  {
   "id": "turkcell",
@@ -1640,6 +1685,11 @@
   "category": "giyim"
  },
  {
+  "id": "uber",
+  "name": "Uber",
+  "category": "ulasim"
+ },
+ {
   "id": "uber-eats-trendyol-go",
   "name": "Uber Eats Trendyol Go",
   "category": "restoran"
@@ -1648,6 +1698,16 @@
   "id": "us-polo-assn",
   "name": "U.S. Polo Assn.",
   "category": "giyim"
+ },
+ {
+  "id": "usla",
+  "name": "USLA",
+  "category": "egitim"
+ },
+ {
+  "id": "usta-donerci",
+  "name": "Usta Dönerci",
+  "category": "restoran"
  },
  {
   "id": "vaillant",

@@ -1,4 +1,4 @@
-"""Chrome eklentisiyle toplanan kaynakları (Halkbank, Kuveyt Türk, DenizBank, Allianz) yayındaki siteye gönderir.
+"""Chrome eklentisiyle toplanan kaynakları (Halkbank, Kuveyt Türk, DenizBank, Allianz, Trendyol Plus, Hepsiburada Premium) yayındaki siteye gönderir.
 
 Çalışma klasörüne ve öteki bankaların yayındaki kayıtlarına dokunmaz: main'in geçici bir kopyasında yalnızca data/site değişir.
 
@@ -11,7 +11,7 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCES = "paraf,kuveytturk,denizbank,allianz"
+SOURCES = "paraf,kuveytturk,denizbank,allianz,trendyol,hepsiburada"
 
 
 def git(*args, cwd=ROOT):

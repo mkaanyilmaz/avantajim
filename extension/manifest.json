@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Avantajım Toplayıcı",
-  "version": "0.1.1",
-  "description": "Allianz, Halkbank, Kuveyt Türk ve DenizBank kampanya sayfalarını okur, İndirilenler/avantajim klasörüne yazar.",
+  "version": "0.2.0",
+  "description": "Allianz, Halkbank, Kuveyt Türk, DenizBank, Trendyol Plus ve Hepsiburada Premium sayfalarını okur, İndirilenler/avantajim klasörüne yazar.",
   "minimum_chrome_version": "120",
   "permissions": ["alarms", "downloads", "notifications", "scripting", "storage", "unlimitedStorage"],
   "host_permissions": [
@@ -10,7 +10,9 @@
     "https://allianz.com.tr/*",
     "https://www.paraf.com.tr/*",
     "https://saglamkart.kuveytturk.com.tr/*",
-    "https://www.denizbank.com/*"
+    "https://www.denizbank.com/*",
+    "https://ty-plus.trendyol.com/*",
+    "https://www.hepsiburada.com/*"
   ],
   "background": { "service_worker": "background.js", "type": "module" },
   "icons": { "128": "icon.png" },

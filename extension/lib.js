@@ -22,6 +22,9 @@ export const SITES = [
     lists: ['https://www.denizbank.com/kampanya', 'https://www.denizbank.com/kampanya/kart-kampanyalari'],
     detail: /^https:\/\/www\.denizbank\.com\/kampanya\/[^/]+\/[^/]+$/,
   },
+  // Bütün avantajlar tek sayfada: readers.js okur, her avantaj ayrı kayıt olur.
+  { id: 'trendyol', name: 'Trendyol Plus', everyDays: 1, lists: ['https://ty-plus.trendyol.com/'], reader: 'readTrendyol', link: (key) => `https://www.trendyol.com/trendyolplus#${key}` },
+  { id: 'hepsiburada', name: 'Hepsiburada Premium', everyDays: 1, lists: ['https://www.hepsiburada.com/premium'], reader: 'readHepsiburada', link: (key) => `https://www.hepsiburada.com/premium?kampanya=${key}` },
 ];
 
 /**

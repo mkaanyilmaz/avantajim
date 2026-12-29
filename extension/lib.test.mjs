@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { SITES, campaignLinks, chunkPages, isChallenge, isDue, linksToRead, toDataUrl } from './lib.js';
+import * as readers from './readers.js';
 
 const site = (id) => SITES.find((s) => s.id === id);
 const DAY = 86_400_000;
@@ -52,4 +53,12 @@ test('büyük sonucu böler ve Türkçe harfleri korur', () => {
   assert.equal(chunkPages(pages, 450).length, 3);
   assert.equal(chunkPages([]).length, 1);
   assert.deepEqual(JSON.parse(Buffer.from(toDataUrl({ a: 'ğüşİ' }).split(',')[1], 'base64').toString()), { a: 'ğüşİ' });
+});
+test('tek sayfalık sitelerin okuyucusu ve adresi var', () => {
+  const single = SITES.filter((s) => s.reader);
+  assert.equal(single.length, 2);
+  for (const s of single) {
+    assert.equal(typeof readers[s.reader], 'function', s.id);
+    assert.ok(s.link('a').startsWith('https://') && s.link('a') !== s.link('b'));
+  }
 });

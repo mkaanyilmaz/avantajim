@@ -50,5 +50,13 @@
  {
   "id": "cepteteb",
   "name": "CEPTETEB müşterisi"
+ },
+ {
+  "id": "trendyol-plus",
+  "name": "Trendyol Plus üyesi"
+ },
+ {
+  "id": "hepsiburada-premium",
+  "name": "Hepsiburada Premium üyesi"
  }
 ]

@@ -9,7 +9,9 @@
   "akbank": "2026-12-29",
   "axess": "2026-12-29",
   "teb": "2026-12-29",
-  "world": "2026-12-29"
+  "world": "2026-12-29",
+  "trendyol": "2026-12-29",
+  "hepsiburada": "2026-12-29"
  },
  "currency": "TRY",
  "campaigns": [
@@ -47656,8 +47658,7 @@
      "yk-fenerbahce",
      "yk-hepsiburada",
      "yk-yemeksepeti",
-     "yk-koctas",
-     "yk-tlcard"
+     "yk-koctas"
     ],
     "networks": [],
     "any_membership": []
@@ -47759,7 +47760,7 @@
   },
   {
    "id": "5693ae",
-   "title": "Restoran: %10 indirim",
+   "title": "Reztoran: %10 indirim",
    "bank": "Yapı Kredi",
    "benefit": {
     "kind": "statement_credit",
@@ -47780,10 +47781,10 @@
     "extra": null
    },
    "scope": {
-    "merchants": [],
-    "categories": [
-     "restoran"
+    "merchants": [
+     "reztoran"
     ],
+    "categories": [],
     "all_merchants": false,
     "channels": [
      "store",
@@ -47817,6 +47818,69 @@
    "notes": [
     "Yalnızca bankada 1 milyon TL ve üzeri varlığı olanlara."
    ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "347573",
+   "title": "USLA: %10 indirim",
+   "bank": "Yapı Kredi",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 10
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "usla"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "yk-platinum"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2025-09-15",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "world-platinum-ile-uslada-gerceklesecek-workshoplarda-10-indirim",
+     "url": "https://www.worldcard.com.tr/kampanyalar/world-platinum-ile-uslada-gerceklesecek-workshoplarda-10-indirim",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [],
    "review": {
     "status": "ready",
     "issues": []
@@ -48263,7 +48327,7 @@
   },
   {
    "id": "0dffa3",
-   "title": "Fenerbahçe Worldcard ile Fenerium: %10 indirim",
+   "title": "Fenerium: %10 indirim",
    "bank": "Yapı Kredi",
    "benefit": {
     "kind": "discount",
@@ -48285,7 +48349,7 @@
    },
    "scope": {
     "merchants": [
-     "fenerbahce-worldcard-ile-fenerium"
+     "fenerium"
     ],
     "categories": [],
     "all_merchants": false,
@@ -48322,16 +48386,1290 @@
     "status": "ready",
     "issues": []
    }
-  }
- ],
- "unread": [
-  {
-   "title": "World Platinum ile USLA'da gerçekleşecek Workshop'larda %10 indirim",
-   "url": "https://www.worldcard.com.tr/kampanyalar/world-platinum-ile-uslada-gerceklesecek-workshoplarda-10-indirim"
   },
   {
-   "title": "Toplamda 15.000 TL'ye varan Worldpuan ödüllü Vadaa Şans hafta içi her akşam 20.00'de!",
-   "url": "https://www.worldcard.com.tr/kampanyalar/toplamda-15000-tlye-varan-worldpuan-odullu-vadaa-sans-hafta-ici-her-aksam-2000de"
+   "id": "19cf35",
+   "title": "Starbucks: %10 indirim",
+   "bank": "Trendyol Plus",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 10
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "starbucks"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "trendyol-plus"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": null,
+    "sms": null,
+    "code": "Trendyol Plus sayfasından alınır",
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": null,
+   "sources": [
+    {
+     "id": "trendyolplus#starbucks",
+     "url": "https://www.trendyol.com/trendyolplus#starbucks",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Kod her ay yeniden alınıp Starbucks uygulamasına girilir; ödeme uygulamadaki QR ile.",
+    "Sayfasında son tarih yazmıyor; son taramada yayındaydı."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "2b0016",
+   "title": "YouTube Premium: 3 ay ücretsiz",
+   "bank": "Trendyol Plus",
+   "benefit": {
+    "kind": "perk",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "youtube-premium"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "trendyol-plus"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": null,
+    "sms": null,
+    "code": "Trendyol Plus sayfasından alınır",
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "trendyolplus#youtube",
+     "url": "https://www.trendyol.com/trendyolplus#youtube",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Yalnızca daha önce kullanmamış Google hesaplarına."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "75dd44",
+   "title": "EXXEN: 3 ay ücretsiz",
+   "bank": "Trendyol Plus",
+   "benefit": {
+    "kind": "perk",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "exxen"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "trendyol-plus"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": null,
+    "sms": null,
+    "code": "Trendyol Plus sayfasından alınır",
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "trendyolplus#exxen",
+     "url": "https://www.trendyol.com/trendyolplus#exxen",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Yalnızca aktif EXXEN aboneliği olmayanlara. İptal edilmezse ücretli yenilenir."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "284bd9",
+   "title": "Spotify Premium: 4 ay ücretsiz",
+   "bank": "Trendyol Plus",
+   "benefit": {
+    "kind": "perk",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "spotify"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "trendyol-plus"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": null,
+    "sms": null,
+    "code": "Trendyol Plus sayfasından alınır",
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2028-03-12",
+   "sources": [
+    {
+     "id": "trendyolplus#spotify",
+     "url": "https://www.trendyol.com/trendyolplus#spotify",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Yalnızca daha önce Premium kullanmamış olanlara. İptal edilmezse ücretli yenilenir."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "d5dfd4",
+   "title": "Shell: 75 TL değerinde Smart Puan hediye",
+   "bank": "Trendyol Plus",
+   "benefit": {
+    "kind": "perk",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "shell"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "trendyol-plus"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": null,
+    "sms": null,
+    "code": "Trendyol Plus sayfasından alınır",
+    "paid_for": null
+   },
+   "starts_on": "2026-04-13",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "trendyolplus#shell",
+     "url": "https://www.trendyol.com/trendyolplus#shell",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Shell ClubSmart üyeliği gerekir. Kod SMS ile 2313'e gönderilir; kodlar sınırlı sayıda."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "c37cff",
+   "title": "Garenta: %40 indirim",
+   "bank": "Trendyol Plus",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 40
+     }
+    ],
+    "max_total": null,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "garenta"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "trendyol-plus"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": null,
+    "sms": null,
+    "code": "Trendyol Plus sayfasından alınır",
+    "paid_for": null
+   },
+   "starts_on": "2026-06-12",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "trendyolplus#garenta",
+     "url": "https://www.trendyol.com/trendyolplus#garenta",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Kod tek kullanımlık; indirim \"Ofiste Öde\" fiyatından yapılır."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "24329e",
+   "title": "ENUYGUN uçak bileti: %10 indirim",
+   "bank": "Trendyol Plus",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 10
+     }
+    ],
+    "max_total": 500,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "enuygun-ucak"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "trendyol-plus"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": null,
+    "sms": null,
+    "code": "Trendyol Plus sayfasından alınır",
+    "paid_for": null
+   },
+   "starts_on": "2026-07-17",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "trendyolplus#enuygun-com",
+     "url": "https://www.trendyol.com/trendyolplus#enuygun-com",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Yalnızca ENUYGUN'dan ilk kez alışveriş yapanlara."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "6aeef7",
+   "title": "ENUYGUN otel, otobüs, araç kiralama: %10 indirim",
+   "bank": "Trendyol Plus",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 10
+     }
+    ],
+    "max_total": 1500,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "enuygun-otel",
+     "enuygun-arac",
+     "enuygun-otobus"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "trendyol-plus"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": null,
+    "sms": null,
+    "code": "Trendyol Plus sayfasından alınır",
+    "paid_for": null
+   },
+   "starts_on": "2026-07-17",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "trendyolplus#enuygun-com",
+     "url": "https://www.trendyol.com/trendyolplus#enuygun-com",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Yalnızca ENUYGUN'dan ilk kez alışveriş yapanlara."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "c0d1d0",
+   "title": "Uber: ilk 2 yolculukta 500 TL'ye varan indirim",
+   "bank": "Trendyol Plus",
+   "benefit": {
+    "kind": "perk",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "uber"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "trendyol-plus"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": null,
+    "sms": null,
+    "code": "Trendyol Plus sayfasından alınır",
+    "paid_for": null
+   },
+   "starts_on": "2026-08-28",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "trendyolplus#uber",
+     "url": "https://www.trendyol.com/trendyolplus#uber",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Yalnızca Uber'i ilk kez kullananlara; kartla ödemede."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "872d1d",
+   "title": "Hızlı Çiçek: %25 indirim",
+   "bank": "Trendyol Plus",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 25
+     }
+    ],
+    "max_total": null,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "hizli-cicek"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "trendyol-plus"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": null,
+    "sms": null,
+    "code": "Trendyol Plus sayfasından alınır",
+    "paid_for": null
+   },
+   "starts_on": "2026-10-09",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "trendyolplus#hizli-cicek",
+     "url": "https://www.trendyol.com/trendyolplus#hizli-cicek",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Kod tek kullanımlık; teslimat ücreti hariç."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "5fc2bf",
+   "title": "Trendyol: Plus'a özel ürünlerde sırayla %5, %10 ve %15 kupon",
+   "bank": "Trendyol Plus",
+   "benefit": {
+    "kind": "perk",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "trendyol"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "trendyol-plus"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": null,
+   "sources": [
+    {
+     "id": "trendyolplus#kupon-yuzde",
+     "url": "https://www.trendyol.com/trendyolplus#kupon-yuzde",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Kupon başına en çok 200, 400 ve 600 TL indirim. Her kupon öncekiyle sipariş verince açılır; her üyelik döneminde yenilenir.",
+    "Sayfasında son tarih yazmıyor; son taramada yayındaydı."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "ba66f9",
+   "title": "Trendyol: 100 TL indirim kuponu",
+   "bank": "Trendyol Plus",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 750,
+      "max_amount": null,
+      "amount": 100
+     }
+    ],
+    "max_total": 300,
+    "max_uses": 3,
+    "period": "month",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "trendyol"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "trendyol-plus"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": null,
+   "sources": [
+    {
+     "id": "trendyolplus#kupon-tutar",
+     "url": "https://www.trendyol.com/trendyolplus#kupon-tutar",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Kuponlar sırayla açılır: her üyelik döneminde 3 kez.",
+    "Sayfasında son tarih yazmıyor; son taramada yayındaydı."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "ef5ba9",
+   "title": "Yemeksepeti Pro: 3 ay ücretsiz",
+   "bank": "Hepsiburada Premium",
+   "benefit": {
+    "kind": "perk",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "yemeksepeti"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "hepsiburada-premium"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": null,
+    "sms": null,
+    "code": "Hepsiburada Premium sayfasından alınır",
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": null,
+   "sources": [
+    {
+     "id": "premium?kampanya=6a8d76184e61c79aef829fbd",
+     "url": "https://www.hepsiburada.com/premium?kampanya=6a8d76184e61c79aef829fbd",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Yalnızca daha önce Yemeksepeti Pro üyesi olmamış olanlara.",
+    "Sayfasında son tarih yazmıyor; son taramada yayındaydı."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "739d6b",
+   "title": "Enterprise: %40 indirim",
+   "bank": "Hepsiburada Premium",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 40
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "enterprise"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "hepsiburada-premium"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": null,
+    "sms": null,
+    "code": "Hepsiburada Premium sayfasından alınır",
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "premium?kampanya=651d1b736d7d8ead3b9e27bf",
+     "url": "https://www.hepsiburada.com/premium?kampanya=651d1b736d7d8ead3b9e27bf",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Liste fiyatından; en çok 15 günlük kiralamada. Her kullanımda yeni kod alınır."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "3a4a72",
+   "title": "Petrol Ofisi: 220 TL'ye varan Positive Puan",
+   "bank": "Hepsiburada Premium",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 2000,
+      "max_amount": null,
+      "amount": 110
+     }
+    ],
+    "max_total": 220,
+    "max_uses": 2,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "petrol-ofisi"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "hepsiburada-premium"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": null,
+    "sms": null,
+    "code": "Hepsiburada Premium sayfasından alınır",
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "premium?kampanya=6b0d77c5fe3a63ef3b38c152",
+     "url": "https://www.hepsiburada.com/premium?kampanya=6b0d77c5fe3a63ef3b38c152",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Petrol Ofisi uygulamasında kod girilir; ödeme kayıtlı Positive Card ya da plakayla yapılır."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "b2596c",
+   "title": "Usta Dönerci, Subway, Sbarro: belirli menülerde %15 indirim",
+   "bank": "Hepsiburada Premium",
+   "benefit": {
+    "kind": "perk",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "usta-donerci",
+     "subway",
+     "sbarro"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "hepsiburada-premium"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": null,
+    "sms": null,
+    "code": "Hepsiburada Premium sayfasından alınır",
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2027-04-30",
+   "sources": [
+    {
+     "id": "premium?kampanya=69f9f28f444fbc97cbf2bd60",
+     "url": "https://www.hepsiburada.com/premium?kampanya=69f9f28f444fbc97cbf2bd60",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Tıkla Gelsin uygulamasından siparişte, sayfada yazan menülerde."
+   ],
+   "review": {
+    "status": "needs_review",
+    "issues": [
+     "Sayfada iki farklı son tarih yazıyor; kodu almadan önce kontrol et."
+    ]
+   }
+  },
+  {
+   "id": "e17b7b",
+   "title": "BinBin: 250 TL hediye bakiye",
+   "bank": "Hepsiburada Premium",
+   "benefit": {
+    "kind": "perk",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "binbin"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "hepsiburada-premium"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": null,
+    "sms": null,
+    "code": "Hepsiburada Premium sayfasından alınır",
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2027-01-16",
+   "sources": [
+    {
+     "id": "premium?kampanya=6af443ce7e0436c6a1bd1668",
+     "url": "https://www.hepsiburada.com/premium?kampanya=6af443ce7e0436c6a1bd1668",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Kod sayısı sınırlı; kod girildikten sonra 45 gün geçerli."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "fb69a7",
+   "title": "Yemeksepeti: 350 TL indirim",
+   "bank": "Hepsiburada Premium",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 450,
+      "max_amount": null,
+      "amount": 350
+     }
+    ],
+    "max_total": 350,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "yemeksepeti"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "hepsiburada-premium"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": null,
+    "sms": null,
+    "code": "Hepsiburada Premium sayfasından alınır",
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "premium?kampanya=6b0e78e99e76b50f1d599926",
+     "url": "https://www.hepsiburada.com/premium?kampanya=6b0e78e99e76b50f1d599926",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Yalnızca Yemeksepeti uygulamasından ilk yemek siparişinde; Market ve Mahalle hariç."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "a30586",
+   "title": "Hepsiburada: %3 Hepsipara",
+   "bank": "Hepsiburada Premium",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 3
+     }
+    ],
+    "max_total": 25,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "hepsiburada"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "hepsiburada-premium"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": null,
+   "sources": [
+    {
+     "id": "premium?kampanya=62a9c35793444bfb97878841",
+     "url": "https://www.hepsiburada.com/premium?kampanya=62a9c35793444bfb97878841",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Alışveriş başına en çok 25 TL, ayda 3.500 TL. Altın, dijital ürün ve hediye kartı gibi ürünlerde geçmez. 30 gün içinde harcanır.",
+    "Sayfasında son tarih yazmıyor; son taramada yayındaydı."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "d7956e",
+   "title": "Hepsiburada: kargo bedava",
+   "bank": "Hepsiburada Premium",
+   "benefit": {
+    "kind": "perk",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "hepsiburada"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "hepsiburada-premium"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": null,
+   "sources": [
+    {
+     "id": "premium?kampanya=62a9c67193444bfb97878842",
+     "url": "https://www.hepsiburada.com/premium?kampanya=62a9c67193444bfb97878842",
+     "seen_at": "2026-12-29"
+    }
+   ],
+   "notes": [
+    "Altın, dijital ürün, kupon ve yurt dışı ürünler hariç.",
+    "Sayfasında son tarih yazmıyor; son taramada yayındaydı."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
   }
- ]
+ ],
+ "unread": []
 }

@@ -1,4 +1,5 @@
 import { SITES, campaignLinks, chunkPages, isChallenge, isDue, linksToRead, toDataUrl } from './lib.js';
+import * as readers from './readers.js';
 
 const PAGE_DELAY = 3000;
 const MAX_CLICKS = 60;
@@ -79,6 +80,18 @@ async function readLists(run, site) {
   return [...found];
 }
 
+/** Avantajların hepsi tek sayfadaysa: her birini ayrı kampanya sayfası gibi saklar. */
+async function readSingle(run, site) {
+  await openPage(run, site.lists[0]);
+  await sleep(3000); // içerik sonradan yüklenir
+  const offers = (await inPage(run.tabId, readers[site.reader]))?.filter((o) => o.text) ?? [];
+  if (!offers.length) throw new Error('Avantaj bulunamadı; sayfa yapısı değişmiş olabilir');
+  for (const o of offers) {
+    await store.set({ [`page:${run.count++}`]: { url: site.link(o.key), read_at: new Date().toISOString(), title: o.heading, heading: o.heading, text: o.text, textLength: o.text.length, status: 200 } });
+  }
+  return offers.map((o) => site.link(o.key));
+}
+
 async function finishSite(run, site, error) {
   const all = await store.get(null);
   const keys = Object.keys(all).filter((k) => k.startsWith('page:'));
@@ -116,9 +129,9 @@ async function step(run) {
     const lastTry = await get('lastTry', {});
     await store.set({ lastTry: { ...lastTry, [site.id]: Date.now() } });
     try {
-      run.links = await readLists(run, site);
+      run.links = site.reader ? await readSingle(run, site) : await readLists(run, site);
       run.listOk = true;
-      run.queue = linksToRead(run.links, await get('readAt', {}), Date.now());
+      run.queue = site.reader ? [] : linksToRead(run.links, await get('readAt', {}), Date.now());
       run.stage = 'pages';
     } catch (e) { error = e.message; }
   } else if (run.queue.length) {

@@ -57,7 +57,7 @@ CHIPPIN_TROY = make("points", [tier(1000, 250), tier(5000, 750), tier(15000, 150
 
 def shop_of(title):
     """Başlıktaki mağaza adı; yoksa None."""
-    t = re.sub(r"^(?:TROY kartla|Chippin ile|Yeni yıla özel|[^!]{0,45}?(?:World|Worldcard|TLcard|TLCard|kart\w*|sahiplerine|[Yy]ılına)'?\w* [Öö]zel|\d.*?tarihleri aras\w+,?(?: Worldcard(?:'?\w*)? ile)?)\s+", "", title)
+    t = re.sub(r"^(?:TROY kartla|Chippin ile|Yeni yıla özel|[^!]{0,45}?(?:World|Worldcard|TLcard|TLCard|kart\w*|sahiplerine|[Yy]ılına)'?\w* [Öö]zel|(?:Fenerbahçe Worldcard|World Platinum) ile|\d.*?tarihleri aras\w+,?(?: Worldcard(?:'?\w*)? ile)?)\s+", "", title)
     t = re.sub(r"^(?:Chippin )(.+?) işlemlerinde", r"\1'de", t)
     m = re.match(r"^(.{2,40}?)(?:'(?:n?[dt][ae]n?|l[ae]r\w*|n[ıiuü]n|[ıiuü]n)\b| (?:[Mm]ağaza|[Şş]ube|[İi]stasyon|[Rr]estoran|[Aa]lışveriş|sinema|Otel)\w*| (?=\d|%|[Pp]eşin))", t)
     if re.search("Topuk Yaylası", title):
@@ -133,7 +133,7 @@ def world(b, url, c):
             notes.append("Taksit sayısı ürüne göre değişebilir.")
         if where.get("categories") == ["egitim"]:
             notes.append("Yalnızca seçili okullarda.")
-        common.update(pay=None)
+        common.update(pay=None, cards=[k for k in cards if k != Y + "tlcard"])
         return [record(url, c, "installment", tiers, notes=notes, **common)]
     if count:
         notes.append(f"Ayrıca {count[1]} taksite kadar seçenek var.")
@@ -210,7 +210,7 @@ def lcw_cafe(b, url, c):
     return [r]
 
 
-SKIP = {"world": [(r"çekiliş", "çekiliş"), (r"arkadaş|davet", "davet programı"), (r"silver logolu|world elite", "Silver Mastercard'a özel"), (r"emekli|sigorta|bireysel emeklilik", "sigorta, emeklilik"), (r"\bbes\b", "sigorta, emeklilik"),
+SKIP = {"world": [(r"çekiliş|vadaa", "çekiliş, yarışma"), (r"arkadaş|davet", "davet programı"), (r"silver logolu|world elite", "Silver Mastercard'a özel"), (r"emekli|sigorta|bireysel emeklilik", "sigorta, emeklilik"), (r"\bbes\b", "sigorta, emeklilik"),
                   (r"nakit avans|kredi kampanya|fatura|talimat|ihtiyaç kredi", "banka ürünü"), (r"başvur|yeni kart|ilk kart|hoş ?geldin", "yeni kart hediyesi"), (r"^utts", "UTTS kayıtlı araca özel"), (r"\+\d ek taksit", "taksitli harcamaya ek taksit"), (r"test-", "deneme sayfası")]}
 RULES = {"world": world}
 SPECIAL = {"world": {
@@ -222,8 +222,8 @@ KNOWN = {
     "divanpastaneleri": ("Divan Pastaneleri", "gida"), "jo-malone-london": ("Jo Malone London", "kozmetik"), "world-cinezone": ("World Cinezone sinemaları", "eglence"),
     "topuk-yaylasi": ("Topuk Yaylası", "seyahat"), "fenerbahce-muze-ve-stat-turu": ("Fenerbahçe müze ve stat turu", "eglence"),
     **{k: (n, g) for g, names in {
-        "giyim": "Penti,Adidas,Machka,Twist,İpekyol,North Sails,Abdullah Kiğılı,Hatemoğlu,Vakko,W Collection,Vakkorama,Dagi,Mango,SPX,Ayyıldız",
-        "beyaz-esya": "Beko,Arçelik", "elektronik": "MediaMarkt", "ev": "Çift Geyik Karaca,Zsa Zsa Zsu", "elektrikli-sarj": "WAT Mobilite", "otomotiv": "Continental,Michelin",
-        "market": "CarrefourSA,Kim Market,Happy Center", "restoran": "LCW Cafe,Kahve Dünyası", "kitap-kirtasiye": "Yapı Kredi Yayınları", "seyahat": "Setur Duty Free,Setur,TatilBudur",
-        "arac-kiralama": "AVIS", "eglence": "Biletix", "akaryakit": "Opet", "diger": "Kanyon,e-Hamal"}.items() for n in names.split(",") for k in [slug(n)]},
+        "giyim": "Penti,Adidas,Machka,Twist,İpekyol,North Sails,Abdullah Kiğılı,Hatemoğlu,Vakko,W Collection,Vakkorama,Dagi,Mango,SPX,Ayyıldız,Mudo,Knitss,Hemington,Sneaks Up",
+        "beyaz-esya": "Beko,Arçelik", "bebek": "Carter's", "optik": "Opmar Optik", "ucak": "Türk Hava Yolları", "spor": "Fenerium", "elektronik": "MediaMarkt", "ev": "Çift Geyik Karaca,Zsa Zsa Zsu", "elektrikli-sarj": "WAT Mobilite", "otomotiv": "Continental,Michelin",
+        "market": "CarrefourSA,Kim Market,Happy Center", "restoran": "LCW Cafe,Kahve Dünyası,Reztoran", "kitap-kirtasiye": "Yapı Kredi Yayınları", "seyahat": "Setur Duty Free,Setur,TatilBudur",
+        "arac-kiralama": "AVIS", "egitim": "USLA", "eglence": "Biletix", "akaryakit": "Opet", "diger": "Kanyon,e-Hamal"}.items() for n in names.split(",") for k in [slug(n)]},
 }
