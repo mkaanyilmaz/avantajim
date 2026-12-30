@@ -53,8 +53,12 @@ export default function AllCampaigns() {
   const [shown, setShown] = useState(PAGE);
   const [more, setMore] = useState(false);
   useEffect(() => {
-    setWallet(loadWallet());
-    setStore(storeById(new URLSearchParams(location.search).get('magaza')));
+    const saved = loadWallet();
+    const asked = storeById(new URLSearchParams(location.search).get('magaza'));
+    setWallet(saved);
+    setStore(asked);
+    // Bir markanın "bütün kampanyaları" istenerek gelindiyse süzülmez.
+    setMine(!asked && saved.cards.length + membershipsOf(saved).length > 0);
   }, []);
   const pickStore = (s: PlaceOption | null) => {
     setStore(s);
@@ -73,7 +77,7 @@ export default function AllCampaigns() {
 
   const own = store ? list.filter((c) => isOwn(c, store)).length : 0;
   const filtered = mine || !!store || !!filter.text || !!filter.banks || !!filter.categories || !!filter.kinds;
-  const picked = [filter.banks, filter.categories, filter.kinds, mine || null].filter((p) => p !== null).length;
+  const picked = [filter.banks, filter.categories, filter.kinds].filter((p) => p !== null).length;
   const none = [filter.banks, filter.categories, filter.kinds].some((p) => p?.length === 0);
 
   const toOffer = (c: Campaign): Offer => ({
@@ -89,18 +93,21 @@ export default function AllCampaigns() {
           <span>Ara</span>
           <input type="search" placeholder="Mağaza ya da banka" value={filter.text} onChange={(e) => change({ text: e.target.value })} />
         </label>
-        <button type="button" className="filters-toggle" aria-expanded={more} onClick={() => setMore(!more)}>
-          <span>Süzgeçler</span>{picked > 0 && <b>{picked} seçili</b>}
-        </button>
+        <div className="scope wide">
+          {hasWallet && (
+            <div role="group" aria-label="Hangi kampanyalar">
+              {([[true, 'Bende olanlar'], [false, 'Hepsi']] as const).map(([v, label]) => (
+                <button key={label} type="button" aria-pressed={mine === v} onClick={() => { setMine(v); setShown(PAGE); }}>{label}</button>
+              ))}
+            </div>
+          )}
+          <button type="button" className="filters-toggle" aria-expanded={more} onClick={() => setMore(!more)}>
+            <span>Filtreler{picked > 0 ? ` (${picked})` : ''}</span>
+          </button>
+        </div>
         <Picker label="Banka, üyelik" options={BANKS} value={filter.banks} onChange={(banks) => change({ banks })} />
         <Picker label="Sektör" options={CATEGORIES} value={filter.categories} onChange={(categories) => change({ categories })} />
         <Picker label="Kazanç" options={KINDS} value={filter.kinds} onChange={(kinds) => change({ kinds })} />
-        {hasWallet && (
-          <label className="check wide">
-            <input type="checkbox" checked={mine} onChange={() => { setMine(!mine); setShown(PAGE); }} />
-            <span>Yalnızca bende olan kart ve üyelikler</span>
-          </label>
-        )}
       </form>
 
       <p className="count" aria-live="polite">{store ? `${store.label}: ${own} mağaza kampanyası, ${list.length - own} sektör ve genel kampanya` : `${list.length} kampanya, bitişi yakın olan önce`}</p>
@@ -110,8 +117,8 @@ export default function AllCampaigns() {
         </ul>
       )}
       <div className="blank">
-        {!list.length && <p>{none ? 'Görmek için her süzgeçte en az bir seçenek işaretle.' : 'Bu seçimlere uyan kampanya yok.'}</p>}
-        {!list.length && filtered && <button type="button" onClick={() => { setFilter(NO_FILTER); setMine(false); pickStore(null); }}>Süzgeçleri temizle</button>}
+        {!list.length && <p>{none ? 'Görmek için her filtrede en az bir seçenek işaretle.' : 'Bu seçimlere uyan kampanya yok.'}</p>}
+        {!list.length && filtered && <button type="button" onClick={() => { setFilter(NO_FILTER); setMine(false); pickStore(null); }}>Filtreleri temizle</button>}
         {list.length > shown && <button type="button" onClick={() => setShown(shown + PAGE)}>{Math.min(PAGE, list.length - shown)} kampanya daha göster</button>}
       </div>
     </div>

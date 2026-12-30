@@ -1,26 +1,42 @@
+import { useState } from 'react';
 import { cardName, formatDate, KIND_LABEL, membershipName, METHOD_LABEL, tl } from '../lib/data';
 import type { Offer } from '../lib/engine';
+import { copyable, needsCard, otherNotes, paySteps, payWith, rewardName, scopeName, smsLink } from '../lib/pay';
 import { CampaignLogo } from './Logo';
 
-/** Kullanıcının ödemeden önce ve öderken yapması gerekenler */
+/** Kullanıcının ödemeden önce ve öderken yapması gerekenler, sırasıyla */
 function steps(o: Offer): string[] {
-  const { participation: p, payment_method: method, benefit: b } = o.campaign;
+  const { participation: p, benefit: b } = o.campaign;
   const list: string[] = [];
   const sms = p.sms && `${p.sms[0]} yazıp ${p.sms[1]} numarasına SMS gönder`;
   const byApp = p.channel && p.channel !== 'SMS' ? p.channel : null;
   if (byApp || sms) list.push(`Ödemeden önce kampanyaya katıl: ${[byApp, sms].filter(Boolean).join(' ya da ')}.`);
-  if (p.code) list.push(/^[A-Z0-9]+$/.test(p.code) ? `İndirim kodu: ${p.code}` : `İndirim kodu: ${p.code}.`);
-  // Yalnızca üyelik isteyen kampanyada kart şartı yoktur.
-  const { any_card, networks } = o.campaign.eligibility;
-  if (o.cardIds.length && (any_card.length || networks.length)) list.push(`Şu kartla öde: ${o.cardIds.map(cardName).join(' veya ')}.`);
+  if (p.code) list.push(`İndirim kodu: ${p.code}${copyable(p.code) ? '' : '.'}`);
+  list.push(...paySteps(o));
   if (o.campaign.eligibility.networks.includes('mastercard')) list.push('Kartın Mastercard logolu olmalı.');
   if (o.campaign.eligibility.networks.includes('visa')) list.push('Kartın Visa logolu olmalı.');
-  if (method) list.push(`Ödemeyi ${METHOD_LABEL[method]} ile yap.`);
   if (b.first_purchase_excluded) list.push('İlk uygun alışveriş ödül kazandırmaz, sonrakiler kazandırır.');
   if (b.cumulative) list.push(`Kampanya boyunca toplam ${tl(b.tiers[0].min_amount)} harcama gerekir.`);
   if (b.purchases_required > 1) list.push(`Ayrı günlerde ${b.purchases_required} uygun alışveriş gerekir.`);
   if (o.fee) list.push(`Bu kart için ${tl(o.fee)} katılım ücreti var, tutardan düşüldü.`);
   return list;
+}
+
+/** SMS'i ve kodu elle yazdırmayan düğmeler */
+function Actions({ offer: o }: { offer: Offer }) {
+  const { sms, code } = o.campaign.participation;
+  const text = copyable(code);
+  const [copied, setCopied] = useState<boolean | null>(null);
+  if (!sms && !text) return null;
+  const copy = () => navigator.clipboard.writeText(text!).then(() => setCopied(true), () => setCopied(false));
+  return (
+    <div className="actions">
+      {sms && <a href={smsLink(sms)}>SMS'i hazırla: {sms[0]}, {sms[1]}</a>}
+      {text && <button type="button" onClick={copy}>{copied ? 'Kopyalandı' : 'Kodu kopyala'}: {text}</button>}
+      <span className="sr-only" aria-live="polite">{copied ? 'Kod kopyalandı' : ''}</span>
+      {copied === false && <p>Kopyalanamadı, kodu elle yaz.</p>}
+    </div>
+  );
 }
 
 function eligibleNames(o: Offer): string {
@@ -34,15 +50,16 @@ function eligibleNames(o: Offer): string {
   return any_membership.map(membershipName).join(' veya ');
 }
 
-export function Details({ offer: o, locked = false }: { offer: Offer; locked?: boolean }) {
+export function Details({ offer: o, locked = false, titled = false }: { offer: Offer; locked?: boolean; titled?: boolean }) {
   const { campaign: c } = o;
   return (
     <div className="details">
+      {titled && <p className="name">{c.title}</p>}
       {locked ? <p>Geçerli olduğu yer: {eligibleNames(o)}.</p> : (
-        <ul>{steps(o).map((s) => <li key={s}>{s}</li>)}</ul>
+        <><ol>{steps(o).map((s) => <li key={s}>{s}</li>)}</ol><Actions offer={o} /></>
       )}
       {o.viaCategory && <p>Sektör kampanyası: mağazanın bankada bu sektörde kayıtlı olması gerekir.</p>}
-      {c.notes.map((n) => <p key={n}>{n}</p>)}
+      {(locked ? c.notes : otherNotes(c)).map((n) => <p key={n}>{n}</p>)}
       {c.review.issues.map((n) => <p key={n} className="warn">Doğrulanmalı: {n}</p>)}
       <p className="source">
         {c.ends_on ? `Son gün ${formatDate(c.ends_on)}. ` : ''}
@@ -62,41 +79,57 @@ export function BestOffer({ offer: o, amount }: { offer: Offer; amount: number }
   return (
     <article className="tag">
       <div className="tag-main">
-        <p className="tag-kind">{KIND_LABEL[o.campaign.benefit.kind]}</p>
-        <p className="tag-value">{tl(o.value)}</p>
+        <h3 className="tag-pay">{payWith(o)} ile{needsCard(o.campaign) ? ' öde' : ''}</h3>
+        <p className="tag-gain"><span>{tl(o.value)}</span> {rewardName(o.campaign)}{instant ? '' : ' kazan'}</p>
         {extraText(o) && <p className="tag-extra">{extraText(o)}</p>}
       </div>
       <div className="tag-side">
-        <h3>{o.campaign.title}</h3>
+        <Details offer={o} />
         <p className="tag-sum">
+          {o.campaign.title}.{' '}
           {instant
             ? <>Kasada <b>{tl(amount - o.value)}</b> ödersin.</>
             : <>Kasada <b>{tl(amount)}</b> ödersin, kazancın sonra yüklenir.</>}
         </p>
-        <Details offer={o} />
       </div>
     </article>
   );
 }
 
-interface RowProps { offer: Offer; figure: string; caption?: string; locked?: boolean; logo?: boolean }
-/** logo: farklı mağazaların yan yana durduğu listede; tek mağazanın sonuçlarında aynı logo yinelenmesin. */
-export function OfferRow({ offer: o, figure, caption, locked, logo }: RowProps) {
+const sentence = (t: string) => t.charAt(0).toLocaleUpperCase('tr') + t.slice(1);
+
+interface RowProps {
+  offer: Offer;
+  figure: string;
+  caption?: string;
+  locked?: boolean;
+  /** Farklı mağazaların yan yana durduğu listede; tek mağazanın sonuçlarında aynı logo yinelenmesin. */
+  logo?: boolean;
+  /** Aranan mağaza: satırın başında kampanyanın adı yerine kart durur, mağaza adı yinelenmez. */
+  store?: string;
+}
+export function OfferRow({ offer: o, figure, caption, locked, logo, store }: RowProps) {
+  const c = o.campaign;
+  const byCard = store !== undefined;
+  const who = payWith(o);
+  const about = byCard
+    ? [scopeName(c, store), caption ?? rewardName(c), c.bank !== who && c.bank, extraText(o)]
+    : [caption ?? KIND_LABEL[c.benefit.kind], c.bank, extraText(o)];
   return (
     <li>
       <details className={logo ? 'row with-logo' : 'row'}>
         <summary>
           <span className="row-figure">{figure}</span>
-          {logo && <CampaignLogo campaign={o.campaign} />}
+          {logo && <CampaignLogo campaign={c} />}
           <span className="row-text">
-            <strong>{o.campaign.title}</strong>
+            <strong>{byCard ? who : c.title}</strong>
             <small>
-              {[caption ?? KIND_LABEL[o.campaign.benefit.kind], o.campaign.bank, extraText(o)].filter(Boolean).join(', ')}
-              {o.campaign.review.status === 'needs_review' && <em> Doğrulanmalı</em>}
+              {sentence(about.filter(Boolean).join(', '))}
+              {c.review.status === 'needs_review' && <em> Doğrulanmalı</em>}
             </small>
           </span>
         </summary>
-        <Details offer={o} locked={locked} />
+        <Details offer={o} locked={locked} titled={byCard} />
       </details>
     </li>
   );

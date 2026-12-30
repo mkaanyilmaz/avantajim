@@ -21,13 +21,25 @@ function Section({ title, hint, children }: { title: string; hint?: string; chil
   return <section className="group"><h2>{title}</h2>{hint && <p className="hint">{hint}</p>}{children}</section>;
 }
 
-const Rows = ({ offers, render }: { offers: Offer[]; render: (o: Offer) => ReactNode }) => <ul className="rows">{offers.map(render)}</ul>;
+interface ListProps { title: string; hint?: string; offers: Offer[]; render: (o: Offer) => ReactNode; fold: boolean }
+
+/** Telefonda kapalı başlayan bölüm; başlığında kaç kampanya olduğu yazar. */
+function OfferList({ title, hint, offers, render, fold }: ListProps) {
+  if (!offers.length) return null;
+  const body = <>{hint && <p className="hint">{hint}</p>}<ul className="rows">{offers.map(render)}</ul></>;
+  if (!fold) return <section className="group"><h2>{title}</h2>{body}</section>;
+  return <details className="fold"><summary><h2>{title}</h2><b>{offers.length}</b></summary>{body}</details>;
+}
+
+/** Telefonda en iyi sonuçtan sonra açık görünen seçenek sayısı */
+const FIRST = 4;
 
 export default function App() {
   const amountId = useId();
   const [wallet, setWallet] = useState<Saved>(EMPTY);
   const [loaded, setLoaded] = useState(false);
   // null: henüz bilinmiyor. Dar ekranda kapalı, geniş ekranda açık görünür (global.css).
+  const [narrow, setNarrow] = useState(false);
   const [walletOpen, setWalletOpen] = useState<boolean | null>(null);
   const walletRef = useRef<HTMLElement>(null);
   const amountRef = useRef<HTMLInputElement>(null);
@@ -40,8 +52,13 @@ export default function App() {
     const saved = loadWallet();
     setWallet(saved);
     // Telefonda uzun kart listesi kapalı başlar, arama ve hızlı markalar öne çıkar.
-    setWalletOpen(!matchMedia(NARROW).matches);
+    const screen = matchMedia(NARROW);
+    setWalletOpen(!screen.matches);
+    setNarrow(screen.matches);
+    const follow = () => setNarrow(screen.matches);
+    screen.addEventListener('change', follow);
     setLoaded(true);
+    return () => screen.removeEventListener('change', follow);
   }, []);
   useEffect(() => {
     if (!loaded) return;
@@ -77,6 +94,10 @@ export default function App() {
   };
 
   const [best, ...others] = results?.now ?? [];
+  const store = place?.label ?? '';
+  // Kazandıran bir sonuç yoksa geri kalanlar aranan şeydir, kapalı kalmaz.
+  const fold = narrow && !!best;
+  const row = (o: Offer) => <OfferRow key={o.campaign.id} offer={o} figure={tl(o.value)} store={store} />;
 
   const tryExample = () => {
     setPlace(places.find((p) => p.key === 'boyner')!);
@@ -138,11 +159,10 @@ export default function App() {
         {results && best && (
           <>
             <Section title={`${place!.label} için en iyisi`}><BestOffer key={best.campaign.id} offer={best} amount={amount} /></Section>
-            {others.length > 0 && (
-              <Section title="Diğer seçenekler" hint="Kampanyaların birlikte kullanılıp kullanılamayacağını banka sayfasından kontrol et.">
-                <Rows offers={others} render={(o) => <OfferRow key={o.campaign.id} offer={o} figure={tl(o.value)} />} />
-              </Section>
-            )}
+            <OfferList
+              title="Diğer seçenekler" hint="Kampanyaların birlikte kullanılıp kullanılamayacağını banka sayfasından kontrol et."
+              offers={narrow ? others.slice(0, FIRST) : others} render={row} fold={false}
+            />
           </>
         )}
         {results && !best && amount > 0 && (
@@ -155,36 +175,32 @@ export default function App() {
           </div>
         )}
 
-        {!!results?.later.length && (
-          <Section title="Birden fazla alışverişle" hint="Bu alışveriş tek başına kazandırmaz, koşula sayılır.">
-            <Rows offers={results.later} render={(o) => (
-              <OfferRow key={o.campaign.id} offer={o} figure={tl(o.value)} caption={o.gap ? `Toplam harcaman ${tl(o.campaign.benefit.tiers[0].min_amount)} olunca` : undefined} />
-            )} />
-          </Section>
-        )}
-        {!!results?.perks.length && (
-          <Section title="Ayrıcalıklar" hint="Kazancı tutara bağlı olmadığı için sıralamaya girmez.">
-            <Rows offers={results.perks} render={(o) => <OfferRow key={o.campaign.id} offer={o} figure="Ayrıcalık" />} />
-          </Section>
-        )}
-        {!!results?.nearMiss.length && (
-          <Section title="Alt limite az kalanlar">
-            <Rows offers={results.nearMiss} render={(o) => (
-              <OfferRow key={o.campaign.id} offer={o} figure={`${tl(o.gap)} eksik`} caption={`Alt limit ${tl(o.campaign.benefit.tiers[0].min_amount)}`} />
-            )} />
-          </Section>
-        )}
-        {!!results?.installments.length && (
-          <Section title="Taksit">
-            <Rows offers={results.installments} render={(o) => (
-              <OfferRow key={o.campaign.id} offer={o} figure={`${o.installments} taksit`} caption={`Ayda yaklaşık ${tl(Math.round(amount / o.installments))}`} />
-            )} />
-          </Section>
-        )}
-        {!!results?.notOwned.length && (
-          <Section title="Sende olmayan kartlarla">
-            <Rows offers={results.notOwned.slice(0, 5)} render={(o) => <OfferRow key={o.campaign.id} offer={o} figure={tl(o.value)} locked />} />
-          </Section>
+        {results && (
+          <div className="more" key={place!.key}>
+            {fold && others.length > FIRST && <OfferList title="Daha az kazandıranlar" offers={others.slice(FIRST)} render={row} fold />}
+            <OfferList
+              title="Birden fazla alışverişle" hint="Bu alışveriş tek başına kazandırmaz, koşula sayılır." offers={results.later} fold={fold}
+              render={(o) => (
+                <OfferRow key={o.campaign.id} offer={o} figure={tl(o.value)} store={store} caption={o.gap ? `toplam harcaman ${tl(o.campaign.benefit.tiers[0].min_amount)} olunca` : undefined} />
+              )}
+            />
+            <OfferList
+              title="Ayrıcalıklar" hint="Kazancı tutara bağlı olmadığı için sıralamaya girmez." offers={results.perks} fold={fold}
+              render={(o) => <OfferRow key={o.campaign.id} offer={o} figure="Ayrıcalık" />}
+            />
+            <OfferList
+              title="Alt limite az kalanlar" offers={results.nearMiss} fold={fold}
+              render={(o) => <OfferRow key={o.campaign.id} offer={o} figure={`${tl(o.gap)} eksik`} store={store} caption={`alt limit ${tl(o.campaign.benefit.tiers[0].min_amount)}`} />}
+            />
+            <OfferList
+              title="Taksit" offers={results.installments} fold={fold}
+              render={(o) => <OfferRow key={o.campaign.id} offer={o} figure={`${o.installments} taksit`} store={store} caption={`ayda yaklaşık ${tl(Math.round(amount / o.installments))}`} />}
+            />
+            <OfferList
+              title="Sende olmayan kartlarla" offers={results.notOwned.slice(0, 5)} fold={fold}
+              render={(o) => <OfferRow key={o.campaign.id} offer={o} figure={tl(o.value)} store={store} locked />}
+            />
+          </div>
         )}
         {!!results?.expired.length && (
           <Section title="Süresi dolanlar">

@@ -26,7 +26,7 @@ export const isOwn = (c: Campaign, store: Place) => !!store.merchantId && c.scop
 // Mağazaya bağlı olmayan ayrıcalık mağazanın kampanyası sayılmaz.
 const inStore = (c: Campaign, store: Place) => !!matchPlace(c, store, null) && !(c.benefit.kind === 'perk' && c.scope.all_merchants);
 
-/** Bugün geçerli olup süzgece uyanlar; bitişi yakın olan önce, son tarihi bilinmeyen en sonda. Mağaza seçiliyse kendi kampanyaları başta. */
+/** Bugün geçerli olup filtreye uyanlar; bitişi yakın olan önce, son tarihi bilinmeyen en sonda. Mağaza seçiliyse kendi kampanyaları başta. */
 export function browse(campaigns: Campaign[], f: Filter, today: string): Campaign[] {
   const { store } = f;
   const words = f.text.split(/\s+/).map(normalize).filter(Boolean);
