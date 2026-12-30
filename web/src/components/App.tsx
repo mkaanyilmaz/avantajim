@@ -66,7 +66,7 @@ export default function App() {
   }, [wallet, loaded]);
 
   const amount = parseAmount(amountText);
-  const walletSize = wallet.cards.length + [wallet.akbank !== 'none', wallet.allianz !== 'none', wallet.avansas, wallet.mobildeniz, wallet.cepteteb, wallet.trendyolPlus, wallet.hepsiburadaPremium].filter(Boolean).length;
+  const walletSize = wallet.cards.length + [wallet.akbank !== 'none', wallet.allianz !== 'none', wallet.avansas, wallet.mobildeniz, wallet.cepteteb, wallet.trendyolPlus, wallet.hepsiburadaPremium, wallet.ayinEnparalisi].filter(Boolean).length;
 
   const results = useMemo(() => {
     if (!place) return null;

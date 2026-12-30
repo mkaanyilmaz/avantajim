@@ -12,7 +12,7 @@ const { title, description } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const day = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', timeZone: 'UTC' });
 // Kaynaklar farklı yerlerde toplanır; hangisinin eskidiği görünsün.
-const NAMES: Record<string, string> = { paraf: 'Halkbank', kuveytturk: 'Kuveyt Türk', denizbank: 'DenizBank', allianz: 'Allianz 365', garanti: 'Garanti BBVA', akbank: 'Akbank', axess: 'Axess', teb: 'TEB', world: 'Yapı Kredi', trendyol: 'Trendyol Plus', hepsiburada: 'Hepsiburada Premium' };
+const NAMES: Record<string, string> = { paraf: 'Halkbank', kuveytturk: 'Kuveyt Türk', denizbank: 'DenizBank', allianz: 'Allianz 365', garanti: 'Garanti BBVA', akbank: 'Akbank', axess: 'Axess', teb: 'TEB', world: 'Yapı Kredi', enpara: 'Enpara', trendyol: 'Trendyol Plus', hepsiburada: 'Hepsiburada Premium' };
 const updated = Object.entries(data.updated as Record<string, string>);
 const groups = [...new Set(updated.map(([, d]) => d))].sort().reverse()
   .map((d) => `${day(d)}: ${updated.filter(([, x]) => x === d).map(([k]) => NAMES[k] ?? k).join(', ')}`).join('; ');

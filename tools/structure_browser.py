@@ -30,10 +30,10 @@ REPORT = ROOT / "data/browser/report.json"
 PILOT = ROOT / "data/pilot"
 OUT = ROOT / "data/site"
 BANK = {"paraf": "Halkbank", "kuveytturk": "Kuveyt Türk", "denizbank": "DenizBank", "allianz": "Allianz 365",
-        "garanti": "Garanti BBVA", "akbank": "Akbank", "axess": "Akbank", "teb": "TEB", "world": "Yapı Kredi",
+        "garanti": "Garanti BBVA", "akbank": "Akbank", "axess": "Akbank", "teb": "TEB", "world": "Yapı Kredi", "enpara": "Enpara",
         "trendyol": "Trendyol Plus", "hepsiburada": "Hepsiburada Premium"}
 HOSTS = {"paraf.com.tr": "paraf", "kuveytturk.com.tr": "kuveytturk", "denizbank.com": "denizbank", "allianz.com.tr": "allianz",
-         "bonus.com.tr": "garanti", "akbank.com": "akbank", "axess.com.tr": "axess", "teb.com.tr": "teb", "worldcard.com.tr": "world",
+         "bonus.com.tr": "garanti", "akbank.com": "akbank", "axess.com.tr": "axess", "teb.com.tr": "teb", "worldcard.com.tr": "world", "enpara.com": "enpara",
          "trendyol.com": "trendyol", "hepsiburada.com": "hepsiburada"}
 
 CARDS = {
@@ -59,7 +59,7 @@ BOTH, STORE_ONLY, WEB = ["store", "online"], ["store"], ["online"]
 # Aynı mağazanın farklı yazımları -> tek kimlik
 ALIAS = {
     "amazon-com-tr": "amazon", "pttavm-com": "pttavm", "d-r": "dr", "ozdilek": "ozdilekteyim", "bigchefs": "big-chefs", "vatan-bilgisayar": "vatan",
-    "marks-and-spancer": "marks-spencer", "monster": "monster-notebook",
+    "marks-and-spancer": "marks-spencer", "turk-hava-yollari": "thy", "monster": "monster-notebook",
     "gurgencler-apple": "gurgencler", "casper-com-tr": "casper", "touristica-com-tr": "touristica", "incehesap-com": "incehesap",
     "paraflytravel-com": "paraflytravel", "sosyopix-com": "sosyopix", "kahhve-com": "kahhve", "vitaminler-com": "vitaminler", "ozelbeslenme-com": "ozelbeslenme",
     "colin-s": "colins", "hizli-cicek": "hizli-cicek", "metatechtr": "metatech", "yapikredi-yayinlari": "yky", "saat-saat": "saat-saat",
@@ -733,6 +733,14 @@ def source_of(url):
     return next(src for part, src in HOSTS.items() if host.endswith(part))
 
 
+def outdated(items, updated):
+    """Yayındaki verisi buradaki taramadan yeni olan kaynaklar: GitHub ile bu bilgisayar aynı bankayı farklı günlerde okuyabilir."""
+    last = {}
+    for c in items.values():
+        last[c["source"]] = max(last.get(c["source"], ""), c["last_seen"][:10])
+    return {src for src, day in last.items() if updated.get(src, "") > day}
+
+
 def combine(previous, records, unread, own, today, force=False):
     """Yeni kayıtları yayındakilerle birleştirir; (kampanyalar, okunamayanlar, yenilenen kaynaklar, uyarılar) döndürür.
 
@@ -777,10 +785,16 @@ def main():
         print("Toplanmış kampanya yok; site verisi değişmedi.")
         return
     base = {m["id"]: (m["name"], m["category"]) for m in load(PILOT / "merchants.json")}
-    today = max(c["last_seen"][:10] for c in items.values())
-    built, merchants, report = structure(items, base, today)
     old = args.out / "campaigns.json"
     previous = load(old) if old.exists() else {"campaigns": []}
+    late = outdated(items, previous.get("updated", {}))
+    if late:
+        print(f"Yayındaki veri daha yeni, korundu: {', '.join(sorted(late))}")
+        items = {u: c for u, c in items.items() if c["source"] not in late}
+        if not items:
+            return
+    today = max(c["last_seen"][:10] for c in items.values())
+    built, merchants, report = structure(items, base, today)
     records, unread, fresh, warnings = combine(previous, built, report["unread"], {c["source"] for c in items.values()}, today, args.force)
     ids = Counter(c["id"] for c in records)
     if max(ids.values(), default=0) > 1:
@@ -816,12 +830,14 @@ def main():
 
 import rules_banks  # noqa: E402  (bu dosyadaki yardımcıları kullanır)
 
+import rules_enpara  # noqa: E402
 import rules_plus  # noqa: E402
 import rules_world  # noqa: E402
 
 MEMBERSHIPS.update(rules_banks.MEMBERSHIPS)
 MEMBERSHIPS.update(rules_plus.MEMBERSHIPS)
-for rules in (rules_banks, rules_world, rules_plus):
+MEMBERSHIPS.update(rules_enpara.MEMBERSHIPS)
+for rules in (rules_banks, rules_world, rules_enpara, rules_plus):
     CARDS.update(rules.CARDS)
     KNOWN.update(rules.KNOWN)
     SKIP.update(rules.SKIP)

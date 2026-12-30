@@ -25,6 +25,7 @@ describe('ödeme yolu', () => {
     expect(paySteps(offer(['paraf'], { notes: ['Yalnızca taksitli ödemede geçerli.', 'Yalnızca uygulamada.', 'Başka not.'] })))
       .toEqual(['Paraf kartınla taksitli öde.', 'Yalnızca uygulamada.']);
     expect(paySteps(offer(['garanti-bonus'], { payment_method: 'garantipay' }))).toEqual(['Bonus kartınla GarantiPay ile öde.']);
+    expect(paySteps(offer(['enpara-kredi']))).toEqual(['Enpara Kredi Kartı ile öde.']);
   });
   it('kazancın ve yerin adını yazar, aranan mağazayı yinelemez', () => {
     const c = offer(['paraf']).campaign;

@@ -1,4 +1,4 @@
-"""Eklenti gerektirmeyen bankaları (Garanti, Akbank, Axess, TEB, Yapı Kredi World) doğrudan okur.
+"""Eklenti gerektirmeyen bankaları (Garanti, Akbank, Axess, TEB, Yapı Kredi World, Enpara) doğrudan okur.
 
 Sonucu eklentiyle aynı biçimde data/browser/scans/ klasörüne yazar; import_browser_scan.py oradan içeri alır.
 robots.txt'ye uyar, aynı siteye 2 saniyede en çok bir istek atar, site reddederse o sitede durur.
@@ -48,6 +48,8 @@ SITES = {
     # Kampanya listesi sayfası parça parça yüklenir; site haritası tam listeyi verir (biten kampanyalar da içindedir).
     "world": {"root": "https://www.worldcard.com.tr", "lists": ["/sitemap.xml"], "links": r"<loc>https://www\.worldcard\.com\.tr(/kampanyalar/(?!genel-kampanyalar<)[^</]+)</loc>",
               "archive": True, "start": "<h1", "end": r"Tüm Kampanyalar|Öne Çıkan Kampanyalar|<footer"},
+    # Biten kampanya listede kalır ve aynı adreste yenilenir; bu yüzden arşiv sayılmaz, bitenler her gün yeniden okunur.
+    "enpara": {"root": "https://www.enpara.com", "lists": ["/kampanyalar"], "links": r'href="(kampanyalar/[^"/?#]+)"', "start": "<h1", "end": r"<footer"},
 }
 
 

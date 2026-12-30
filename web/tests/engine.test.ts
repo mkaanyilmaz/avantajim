@@ -123,6 +123,14 @@ describe('tarayıcıyla toplanan kampanyalar', () => {
     expect(ids(at(5000).later)).toContain(cumulative.id);
     expect(ids(at(30000).now)).toContain(cumulative.id);
   });
+  it('her yerde geçen, ayda çok alışveriş isteyen kart sende yoksa önerilmez', () => {
+    const base = campaigns.find((c) => c.benefit.tiers[0].percent)!;
+    const c: Campaign = { ...base, scope: { merchants: [], categories: [], all_merchants: true, channels: ['store', 'online'] },
+      eligibility: { any_card: ['enpara-encard-genc'], networks: [], any_membership: [] }, starts_on: null, ends_on: null,
+      benefit: { ...base.benefit, tiers: [{ min_amount: 0, max_amount: null, percent: 10 }], max_total: 500, max_cart_amount: null, purchases_required: 10, first_purchase_excluded: false, period: 'month' } };
+    expect(findOffers([c], query('a101', 1000, [])).notOwned).toEqual([]);
+    expect(findOffers([c], query('a101', 1000, [card('enpara-encard-genc')])).later[0].value).toBe(100);
+  });
   it('Mastercard kampanyası TROY logolu kartı kabul etmez', () => {
     const at = (troy: boolean) => titled(findOffers(campaigns, query('lc-waikiki', 3000, [card('paraf', troy)])).now);
     expect(at(false)).toContain('LC Waikiki: 500 TL indirim');

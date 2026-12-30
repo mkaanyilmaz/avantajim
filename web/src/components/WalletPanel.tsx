@@ -34,7 +34,7 @@ export default function WalletPanel({ value, onChange }: Props) {
       </select>
     </label>
   );
-  const flag = (key: 'avansas' | 'mobildeniz' | 'cepteteb' | 'trendyolPlus' | 'hepsiburadaPremium', label: string) => (
+  const flag = (key: 'avansas' | 'mobildeniz' | 'cepteteb' | 'trendyolPlus' | 'hepsiburadaPremium' | 'ayinEnparalisi', label: string) => (
     <div className="card-row">
       <label>
         <input type="checkbox" checked={value[key]} onChange={() => onChange({ ...value, [key]: !value[key] })} />
@@ -42,7 +42,7 @@ export default function WalletPanel({ value, onChange }: Props) {
       </label>
     </div>
   );
-  const members = [value.akbank !== 'none', value.allianz !== 'none', value.avansas, value.mobildeniz, value.cepteteb, value.trendyolPlus, value.hepsiburadaPremium].filter(Boolean).length;
+  const members = [value.akbank !== 'none', value.allianz !== 'none', value.avansas, value.mobildeniz, value.cepteteb, value.trendyolPlus, value.hepsiburadaPremium, value.ayinEnparalisi].filter(Boolean).length;
 
   return (
     <div className="wallet-body">
@@ -53,6 +53,7 @@ export default function WalletPanel({ value, onChange }: Props) {
         {flag('hepsiburadaPremium', 'Hepsiburada Premium')}
         {flag('mobildeniz', 'MobilDeniz (DenizBank müşterisi)')}
         {flag('cepteteb', 'CEPTETEB (TEB müşterisi)')}
+        {flag('ayinEnparalisi', 'Ayın Enparalısı (Enpara müşterisi)')}
         {flag('avansas', 'Avansas kurumsal hesap')}
       </Group>
       {banks.map((bank) => {

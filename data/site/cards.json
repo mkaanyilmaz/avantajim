@@ -278,5 +278,20 @@
   "id": "yk-business",
   "bank": "Yapı Kredi",
   "name": "World Business"
+ },
+ {
+  "id": "enpara-kredi",
+  "bank": "Enpara",
+  "name": "Enpara Kredi Kartı"
+ },
+ {
+  "id": "enpara-encard",
+  "bank": "Enpara",
+  "name": "Encard (banka kartı)"
+ },
+ {
+  "id": "enpara-encard-genc",
+  "bank": "Enpara",
+  "name": "Encard Genç"
  }
 ]

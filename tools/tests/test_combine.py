@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from structure_browser import combine  # noqa: E402
+from structure_browser import combine, outdated  # noqa: E402
 
 GARANTI, TEB, PARAF = "https://www.bonus.com.tr/kampanyalar/", "https://www.teb.com.tr/sizin-icin/", "https://www.paraf.com.tr/tr/kampanyalar/market/"
 
@@ -45,6 +45,10 @@ class Combine(unittest.TestCase):
         shared["sources"].append({"url": TEB + "eski"})
         got, *_ = self.go([shared], [rec(TEB + "yeni", troy=True)], {"teb"})
         self.assertEqual((len(got), urls(got)), (1, sorted([PARAF + "troy", TEB + "yeni"])))
+
+    def test_older_scan_does_not_replace_newer_published_data(self):
+        items = {"a": {"source": "garanti", "last_seen": "2026-12-29T22:30:00Z"}, "b": {"source": "teb", "last_seen": "2026-12-30T06:00:00Z"}, "c": {"source": "enpara", "last_seen": "2026-12-30T06:00:00Z"}}
+        self.assertEqual(outdated(items, {"garanti": "2026-12-30", "teb": "2026-12-30"}), {"garanti"})
 
 
 if __name__ == "__main__":

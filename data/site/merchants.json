@@ -30,6 +30,11 @@
   "category": "giyim"
  },
  {
+  "id": "ajet",
+  "name": "AJet",
+  "category": "ucak"
+ },
+ {
   "id": "akasya",
   "name": "Akasya AVM otoparkı",
   "category": "otopark"
@@ -285,6 +290,11 @@
   "category": "elektronik"
  },
  {
+  "id": "chatgpt",
+  "name": "ChatGPT",
+  "category": "dijital"
+ },
+ {
   "id": "chippin",
   "name": "Chippin",
   "category": "e-ticaret"
@@ -525,6 +535,11 @@
   "category": "ev"
  },
  {
+  "id": "epic-games",
+  "name": "Epic Games",
+  "category": "dijital"
+ },
+ {
   "id": "europcar",
   "name": "EUROPCAR",
   "category": "arac-kiralama"
@@ -622,6 +637,11 @@
  {
   "id": "geforce-now",
   "name": "GeForce NOW",
+  "category": "dijital"
+ },
+ {
+  "id": "gemini",
+  "name": "Gemini",
   "category": "dijital"
  },
  {
@@ -870,6 +890,11 @@
   "category": "restoran"
  },
  {
+  "id": "kahve-zincirleri-masterpass",
+  "name": "Kahve zincirleri (Masterpass)",
+  "category": "restoran"
+ },
+ {
   "id": "kale-seramik",
   "name": "Kale",
   "category": "yapi-market"
@@ -1085,6 +1110,11 @@
   "category": "otomotiv"
  },
  {
+  "id": "microsoft-store-xbox",
+  "name": "Microsoft Store (Xbox)",
+  "category": "dijital"
+ },
+ {
   "id": "miele",
   "name": "Miele",
   "category": "beyaz-esya"
@@ -1158,6 +1188,11 @@
   "id": "neolokal",
   "name": "Neolokal",
   "category": "restoran"
+ },
+ {
+  "id": "netflix",
+  "name": "Netflix",
+  "category": "dijital"
  },
  {
   "id": "network",
@@ -1315,6 +1350,11 @@
   "category": "e-ticaret"
  },
  {
+  "id": "pegasus",
+  "name": "Pegasus",
+  "category": "ucak"
+ },
+ {
   "id": "pelcare",
   "name": "Pelcare",
   "category": "kozmetik"
@@ -1358,6 +1398,11 @@
   "id": "pierre-cardin",
   "name": "Pierre Cardin",
   "category": "giyim"
+ },
+ {
+  "id": "playstation-store",
+  "name": "PlayStation Store",
+  "category": "dijital"
  },
  {
   "id": "pocket-esim",
@@ -1543,6 +1588,11 @@
   "id": "subway",
   "name": "Subway",
   "category": "restoran"
+ },
+ {
+  "id": "sunexpress",
+  "name": "SunExpress",
+  "category": "ucak"
  },
  {
   "id": "superstep",
@@ -1868,6 +1918,11 @@
   "id": "yuki-motor",
   "name": "Yuki Motor",
   "category": "otomotiv"
+ },
+ {
+  "id": "yurt-disi-cikis-harci",
+  "name": "Yurt dışı çıkış harcı",
+  "category": "diger"
  },
  {
   "id": "zorlu-psm",

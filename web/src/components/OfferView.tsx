@@ -17,7 +17,7 @@ function steps(o: Offer): string[] {
   if (o.campaign.eligibility.networks.includes('visa')) list.push('Kartın Visa logolu olmalı.');
   if (b.first_purchase_excluded) list.push('İlk uygun alışveriş ödül kazandırmaz, sonrakiler kazandırır.');
   if (b.cumulative) list.push(`Kampanya boyunca toplam ${tl(b.tiers[0].min_amount)} harcama gerekir.`);
-  if (b.purchases_required > 1) list.push(`Ayrı günlerde ${b.purchases_required} uygun alışveriş gerekir.`);
+  if (b.purchases_required > 1) list.push(b.period === 'month' ? `Ay içinde en az ${b.purchases_required} alışveriş gerekir.` : `Ayrı günlerde ${b.purchases_required} uygun alışveriş gerekir.`);
   if (o.fee) list.push(`Bu kart için ${tl(o.fee)} katılım ücreti var, tutardan düşüldü.`);
   return list;
 }

@@ -49,7 +49,7 @@ export const otherNotes = (c: Campaign) => c.notes.filter((n) => !isLimit(n));
 export function paySteps(o: Offer): string[] {
   const { payment_method: method, notes } = o.campaign;
   const how = [method && `${METHOD_LABEL[method]} ile`, notes.includes(INSTALLMENT_ONLY) && 'taksitli'].filter(Boolean).join(', ');
-  const pay = needsCard(o.campaign) && o.cardIds.length ? `${payWith(o)} kartınla ${how ? `${how} ` : ''}öde.` : how ? `Ödemeyi ${how} yap.` : null;
+  const pay = needsCard(o.campaign) && o.cardIds.length ? `${payWith(o)} ${/kart\S*$/i.test(payWith(o)) ? 'ile' : 'kartınla'} ${how ? `${how} ` : ''}öde.` : how ? `Ödemeyi ${how} yap.` : null;
   return [...(pay ? [pay] : []), ...notes.filter((n) => isLimit(n) && n !== INSTALLMENT_ONLY)];
 }
 
