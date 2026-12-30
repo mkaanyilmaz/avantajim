@@ -1,6 +1,6 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { browse, categoriesOf, EVERYWHERE, headline, isOwn, type Filter, type Picked } from '../lib/browse';
-import { campaigns, CATEGORY_NAMES, EMPTY, formatDate, KIND_LABEL, membershipsOf, tl, todayInIstanbul, type PlaceOption, type Saved } from '../lib/data';
+import { campaigns, CATEGORY_NAMES, EMPTY, KIND_LABEL, membershipsOf, tl, todayInIstanbul, updated, type PlaceOption, type Saved } from '../lib/data';
 import { isEligible, matchingCards, type Campaign, type Offer } from '../lib/engine';
 import { storeById } from '../lib/quick';
 import { loadWallet } from '../lib/wallet';
@@ -10,6 +10,7 @@ import QuickStores from './QuickStores';
 interface Option { id: string; name: string }
 
 const PAGE = 50;
+const BUILT_ON = Object.values(updated).sort().at(-1)!;
 const byName = (a: Option, b: Option) => a.name.localeCompare(b.name, 'tr');
 const BANKS: Option[] = [...new Set(campaigns.map((c) => c.bank))].map((b) => ({ id: b, name: b })).sort(byName);
 const CATEGORIES: Option[] = [...new Set(campaigns.flatMap(categoriesOf))]
@@ -19,7 +20,7 @@ const NO_FILTER: Filter = { text: '', banks: null, categories: null, kinds: null
 
 const caption = (c: Campaign) => {
   const from = c.benefit.tiers[0].min_amount;
-  return [KIND_LABEL[c.benefit.kind], from > 1 && `${tl(from)} ve üzeri`, c.ends_on && `son gün ${formatDate(c.ends_on)}`].filter(Boolean).join(', ');
+  return [KIND_LABEL[c.benefit.kind], from > 1 && `${tl(from)} ve üzeri`].filter(Boolean).join(', ');
 };
 
 function Picker({ label, options, value, onChange }: { label: string; options: Option[]; value: Picked; onChange: (v: Picked) => void }) {
@@ -52,6 +53,16 @@ export default function AllCampaigns() {
   const [mine, setMine] = useState(false);
   const [shown, setShown] = useState(PAGE);
   const [more, setMore] = useState(false);
+  // Sayfa önceden hazırlanır; ilk çizim aynı günü kullanmalı, gerçek gün yüklenince gelir.
+  const [today, setToday] = useState(BUILT_ON);
+  const form = useRef<HTMLFormElement>(null);
+  const count = useRef<HTMLParagraphElement>(null);
+  useEffect(() => {
+    const refresh = () => setToday(todayInIstanbul());
+    refresh();
+    document.addEventListener('visibilitychange', refresh);
+    return () => document.removeEventListener('visibilitychange', refresh);
+  }, []);
   useEffect(() => {
     const saved = loadWallet();
     const asked = storeById(new URLSearchParams(location.search).get('magaza'));
@@ -70,9 +81,15 @@ export default function AllCampaigns() {
   const owned = useMemo(() => ({ cards: wallet.cards, memberships: membershipsOf(wallet) }), [wallet]);
   const hasWallet = owned.cards.length + owned.memberships.length > 0;
   const list = useMemo(
-    () => browse(campaigns, { ...filter, store }, todayInIstanbul()).filter((c) => !mine || isEligible(c, owned)),
-    [filter, store, mine, owned],
+    () => browse(campaigns, { ...filter, store }, today).filter((c) => !mine || isEligible(c, owned)),
+    [filter, store, mine, owned, today],
   );
+  // Listenin ortasındayken seçim değişirse yeni listenin başına dönülür; yoksa sonuçlar üstteki çubuğun arkasında kalır.
+  useEffect(() => {
+    const bar = form.current!.getBoundingClientRect().bottom;
+    const top = count.current!.getBoundingClientRect().top;
+    if (top < bar) scrollBy(0, top - bar - 12);
+  }, [filter, store, mine]);
   const change = (next: Partial<Filter>) => { setFilter({ ...filter, ...next }); setShown(PAGE); };
 
   const own = store ? list.filter((c) => isOwn(c, store)).length : 0;
@@ -88,10 +105,10 @@ export default function AllCampaigns() {
     <div className="browse">
       <h1>Tüm kampanyalar</h1>
       <QuickStores label="Hızlı seçim" picked={store} onPick={pickStore} />
-      <form className={more ? 'filters open' : 'filters'} onSubmit={(e) => e.preventDefault()}>
+      <form ref={form} className={more ? 'filters open' : 'filters'} onSubmit={(e) => e.preventDefault()}>
         <label className="wide">
           <span>Ara</span>
-          <input type="search" placeholder="Mağaza ya da banka" value={filter.text} onChange={(e) => change({ text: e.target.value })} />
+          <input type="search" placeholder="Mağaza ya da banka ara" value={filter.text} onChange={(e) => change({ text: e.target.value })} />
         </label>
         <div className="scope wide">
           {hasWallet && (
@@ -110,10 +127,10 @@ export default function AllCampaigns() {
         <Picker label="Kazanç" options={KINDS} value={filter.kinds} onChange={(kinds) => change({ kinds })} />
       </form>
 
-      <p className="count" aria-live="polite">{store ? `${store.label}: ${own} mağaza kampanyası, ${list.length - own} sektör ve genel kampanya` : `${list.length} kampanya, bitişi yakın olan önce`}</p>
+      <p ref={count} className="count" aria-live="polite">{store ? `${store.label}: ${own} mağaza kampanyası, ${list.length - own} sektör ve genel kampanya` : `${list.length} kampanya, bitişi yakın olan önce`}</p>
       {list.length > 0 && (
         <ul className="rows">
-          {list.slice(0, shown).map((c) => <OfferRow key={c.id} offer={toOffer(c)} figure={headline(c)} caption={caption(c)} locked={!isEligible(c, owned)} logo />)}
+          {list.slice(0, shown).map((c) => <OfferRow key={c.id} offer={toOffer(c)} figure={headline(c)} caption={caption(c)} today={today} locked={!isEligible(c, owned)} logo />)}
         </ul>
       )}
       <div className="blank">

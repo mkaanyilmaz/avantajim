@@ -5,6 +5,8 @@ import merchantFile from '../../../data/site/merchants.json';
 import type { BenefitKind, Campaign, OwnedCard, PaymentMethod, Place } from './engine';
 
 export const campaigns = campaignFile.campaigns as unknown as Campaign[];
+/** Kaynak başına son toplama günü */
+export const updated = campaignFile.updated as Record<string, string>;
 export const merchants = merchantFile as { id: string; name: string; category: string }[];
 
 /** Listede olmayan bankaların TROY kartları için: TROY kampanyaları banka ayırmıyor. */
@@ -103,5 +105,16 @@ export const tl = (n: number) => `${money.format(n)} TL`;
 
 export const formatDate = (iso: string) =>
   new Date(`${iso}T12:00:00Z`).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', timeZone: 'UTC' });
+
+const daysUntil = (iso: string, today: string) => Math.round((Date.parse(iso) - Date.parse(today)) / 86_400_000);
+/** Bitiş tarihi; altı aydan uzaksa yılıyla, yoksa gelecek yılın 31 Aralık'ı bu yılınki sanılır. */
+export const endDate = (iso: string, today: string) => formatDate(iso) + (daysUntil(iso, today) > 180 ? ` ${iso.slice(0, 4)}` : '');
+/** Bitişe kalan süre: "bugün bitiyor", "yarın bitiyor", "3 gün kaldı"; bir haftadan uzaksa "son gün 31 Ocak" */
+export function endsText(iso: string, today: string): string {
+  const days = daysUntil(iso, today);
+  if (days === 0) return 'bugün bitiyor';
+  if (days === 1) return 'yarın bitiyor';
+  return days > 1 && days <= 7 ? `${days} gün kaldı` : `son gün ${endDate(iso, today)}`;
+}
 
 export const todayInIstanbul = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Istanbul' });

@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { quickStores, storeById } from '../src/lib/quick';
 import { browse, headline, type Filter } from '../src/lib/browse';
 import type { Campaign } from '../src/lib/engine';
+import { endsText } from '../src/lib/data';
 import { findOffers } from '../src/lib/engine';
 
 const all: Filter = { text: '', banks: null, categories: null, kinds: null };
@@ -59,5 +60,13 @@ describe('hızlı marka seçimi', () => {
     expect(quickStores()).toHaveLength(8);
     expect(quickStores({ pelit: 1, ikea: 3, 'yok-boyle': 9 }).slice(0, 2).map((s) => s.merchantId)).toEqual(['ikea', 'pelit']);
     expect([storeById('yok-boyle'), storeById(null)]).toEqual([null, null]);
+  });
+});
+
+describe('bitiş yazısı', () => {
+  it('yakın bitişi gün olarak, uzağı tarihle yazar', () => {
+    const on = (iso: string) => endsText(iso, '2026-12-30');
+    expect(['2026-12-30', '2026-12-31', '2027-01-02', '2027-01-06', '2027-01-07', '2027-12-31'].map(on))
+      .toEqual(['bugün bitiyor', 'yarın bitiyor', '3 gün kaldı', '7 gün kaldı', 'son gün 7 Ocak', 'son gün 31 Aralık 2027']);
   });
 });

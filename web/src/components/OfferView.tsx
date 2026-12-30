@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { cardName, formatDate, KIND_LABEL, membershipName, METHOD_LABEL, tl } from '../lib/data';
+import { cardName, endDate, endsText, formatDate, KIND_LABEL, membershipName, METHOD_LABEL, tl, todayInIstanbul } from '../lib/data';
 import type { Offer } from '../lib/engine';
 import { copyable, needsCard, otherNotes, paySteps, payWith, rewardName, scopeName, smsLink } from '../lib/pay';
 import { CampaignLogo } from './Logo';
@@ -50,7 +50,7 @@ function eligibleNames(o: Offer): string {
   return any_membership.map(membershipName).join(' veya ');
 }
 
-export function Details({ offer: o, locked = false, titled = false }: { offer: Offer; locked?: boolean; titled?: boolean }) {
+export function Details({ offer: o, locked = false, titled = false, today = todayInIstanbul() }: { offer: Offer; locked?: boolean; titled?: boolean; today?: string }) {
   const { campaign: c } = o;
   return (
     <div className="details">
@@ -62,7 +62,9 @@ export function Details({ offer: o, locked = false, titled = false }: { offer: O
       {(locked ? c.notes : otherNotes(c)).map((n) => <p key={n}>{n}</p>)}
       {c.review.issues.map((n) => <p key={n} className="warn">Doğrulanmalı: {n}</p>)}
       <p className="source">
-        {c.ends_on ? `Son gün ${formatDate(c.ends_on)}. ` : ''}
+        {c.ends_on && (!endsText(c.ends_on, today).startsWith('son gün')
+          ? <><b>{sentence(endsText(c.ends_on, today))}</b> ({formatDate(c.ends_on)}). </>
+          : `Son gün ${endDate(c.ends_on, today)}. `)}
         <a href={c.sources[0].url} target="_blank" rel="noopener noreferrer">{c.bank} sayfasında koşulları gör</a>
       </p>
     </div>
@@ -107,9 +109,12 @@ interface RowProps {
   logo?: boolean;
   /** Aranan mağaza: satırın başında kampanyanın adı yerine kart durur, mağaza adı yinelenmez. */
   store?: string;
+  /** Verilirse satırda bitişe kalan süre de yazar; bir iki gün kaldıysa koyu. */
+  today?: string;
 }
-export function OfferRow({ offer: o, figure, caption, locked, logo, store }: RowProps) {
+export function OfferRow({ offer: o, figure, caption, locked, logo, store, today }: RowProps) {
   const c = o.campaign;
+  const ends = today && c.ends_on ? endsText(c.ends_on, today) : null;
   const byCard = store !== undefined;
   const who = payWith(o);
   const about = byCard
@@ -125,11 +130,12 @@ export function OfferRow({ offer: o, figure, caption, locked, logo, store }: Row
             <strong>{byCard ? who : c.title}</strong>
             <small>
               {sentence(about.filter(Boolean).join(', '))}
+              {ends && <>, {/bitiyor$/.test(ends) ? <b>{ends}</b> : ends}</>}
               {c.review.status === 'needs_review' && <em> Doğrulanmalı</em>}
             </small>
           </span>
         </summary>
-        <Details offer={o} locked={locked} titled={byCard} />
+        <Details offer={o} locked={locked} titled={byCard} today={today} />
       </details>
     </li>
   );

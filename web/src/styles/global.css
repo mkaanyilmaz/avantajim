@@ -175,6 +175,7 @@ input[type='checkbox'], input[type='radio'] { width: 20px; height: 20px; margin:
 .row-figure { font: 800 1.5rem/1.05 var(--display); color: var(--price); font-variant-numeric: tabular-nums; }
 .row-text strong { display: block; font-weight: 600; line-height: 1.35; }
 .row-text small { color: var(--muted); font-size: 0.875rem; }
+.row-text b { font-weight: 600; color: var(--ink); }
 .row-text em { font-style: normal; font-weight: 600; color: var(--price); }
 .row .details { padding: 0 20px 16px 140px; }
 @media (max-width: 619px) {
@@ -233,13 +234,22 @@ input[type='checkbox'], input[type='radio'] { width: 20px; height: 20px; margin:
 .scope button[aria-pressed='true'] { background: var(--ink); color: var(--paper); }
 .filters > .scope .filters-toggle { display: none; }
 @media (max-width: 619px) {
-  .filters { gap: 10px; }
+  .filters { gap: 8px; }
+  .filters > label > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .row > summary { scroll-margin-top: 132px; }
   .filters:not(.open) > .pick { display: none; }
   .filters > .scope .filters-toggle { display: block; flex: 1; }
   .filters.open .filters-toggle { background: var(--ink); color: var(--paper); }
   .scope > div { flex: 2; }
   .scope > div button { flex: 1; padding: 0 8px; }
   .pick li label { min-height: 44px; }
+}
+/* Telefonda arama ve filtre listeyle birlikte üstte kalır; yan çevrilmiş kısa ekranda yer kaplamasın. */
+@media (max-width: 619px) and (min-height: 480px) {
+  .filters {
+    position: sticky; top: 0; z-index: 4; max-height: 100dvh; margin: 0 -20px 16px; padding: 10px 20px;
+    background: var(--page); border-bottom: 1px solid var(--line); overflow-y: auto; overscroll-behavior: contain;
+  }
 }
 @media (min-width: 620px) {
   .filters { grid-template-columns: repeat(3, minmax(0, 1fr)); }
