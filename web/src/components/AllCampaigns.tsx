@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { browse, categoriesOf, EVERYWHERE, headline, isOwn, type Filter, type Picked } from '../lib/browse';
+import { browse, categoriesOf, EVERYWHERE, groupOf, GROUPS, headline, isOwn, type Filter, type Group, type Picked } from '../lib/browse';
 import { campaigns, CATEGORY_NAMES, EMPTY, KIND_LABEL, membershipsOf, tl, todayInIstanbul, updated, type PlaceOption, type Saved } from '../lib/data';
 import { isEligible, matchingCards, type Campaign, type Offer } from '../lib/engine';
 import { storeById } from '../lib/quick';
@@ -10,6 +10,9 @@ import QuickStores from './QuickStores';
 interface Option { id: string; name: string }
 
 const PAGE = 50;
+const GROUP_TITLE: Record<Group, string> = {
+  store: 'Mağazanın kendi kampanyaları', named: 'Bu mağazada geçen kart ve üyelik kampanyaları', general: 'Sektör kampanyaları ve her yerde geçenler',
+};
 const BUILT_ON = Object.values(updated).sort().at(-1)!;
 const byName = (a: Option, b: Option) => a.name.localeCompare(b.name, 'tr');
 const BANKS: Option[] = [...new Set(campaigns.map((c) => c.bank))].map((b) => ({ id: b, name: b })).sort(byName);
@@ -92,7 +95,6 @@ export default function AllCampaigns() {
   }, [filter, store, mine]);
   const change = (next: Partial<Filter>) => { setFilter({ ...filter, ...next }); setShown(PAGE); };
 
-  const own = store ? list.filter((c) => isOwn(c, store)).length : 0;
   const filtered = mine || !!store || !!filter.text || !!filter.banks || !!filter.categories || !!filter.kinds;
   const picked = [filter.banks, filter.categories, filter.kinds].filter((p) => p !== null).length;
   const none = [filter.banks, filter.categories, filter.kinds].some((p) => p?.length === 0);
@@ -100,6 +102,10 @@ export default function AllCampaigns() {
   const toOffer = (c: Campaign): Offer => ({
     campaign: c, value: 0, extraValue: 0, installments: 0, fee: 0, cardIds: matchingCards(c, owned.cards), viaCategory: !!store && !isOwn(c, store) && !c.scope.all_merchants, gap: 0,
   });
+
+  const row = (c: Campaign) => (
+    <OfferRow key={c.id} offer={toOffer(c)} figure={headline(c)} caption={caption(c)} today={today} locked={!isEligible(c, owned)} logo={store ? 'giver' : true} />
+  );
 
   return (
     <div className="browse">
@@ -127,12 +133,12 @@ export default function AllCampaigns() {
         <Picker label="Kazanç" options={KINDS} value={filter.kinds} onChange={(kinds) => change({ kinds })} />
       </form>
 
-      <p ref={count} className="count" aria-live="polite">{store ? `${store.label}: ${own} mağaza kampanyası, ${list.length - own} sektör ve genel kampanya` : `${list.length} kampanya, bitişi yakın olan önce`}</p>
-      {list.length > 0 && (
-        <ul className="rows">
-          {list.slice(0, shown).map((c) => <OfferRow key={c.id} offer={toOffer(c)} figure={headline(c)} caption={caption(c)} today={today} locked={!isEligible(c, owned)} logo />)}
-        </ul>
-      )}
+      <p ref={count} className="count" aria-live="polite">{store ? `${store.label} alışverişinde geçen ${list.length} kampanya` : `${list.length} kampanya, bitişi yakın olan önce`}</p>
+      {!store && list.length > 0 && <ul className="rows">{list.slice(0, shown).map(row)}</ul>}
+      {store && GROUPS.map((g) => {
+        const rows = list.slice(0, shown).filter((c) => groupOf(c, store) === g);
+        return rows.length > 0 && <section key={g} className="group"><h2>{GROUP_TITLE[g]}</h2><ul className="rows">{rows.map(row)}</ul></section>;
+      })}
       <div className="blank">
         {!list.length && <p>{none ? 'Görmek için her filtrede en az bir seçenek işaretle.' : 'Bu seçimlere uyan kampanya yok.'}</p>}
         {!list.length && filtered && <button type="button" onClick={() => { setFilter(NO_FILTER); setMine(false); pickStore(null); }}>Filtreleri temizle</button>}

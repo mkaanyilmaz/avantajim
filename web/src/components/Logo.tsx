@@ -1,4 +1,5 @@
 import logos from '../../../data/site/logos.json';
+import { GIVEN_BY } from '../lib/browse';
 import { merchants, normalize } from '../lib/data';
 import type { Campaign } from '../lib/engine';
 
@@ -15,9 +16,9 @@ export function Logo({ id, name }: { id: string; name: string }) {
   );
 }
 
-/** Kampanyanın mağazası; mağazası yoksa kampanyayı veren kurum. */
-export function CampaignLogo({ campaign: c }: { campaign: Campaign }) {
-  const id = c.scope.merchants[0];
+/** Kampanyanın mağazası; mağazası yoksa ya da mağaza zaten seçiliyse kampanyayı veren kurum. */
+export function CampaignLogo({ campaign: c, giver }: { campaign: Campaign; giver?: boolean }) {
+  const id = giver ? GIVEN_BY[c.bank] : c.scope.merchants[0];
   return id ? <Logo id={id} name={NAMES.get(id) ?? id} /> : <Logo id={bankLogo(c.bank)} name={c.bank} />;
 }
 

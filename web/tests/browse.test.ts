@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { quickStores, storeById } from '../src/lib/quick';
-import { browse, headline, type Filter } from '../src/lib/browse';
+import { browse, groupOf, headline, type Filter } from '../src/lib/browse';
 import type { Campaign } from '../src/lib/engine';
 import { endsText } from '../src/lib/data';
 import { findOffers } from '../src/lib/engine';
@@ -8,7 +8,7 @@ import { findOffers } from '../src/lib/engine';
 const all: Filter = { text: '', banks: null, categories: null, kinds: null };
 const make = (id: string, more: Record<string, unknown> = {}, kind = 'discount', tier: Record<string, number> = { amount: 100 }) => ({
   id, title: id, bank: 'TEB', benefit: { kind, tiers: [{ min_amount: 500, max_amount: null, ...tier }], max_total: null },
-  scope: { merchants: [], categories: ['market'], all_merchants: false, channels: ['store'] }, starts_on: null, ends_on: '2027-01-31', ...more,
+  scope: { merchants: [], categories: ['market'], all_merchants: false, channels: ['store'] }, starts_on: null, ends_on: '2027-01-31', review: { status: 'ready', issues: [] }, ...more,
 }) as unknown as Campaign;
 const ids = (list: Campaign[], f: Partial<Filter> = {}) => browse(list, { ...all, ...f }, '2027-01-02').map((c) => c.id);
 
@@ -55,6 +55,16 @@ describe('hızlı marka seçimi', () => {
       make('boyner', scope(['boyner'])), make('migros', scope(['migros'])), make('market', scope([], ['market'])), make('soz', scope([], [], true), 'perk'),
     ];
     expect(ids(list, { store: { merchantId: 'boyner', category: 'giyim' } })).toEqual(['boyner', 'sektor', 'genel']);
+  });
+  it('mağazanın kendi kampanyasını bankanınkinden ayırır, belirsiz olanı ve taksiti geriye koyar', () => {
+    const hb = { merchantId: 'hepsiburada', category: 'alisveris-sitesi' };
+    const list = [
+      make('mesajla', { ...scope(['amazon', 'hepsiburada']), ends_on: '2027-01-03', review: { status: 'needs_review', issues: [] } }),
+      make('taksit', { ...scope(['hepsiburada']), ends_on: '2027-01-03' }, 'installment', { installments: 6 }),
+      make('bonus', scope(['hepsiburada'])), make('premium', { ...scope(['hepsiburada']), bank: 'Hepsiburada Premium', ends_on: null }),
+    ];
+    expect(ids(list, { store: hb })).toEqual(['premium', 'bonus', 'taksit', 'mesajla']);
+    expect(list.map((c) => groupOf(c, hb))).toEqual(['named', 'named', 'named', 'store']);
   });
   it('kullanılan marka öne geçer, bilinmeyen kimlik atlanır', () => {
     expect(quickStores()).toHaveLength(8);

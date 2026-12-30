@@ -106,7 +106,7 @@ interface RowProps {
   caption?: string;
   locked?: boolean;
   /** Farklı mağazaların yan yana durduğu listede; tek mağazanın sonuçlarında aynı logo yinelenmesin. */
-  logo?: boolean;
+  logo?: boolean | 'giver';
   /** Aranan mağaza: satırın başında kampanyanın adı yerine kart durur, mağaza adı yinelenmez. */
   store?: string;
   /** Verilirse satırda bitişe kalan süre de yazar; bir iki gün kaldıysa koyu. */
@@ -125,7 +125,7 @@ export function OfferRow({ offer: o, figure, caption, locked, logo, store, today
       <details className={logo ? 'row with-logo' : 'row'}>
         <summary>
           <span className="row-figure">{figure}</span>
-          {logo && <CampaignLogo campaign={c} />}
+          {logo && <CampaignLogo campaign={c} giver={logo === 'giver'} />}
           <span className="row-text">
             <strong>{byCard ? who : c.title}</strong>
             <small>

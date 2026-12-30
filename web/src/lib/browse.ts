@@ -23,10 +23,24 @@ const searchText = (c: Campaign) => normalize([c.title, c.bank, ...c.scope.merch
 /** Mağazanın adı kampanyada geçiyor; değilse sektöründen ya da her yerde geçerli olduğundan listededir. */
 export const isOwn = (c: Campaign, store: Place) => !!store.merchantId && c.scope.merchants.includes(store.merchantId);
 
+/** Kendi üyelik programıyla kampanya veren mağazalar; geri kalan kampanyaları bankalar ve başka üyelikler verir. */
+export const GIVEN_BY: Record<string, string> = { 'Trendyol Plus': 'trendyol', 'Hepsiburada Premium': 'hepsiburada' };
+
+/** Seçilen mağazaya göre kampanyanın yeri: mağazanın kendisi verir, mağazanın adı geçer ya da sektöründen gelir. */
+export type Group = 'store' | 'named' | 'general';
+export const GROUPS: Group[] = ['store', 'named', 'general'];
+export const groupOf = (c: Campaign, store: Place): Group =>
+  !isOwn(c, store) ? 'general' : GIVEN_BY[c.bank] === store.merchantId ? 'store' : 'named';
+
+const KIND_ORDER: Kind[] = ['para', 'ayricalik', 'taksit'];
+/** Mağaza seçiliyken sıra: grubu, herkese açık olması, kazanç türü. */
+const storeOrder = (c: Campaign, store: Place) =>
+  GROUPS.indexOf(groupOf(c, store)) * 100 + (c.review.status === 'needs_review' ? 10 : 0) + KIND_ORDER.indexOf(kindOf(c));
+
 // Mağazaya bağlı olmayan ayrıcalık mağazanın kampanyası sayılmaz.
 const inStore = (c: Campaign, store: Place) => !!matchPlace(c, store, null) && !(c.benefit.kind === 'perk' && c.scope.all_merchants);
 
-/** Bugün geçerli olup filtreye uyanlar; bitişi yakın olan önce, son tarihi bilinmeyen en sonda. Mağaza seçiliyse kendi kampanyaları başta. */
+/** Bugün geçerli olup filtreye uyanlar; bitişi yakın olan önce, son tarihi bilinmeyen en sonda. Mağaza seçiliyse önce grubuna göre dizilir. */
 export function browse(campaigns: Campaign[], f: Filter, today: string): Campaign[] {
   const { store } = f;
   const words = f.text.split(/\s+/).map(normalize).filter(Boolean);
@@ -35,7 +49,7 @@ export function browse(campaigns: Campaign[], f: Filter, today: string): Campaig
     .filter((c) => !store || inStore(c, store))
     .filter((c) => has(f.banks, [c.bank]) && has(f.kinds, [kindOf(c)]) && has(f.categories, categoriesOf(c)))
     .filter((c) => { const t = words.length ? searchText(c) : ''; return words.every((w) => t.includes(w)); })
-    .sort((a, b) => (store ? Number(isOwn(b, store)) - Number(isOwn(a, store)) : 0) || (a.ends_on ?? '9').localeCompare(b.ends_on ?? '9') || a.title.localeCompare(b.title, 'tr'));
+    .sort((a, b) => (store ? storeOrder(a, store) - storeOrder(b, store) : 0) || (a.ends_on ?? '9').localeCompare(b.ends_on ?? '9') || a.title.localeCompare(b.title, 'tr'));
 }
 
 /** Satır başındaki kısa kazanç: "%10", "1.500 TL", "6 taksit" */
