@@ -51,6 +51,7 @@ export default function AllCampaigns() {
   const [store, setStore] = useState<PlaceOption | null>(null);
   const [mine, setMine] = useState(false);
   const [shown, setShown] = useState(PAGE);
+  const [more, setMore] = useState(false);
   useEffect(() => {
     setWallet(loadWallet());
     setStore(storeById(new URLSearchParams(location.search).get('magaza')));
@@ -72,6 +73,7 @@ export default function AllCampaigns() {
 
   const own = store ? list.filter((c) => isOwn(c, store)).length : 0;
   const filtered = mine || !!store || !!filter.text || !!filter.banks || !!filter.categories || !!filter.kinds;
+  const picked = [filter.banks, filter.categories, filter.kinds, mine || null].filter((p) => p !== null).length;
   const none = [filter.banks, filter.categories, filter.kinds].some((p) => p?.length === 0);
 
   const toOffer = (c: Campaign): Offer => ({
@@ -82,11 +84,14 @@ export default function AllCampaigns() {
     <div className="browse">
       <h1>Tüm kampanyalar</h1>
       <QuickStores label="Hızlı seçim" picked={store} onPick={pickStore} />
-      <form className="filters" onSubmit={(e) => e.preventDefault()}>
+      <form className={more ? 'filters open' : 'filters'} onSubmit={(e) => e.preventDefault()}>
         <label className="wide">
           <span>Ara</span>
           <input type="search" placeholder="Mağaza ya da banka" value={filter.text} onChange={(e) => change({ text: e.target.value })} />
         </label>
+        <button type="button" className="filters-toggle" aria-expanded={more} onClick={() => setMore(!more)}>
+          <span>Süzgeçler</span>{picked > 0 && <b>{picked} seçili</b>}
+        </button>
         <Picker label="Banka, üyelik" options={BANKS} value={filter.banks} onChange={(banks) => change({ banks })} />
         <Picker label="Sektör" options={CATEGORIES} value={filter.categories} onChange={(categories) => change({ categories })} />
         <Picker label="Kazanç" options={KINDS} value={filter.kinds} onChange={(kinds) => change({ kinds })} />

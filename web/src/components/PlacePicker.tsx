@@ -42,9 +42,15 @@ export default function PlacePicker({ value, onChange }: Props) {
         aria-autocomplete="list"
         aria-activedescendant={open && options[active] ? `${id}-${active}` : undefined}
         autoComplete="off"
+        spellCheck={false}
         placeholder="Boyner, Getir, market…"
         value={text}
-        onFocus={(e) => { e.target.select(); setActive(0); setOpen(true); }}
+        enterKeyHint="next"
+        onFocus={(e) => {
+          e.target.select(); setActive(0); setOpen(true);
+          // Telefonda klavye listeyi örtmesin diye alan yukarı alınır.
+          if (matchMedia('(max-width: 619px)').matches) e.target.closest('.picker')?.scrollIntoView({ block: 'start' });
+        }}
         onBlur={() => { setOpen(false); if (value) setText(value.label); }}
         onChange={(e) => { setText(e.target.value); setActive(0); setOpen(true); onChange(null); }}
         onKeyDown={onKeyDown}

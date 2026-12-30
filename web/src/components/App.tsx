@@ -1,4 +1,5 @@
-import { useEffect, useId, useMemo, useState, type ReactNode } from 'react';
+import { useEffect, useId, useMemo, useRef, useState, type ReactNode } from 'react';
+import { flushSync } from 'react-dom';
 import {
   campaigns, EMPTY, formatDate, membershipsOf, places, tl, todayInIstanbul, type PlaceOption, type Saved,
 } from '../lib/data';
@@ -26,7 +27,10 @@ export default function App() {
   const amountId = useId();
   const [wallet, setWallet] = useState<Saved>(EMPTY);
   const [loaded, setLoaded] = useState(false);
-  const [walletOpen, setWalletOpen] = useState(true);
+  // null: henüz bilinmiyor. Dar ekranda kapalı, geniş ekranda açık görünür (global.css).
+  const [walletOpen, setWalletOpen] = useState<boolean | null>(null);
+  const walletRef = useRef<HTMLElement>(null);
+  const amountRef = useRef<HTMLInputElement>(null);
   const [place, setPlace] = useState<PlaceOption | null>(null);
   const [pickerKey, setPickerKey] = useState(0);
   const [amountText, setAmountText] = useState('');
@@ -35,8 +39,8 @@ export default function App() {
   useEffect(() => {
     const saved = loadWallet();
     setWallet(saved);
-    // Telefonda kartlar kayıtlıysa panel kapalı başlar, arama öne çıkar.
-    if (matchMedia(NARROW).matches && (saved.cards.length || membershipsOf(saved).length)) setWalletOpen(false);
+    // Telefonda uzun kart listesi kapalı başlar, arama ve hızlı markalar öne çıkar.
+    setWalletOpen(!matchMedia(NARROW).matches);
     setLoaded(true);
   }, []);
   useEffect(() => {
@@ -62,6 +66,16 @@ export default function App() {
     if (hasResults && matchMedia(NARROW).matches) setWalletOpen(false);
   }, [hasResults]);
 
+  // Telefonda mağaza seçilince sıra tutarda.
+  useEffect(() => {
+    if (place && !amountText && matchMedia(NARROW).matches) amountRef.current?.focus();
+  }, [place]);
+  const closeWallet = () => {
+    // Önce liste ekrandan kalkmalı, yoksa kaydırma sonucun ortasında biter.
+    flushSync(() => setWalletOpen(false));
+    if (walletRef.current!.getBoundingClientRect().top < 0) walletRef.current!.scrollIntoView({ block: 'start' });
+  };
+
   const [best, ...others] = results?.now ?? [];
 
   const tryExample = () => {
@@ -80,6 +94,9 @@ export default function App() {
             <label htmlFor={amountId}>Tutar (TL)</label>
             <input
               id={amountId}
+              ref={amountRef}
+              enterKeyHint="done"
+              onKeyDown={(e) => { if (e.key === 'Enter') e.currentTarget.blur(); }}
               inputMode="decimal"
               autoComplete="off"
               placeholder="7.500"
@@ -97,11 +114,16 @@ export default function App() {
         </fieldset>
       </form>
 
-      <aside className="wallet">
-        <button type="button" className="wallet-head" aria-expanded={walletOpen} onClick={() => setWalletOpen((o) => !o)}>
+      <aside className="wallet" ref={walletRef}>
+        <button type="button" className="wallet-head" aria-expanded={walletOpen ?? true} onClick={() => (walletOpen ? closeWallet() : setWalletOpen(true))}>
           <span>Kartların ve üyeliklerin</span><b>{walletSize ? `${walletSize} seçili` : 'Seç'}</b>
         </button>
-        {walletOpen && <WalletPanel key={String(loaded)} value={wallet} onChange={setWallet} />}
+        {walletOpen !== false && (
+          <div className={walletOpen === null ? 'wallet-wait' : undefined}>
+            <WalletPanel key={String(loaded)} value={wallet} onChange={setWallet} />
+            <button type="button" className="wallet-done" onClick={closeWallet}>Tamam</button>
+          </div>
+        )}
       </aside>
 
       <div className="results" aria-live="polite">

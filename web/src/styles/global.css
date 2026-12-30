@@ -22,13 +22,13 @@ a { color: inherit; text-underline-offset: 3px; }
 
 .top { background: var(--label); padding: 12px 20px; }
 .top > div { display: flex; justify-content: space-between; align-items: center; gap: 16px; max-width: 1120px; margin: 0 auto; }
-.top a { font-weight: 600; font-size: 0.9375rem; }
+.top a { padding: 11px 0; margin: -11px 0; font-weight: 600; font-size: 0.9375rem; }
 .top .brand { font: 800 1.5rem/1 var(--display); text-decoration: none; }
 main { max-width: 1160px; margin: 0 auto; padding: 32px 20px 48px; }
 footer { max-width: 1160px; margin: 0 auto; padding: 0 20px 40px; color: var(--muted); font-size: 0.875rem; }
 footer p { max-width: 70ch; }
 
-.layout { display: grid; gap: 32px; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; }
 @media (min-width: 860px) {
   .layout { grid-template: 'search wallet' auto 'results wallet' 1fr / minmax(0, 1fr) 320px; column-gap: 48px; }
   .search { grid-area: search; }
@@ -115,8 +115,18 @@ input[type='checkbox'], input[type='radio'] { width: 20px; height: 20px; margin:
 .select-row select { width: 100%; height: 44px; margin-top: 6px; padding: 0 10px; background: var(--paper); border: 1px solid var(--muted); border-radius: 0; }
 .privacy { margin-top: 12px; color: var(--muted); font-size: 0.875rem; }
 
+/* Dar ekran: liste uzun, başlık üstte kalır ve sonunda kapatma düğmesi olur. */
+.wallet-done { display: none; }
+@media (max-width: 859px) {
+  .wallet-wait { display: none; }
+  .wallet-head { position: sticky; top: 0; z-index: 4; min-height: 56px; align-items: center; }
+  .wallet-body { padding-bottom: 12px; }
+  .wallet-done { display: block; width: calc(100% - 40px); min-height: 48px; margin: 0 20px 20px; background: var(--ink); color: var(--paper); border: 0; font-weight: 600; cursor: pointer; }
+  .card-row label, .select-row select { min-height: 44px; }
+}
+
 /* Sonuçlar */
-.results { display: grid; gap: 36px; align-content: start; }
+.results { display: grid; grid-template-columns: minmax(0, 1fr); gap: 36px; align-content: start; }
 .group h2 { font: 800 1.75rem/1.1 var(--display); margin-bottom: 12px; }
 .hint { color: var(--muted); margin: -6px 0 12px; }
 .blank { padding: 28px 0; border-top: 2px solid var(--ink); }
@@ -169,6 +179,15 @@ input[type='checkbox'], input[type='radio'] { width: 20px; height: 20px; margin:
   /* Tek satır, yana kayar: sağdaki düğme yarım göründüğü için devamı olduğu anlaşılır. */
   .quick ul { flex-wrap: nowrap; overflow-x: auto; margin: 0 -20px; padding: 3px 20px 8px; scrollbar-width: none; }
   .quick li { flex: none; }
+  main { padding: 24px 20px 40px; }
+  .layout { gap: 24px; }
+  h1 { margin-bottom: 20px; }
+  .picker { scroll-margin-top: 12px; }
+  .picker ul { max-height: 44dvh; }
+  .picker ul, .picker-empty { right: auto; width: calc(100vw - 40px); }
+  .picker li { min-height: 48px; }
+  .blank { padding: 20px 0; }
+  .blank .quick { margin-top: 24px; }
   .channel legend { width: 100%; }
   .channel { gap: 0 12px; }
   .channel label { gap: 6px; }
@@ -185,6 +204,19 @@ input[type='checkbox'], input[type='radio'] { width: 20px; height: 20px; margin:
 .filters input[type='search'] { width: 100%; height: 48px; padding: 0 12px; background: var(--paper); border: 2px solid var(--ink); border-radius: 0; }
 .filters .check { display: flex; align-items: center; gap: 10px; min-height: 44px; cursor: pointer; }
 .filters .check > span { margin: 0; font-weight: 400; font-size: 1rem; }
+.filters-toggle { display: none; }
+@media (max-width: 619px) {
+  .filters { gap: 10px; }
+  .filters:not(.open) > :is(.pick, .check) { display: none; }
+  .filters-toggle {
+    display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 12px; background: var(--paper); border: 2px solid var(--ink); font-weight: 600; cursor: pointer;
+  }
+  .filters-toggle b { margin-left: auto; font-weight: 400; font-size: 0.875rem; color: var(--muted); }
+  .filters-toggle::after { content: '+'; font: 600 1.5rem/1 var(--display); }
+  .filters-toggle span:only-of-type:last-child { margin-right: auto; }
+  .filters.open .filters-toggle::after { content: '–'; }
+  .pick li label { min-height: 44px; }
+}
 @media (min-width: 620px) {
   .filters { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .filters .wide { grid-column: 1 / -1; }
