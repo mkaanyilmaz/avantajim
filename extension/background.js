@@ -84,7 +84,12 @@ async function readLists(run, site) {
 async function readSingle(run, site) {
   await openPage(run, site.lists[0]);
   await sleep(3000); // içerik sonradan yüklenir
-  const offers = (await inPage(run.tabId, readers[site.reader]))?.filter((o) => o.text) ?? [];
+  let result = await inPage(run.tabId, readers[site.reader]);
+  for (let i = 0; result?.wait && i < 500; i++) {
+    await sleep(result.wait);
+    result = await inPage(run.tabId, readers[site.reader]);
+  }
+  const offers = (result?.done ?? []).filter((o) => o.text);
   if (!offers.length) throw new Error('Avantaj bulunamadı; sayfa yapısı değişmiş olabilir');
   for (const o of offers) {
     await store.set({ [`page:${run.count++}`]: { url: site.link(o.key), read_at: new Date().toISOString(), title: o.heading, heading: o.heading, text: o.text, textLength: o.text.length, status: 200 } });
@@ -196,7 +201,10 @@ async function startDue() {
   await start(SITES.filter((s) => isDue(s, lastTry[s.id], Date.now())).map((s) => s.id));
 }
 
-chrome.runtime.onInstalled.addListener(() => chrome.alarms.create('check', { delayInMinutes: 5, periodInMinutes: 60 }));
+chrome.runtime.onInstalled.addListener(async () => {
+  await stop(); // eski sürümden yarım kalan tarama düğmeleri kilitlemesin
+  await chrome.alarms.create('check', { delayInMinutes: 5, periodInMinutes: 60 });
+});
 chrome.alarms.onAlarm.addListener((a) => (a.name === 'tick' ? work() : startDue()));
 chrome.runtime.onMessage.addListener((m, _s, reply) => {
   if (m.type === 'start') start(m.sites ?? SITES.map((s) => s.id)).then(() => reply(true));

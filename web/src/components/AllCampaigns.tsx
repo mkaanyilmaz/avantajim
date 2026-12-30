@@ -87,7 +87,7 @@ export default function AllCampaigns() {
       <p className="count" aria-live="polite">{list.length} kampanya, bitişi yakın olan önce</p>
       {list.length > 0 && (
         <ul className="rows">
-          {list.slice(0, shown).map((c) => <OfferRow key={c.id} offer={toOffer(c)} figure={headline(c)} caption={caption(c)} locked={!isEligible(c, owned)} />)}
+          {list.slice(0, shown).map((c) => <OfferRow key={c.id} offer={toOffer(c)} figure={headline(c)} caption={caption(c)} locked={!isEligible(c, owned)} logo />)}
         </ul>
       )}
       <div className="blank">

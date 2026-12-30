@@ -1,5 +1,6 @@
 import { cardName, formatDate, KIND_LABEL, membershipName, METHOD_LABEL, tl } from '../lib/data';
 import type { Offer } from '../lib/engine';
+import { CampaignLogo } from './Logo';
 
 /** Kullanıcının ödemeden önce ve öderken yapması gerekenler */
 function steps(o: Offer): string[] {
@@ -78,13 +79,15 @@ export function BestOffer({ offer: o, amount }: { offer: Offer; amount: number }
   );
 }
 
-interface RowProps { offer: Offer; figure: string; caption?: string; locked?: boolean }
-export function OfferRow({ offer: o, figure, caption, locked }: RowProps) {
+interface RowProps { offer: Offer; figure: string; caption?: string; locked?: boolean; logo?: boolean }
+/** logo: farklı mağazaların yan yana durduğu listede; tek mağazanın sonuçlarında aynı logo yinelenmesin. */
+export function OfferRow({ offer: o, figure, caption, locked, logo }: RowProps) {
   return (
     <li>
-      <details className="row">
+      <details className={logo ? 'row with-logo' : 'row'}>
         <summary>
           <span className="row-figure">{figure}</span>
+          {logo && <CampaignLogo campaign={o.campaign} />}
           <span className="row-text">
             <strong>{o.campaign.title}</strong>
             <small>

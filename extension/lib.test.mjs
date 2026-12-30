@@ -62,3 +62,7 @@ test('tek sayfalık sitelerin okuyucusu ve adresi var', () => {
     assert.ok(s.link('a').startsWith('https://') && s.link('a') !== s.link('b'));
   }
 });
+test('sayfa okuyucuları kendi içinde beklemez', () => {
+  // Chrome görünmeyen sekmedeki zamanlayıcıları dakikada bire düşürür; beklemeyi eklenti yapar.
+  for (const s of SITES.filter((x) => x.reader)) assert.doesNotMatch(readers[s.reader].toString(), /setTimeout|await|requestAnimationFrame/, s.id);
+});

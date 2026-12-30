@@ -15,13 +15,21 @@ async function render() {
     else if (st.error) info.textContent = `${when(st.at)}: ${st.error === 'dogrulama' ? 'site doğrulama istedi' : st.error}`;
     else info.textContent = `${when(st.at)}: ${st.listed} kampanya, ${st.read} sayfa okundu${st.failed ? `, ${st.failed} açılamadı` : ''}`;
     li.className = st?.error ? 'bad' : '';
-    li.append(name, info);
+    const text = document.createElement('div');
+    text.append(name, info);
+    const one = document.createElement('button');
+    one.type = 'button';
+    one.textContent = 'Tara';
+    one.setAttribute('aria-label', `${s.name}: yalnızca bunu tara`);
+    one.disabled = !!run; // aynı anda tek tarama
+    one.onclick = () => chrome.runtime.sendMessage({ type: 'start', sites: [s.id] });
+    li.append(text, one);
     return li;
   }));
   const site = run && SITES.find((s) => s.id === run.sites[0]);
   $('now').textContent = !run ? 'Chrome açıkken kendiliğinden çalışır.'
     : run.stage === 'list' ? `${site.name}: liste okunuyor` : `${site.name}: ${run.queue.length} sayfa kaldı`;
-  $('go').textContent = run ? 'Durdur' : 'Şimdi tara';
+  $('go').textContent = run ? 'Durdur' : 'Hepsini tara';
   $('go').onclick = () => chrome.runtime.sendMessage({ type: run ? 'stop' : 'start' });
 }
 chrome.storage.onChanged.addListener(render);

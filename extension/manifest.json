@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Avantajım Toplayıcı",
-  "version": "0.2.0",
+  "version": "0.3.1",
   "description": "Allianz, Halkbank, Kuveyt Türk, DenizBank, Trendyol Plus ve Hepsiburada Premium sayfalarını okur, İndirilenler/avantajim klasörüne yazar.",
   "minimum_chrome_version": "120",
   "permissions": ["alarms", "downloads", "notifications", "scripting", "storage", "unlimitedStorage"],

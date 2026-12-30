@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "updated": {
   "paraf": "2026-12-29",
   "kuveytturk": "2026-12-29",
@@ -8,95 +8,13 @@
   "garanti": "2026-12-29",
   "akbank": "2026-12-29",
   "axess": "2026-12-29",
-  "teb": "2026-12-29",
+  "teb": "2026-12-30",
   "world": "2026-12-29",
-  "trendyol": "2026-12-29",
-  "hepsiburada": "2026-12-29"
+  "trendyol": "2026-12-30",
+  "hepsiburada": "2026-12-30"
  },
  "currency": "TRY",
  "campaigns": [
-  {
-   "id": "7d06d7",
-   "title": "Vatan Bilgisayar: 10.000 TL'ye varan ParafPara",
-   "bank": "Halkbank",
-   "benefit": {
-    "kind": "points",
-    "tiers": [
-     {
-      "min_amount": 25000,
-      "max_amount": 49999,
-      "amount": 2000
-     },
-     {
-      "min_amount": 50000,
-      "max_amount": null,
-      "amount": 5000
-     },
-     {
-      "min_amount": 100000,
-      "max_amount": null,
-      "amount": 10000
-     }
-    ],
-    "max_total": null,
-    "max_uses": null,
-    "period": "campaign",
-    "first_purchase_excluded": false,
-    "purchases_required": 1,
-    "cumulative": false,
-    "max_cart_amount": null,
-    "extra": null
-   },
-   "scope": {
-    "merchants": [
-     "vatan"
-    ],
-    "categories": [],
-    "all_merchants": false,
-    "channels": [
-     "store",
-     "online"
-    ]
-   },
-   "eligibility": {
-    "any_card": [
-     "paraf",
-     "paraf-premium",
-     "paraf-platinum",
-     "parafly",
-     "paraf-kadin",
-     "paraf-degerlimiz",
-     "paraf-dogal"
-    ],
-    "networks": [],
-    "any_membership": []
-   },
-   "payment_method": null,
-   "participation": {
-    "required": true,
-    "channel": "Paraf Mobil",
-    "sms": [
-     "VATAN",
-     "3404"
-    ],
-    "code": null,
-    "paid_for": null
-   },
-   "starts_on": "2026-12-26",
-   "ends_on": "2026-12-29",
-   "sources": [
-    {
-     "id": "paraf-ile-vatanda-10000tlye-varan-parafpara",
-     "url": "https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/paraf-ile-vatanda-10000tlye-varan-parafpara.html",
-     "seen_at": "2026-12-29"
-    }
-   ],
-   "notes": [],
-   "review": {
-    "status": "ready",
-    "issues": []
-   }
-  },
   {
    "id": "3f2775",
    "title": "Mobilya, dekorasyon, yapı marketi: 7.000 TL'ye varan ParafPara",
@@ -23061,7 +22979,7 @@
     {
      "id": "ptt-avm",
      "url": "https://www.teb.com.tr/sizin-icin/ptt-avm",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -27483,7 +27401,7 @@
     {
      "id": "turkcell-pasaj",
      "url": "https://www.teb.com.tr/sizin-icin/turkcell-pasaj",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     },
     {
      "id": "troy-kartla-turkcell-pasajda-5000-tl-ve-uzeri-alisverise-500-tl-ticari-troy-kartla-50000-tl-ve-uzeri",
@@ -28187,7 +28105,7 @@
     {
      "id": "getir-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/getir-indirim",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     },
     {
      "id": "troy-kart-sahipleri-getir-market-alisverisinde-250-tl-getirbuyuk-market-alisverisinde-500-tl-indirim",
@@ -28259,7 +28177,7 @@
     {
      "id": "getir-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/getir-indirim",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     },
     {
      "id": "troy-kart-sahipleri-getir-market-alisverisinde-250-tl-getirbuyuk-market-alisverisinde-500-tl-indirim",
@@ -28331,7 +28249,7 @@
     {
      "id": "idefix-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/idefix-indirim",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     },
     {
      "id": "troy-kartla-idefixte-5000-tl-ve-uzeri-alisverise-500-tl-ticari-troy-kartla-50000-tl-ve-uzeri-alisver",
@@ -36193,7 +36111,7 @@
     {
      "id": "market-indirim-2000",
      "url": "https://www.teb.com.tr/sizin-icin/market-indirim-2000",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -36262,7 +36180,7 @@
     {
      "id": "elektronik-indirim-2000",
      "url": "https://www.teb.com.tr/sizin-icin/elektronik-indirim-2000",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -36331,7 +36249,7 @@
     {
      "id": "restoran-indirim-1000",
      "url": "https://www.teb.com.tr/sizin-icin/restoran-indirim-1000",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -36400,7 +36318,7 @@
     {
      "id": "giyim-alisveris",
      "url": "https://www.teb.com.tr/sizin-icin/giyim-alisveris",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -36462,7 +36380,7 @@
     {
      "id": "akasya-otopark",
      "url": "https://www.teb.com.tr/sizin-icin/akasya-otopark",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -36522,7 +36440,7 @@
     {
      "id": "e-ticaret-debit",
      "url": "https://www.teb.com.tr/sizin-icin/e-ticaret-debit",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -36588,7 +36506,7 @@
     {
      "id": "market-iade",
      "url": "https://www.teb.com.tr/sizin-icin/market-iade",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -36653,7 +36571,7 @@
     {
      "id": "akaryakit-kampanyasi",
      "url": "https://www.teb.com.tr/sizin-icin/akaryakit-kampanyasi",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -36721,7 +36639,7 @@
     {
      "id": "totalenergies-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/totalenergies-indirim",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -36790,7 +36708,7 @@
     {
      "id": "nfc-1000",
      "url": "https://www.teb.com.tr/sizin-icin/nfc-1000",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -36871,7 +36789,7 @@
     {
      "id": "mobilya-2000",
      "url": "https://www.teb.com.tr/sizin-icin/mobilya-2000",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -36941,7 +36859,7 @@
     {
      "id": "seyahat-1000",
      "url": "https://www.teb.com.tr/sizin-icin/seyahat-1000",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -37010,7 +36928,7 @@
     {
      "id": "dr-1000",
      "url": "https://www.teb.com.tr/sizin-icin/dr-1000",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -37080,7 +36998,7 @@
     {
      "id": "yurt-disi-500",
      "url": "https://www.teb.com.tr/sizin-icin/yurt-disi-500",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -37154,7 +37072,7 @@
     {
      "id": "otomotiv-lastik",
      "url": "https://www.teb.com.tr/sizin-icin/otomotiv-lastik",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -37225,7 +37143,7 @@
     {
      "id": "dijital-platform-300",
      "url": "https://www.teb.com.tr/sizin-icin/dijital-platform-300",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -37295,7 +37213,7 @@
     {
      "id": "toplu-tasima-150",
      "url": "https://www.teb.com.tr/sizin-icin/toplu-tasima-150",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -37366,7 +37284,7 @@
     {
      "id": "troy-hastane",
      "url": "https://www.teb.com.tr/sizin-icin/troy-hastane",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -37430,7 +37348,7 @@
     {
      "id": "avansas-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/avansas-indirim",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     },
     {
      "id": "troy-kartla-avansascomda-6000-tl-ve-uzeri-alisverise-1000-tl-indirim-avansasprocomda-15000-tl-ve-uze",
@@ -37511,7 +37429,7 @@
     {
      "id": "chippin",
      "url": "https://www.teb.com.tr/sizin-icin/chippin",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     },
     {
      "id": "troy-kartla-chippin-uye-isyerlerinden-chippin-uzerinden-yapilan-alisverislerde-1500-tlye-varan-chipp",
@@ -37585,7 +37503,7 @@
     {
      "id": "debit-seyahat-iade",
      "url": "https://www.teb.com.tr/sizin-icin/debit-seyahat-iade",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -37652,7 +37570,7 @@
     {
      "id": "visa-750-iade",
      "url": "https://www.teb.com.tr/sizin-icin/visa-750-iade",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -37712,7 +37630,7 @@
     {
      "id": "debit-karekod-iade",
      "url": "https://www.teb.com.tr/sizin-icin/debit-karekod-iade",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -37778,7 +37696,7 @@
     {
      "id": "debit-restoran-iade",
      "url": "https://www.teb.com.tr/sizin-icin/debit-restoran-iade",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -37845,7 +37763,7 @@
     {
      "id": "debit-elektronik-iade",
      "url": "https://www.teb.com.tr/sizin-icin/debit-elektronik-iade",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -37908,7 +37826,7 @@
     {
      "id": "emekli-kart-saglik",
      "url": "https://www.teb.com.tr/sizin-icin/emekli-kart-saglik",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -37971,7 +37889,7 @@
     {
      "id": "emekli-market",
      "url": "https://www.teb.com.tr/sizin-icin/emekli-market",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -38038,7 +37956,7 @@
     {
      "id": "debit-giyim-kozmetik",
      "url": "https://www.teb.com.tr/sizin-icin/debit-giyim-kozmetik",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -38103,7 +38021,7 @@
     {
      "id": "istanbulkart",
      "url": "https://www.teb.com.tr/sizin-icin/istanbulkart",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -38170,7 +38088,7 @@
     {
      "id": "debit-ulasim-iade",
      "url": "https://www.teb.com.tr/sizin-icin/debit-ulasim-iade",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -38232,7 +38150,7 @@
     {
      "id": "ooautos",
      "url": "https://www.teb.com.tr/sizin-icin/ooautos",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -38294,7 +38212,7 @@
     {
      "id": "enuygun-ucak",
      "url": "https://www.teb.com.tr/sizin-icin/enuygun-ucak",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -38357,7 +38275,7 @@
     {
      "id": "autoking-y20",
      "url": "https://www.teb.com.tr/sizin-icin/autoking-y20",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -38419,7 +38337,7 @@
     {
      "id": "osevio",
      "url": "https://www.teb.com.tr/sizin-icin/osevio",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -38482,7 +38400,7 @@
     {
      "id": "kiralarsin",
      "url": "https://www.teb.com.tr/sizin-icin/kiralarsin",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -38544,7 +38462,7 @@
     {
      "id": "emirates-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/emirates-indirim",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -38606,7 +38524,7 @@
     {
      "id": "muhiku",
      "url": "https://www.teb.com.tr/sizin-icin/muhiku",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -38669,7 +38587,7 @@
     {
      "id": "teruar-urla-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/teruar-urla-indirim",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -38734,7 +38652,7 @@
     {
      "id": "pelcare-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/pelcare-indirim",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -38797,7 +38715,7 @@
     {
      "id": "beymen-6",
      "url": "https://www.teb.com.tr/sizin-icin/beymen-6",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -38859,7 +38777,7 @@
     {
      "id": "nike-4",
      "url": "https://www.teb.com.tr/sizin-icin/nike-4",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -38924,7 +38842,7 @@
     {
      "id": "fashfed-4",
      "url": "https://www.teb.com.tr/sizin-icin/fashfed-4",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -38987,7 +38905,7 @@
     {
      "id": "pierre-cardin-6",
      "url": "https://www.teb.com.tr/sizin-icin/pierre-cardin-6",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -39050,7 +38968,7 @@
     {
      "id": "cacharel-6",
      "url": "https://www.teb.com.tr/sizin-icin/cacharel-6",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -39113,7 +39031,7 @@
     {
      "id": "converse-4",
      "url": "https://www.teb.com.tr/sizin-icin/converse-4",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -39176,7 +39094,7 @@
     {
      "id": "defacto-6",
      "url": "https://www.teb.com.tr/sizin-icin/defacto-6",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -39239,7 +39157,7 @@
     {
      "id": "house-of-superstep-4",
      "url": "https://www.teb.com.tr/sizin-icin/house-of-superstep-4",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -39312,7 +39230,7 @@
     {
      "id": "ikea-aile-9",
      "url": "https://www.teb.com.tr/sizin-icin/ikea-aile-9",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -39377,7 +39295,7 @@
     {
      "id": "superstep-taksit",
      "url": "https://www.teb.com.tr/sizin-icin/superstep-taksit",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -39440,7 +39358,7 @@
     {
      "id": "emsan-taksit",
      "url": "https://www.teb.com.tr/sizin-icin/emsan-taksit",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -39503,7 +39421,7 @@
     {
      "id": "tazedirekt-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/tazedirekt-indirim",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -39568,7 +39486,7 @@
     {
      "id": "istanbul-modern-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/istanbul-modern-indirim",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -39631,7 +39549,7 @@
     {
      "id": "havalimani-transfer",
      "url": "https://www.teb.com.tr/sizin-icin/havalimani-transfer",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -39694,7 +39612,7 @@
     {
      "id": "istanbul-havalimani-hizli-gecis",
      "url": "https://www.teb.com.tr/sizin-icin/istanbul-havalimani-hizli-gecis",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -39759,7 +39677,7 @@
     {
      "id": "saw-hizli-gecis",
      "url": "https://www.teb.com.tr/sizin-icin/saw-hizli-gecis",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -39824,7 +39742,7 @@
     {
      "id": "arbor-ristorante",
      "url": "https://www.teb.com.tr/sizin-icin/arbor-ristorante",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -39889,7 +39807,7 @@
     {
      "id": "neolokal",
      "url": "https://www.teb.com.tr/sizin-icin/neolokal",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -39956,7 +39874,7 @@
     {
      "id": "parvus-kalamis",
      "url": "https://www.teb.com.tr/sizin-icin/parvus-kalamis",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -40021,7 +39939,7 @@
     {
      "id": "kontuar-pera",
      "url": "https://www.teb.com.tr/sizin-icin/kontuar-pera",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -40087,7 +40005,7 @@
     {
      "id": "foxy-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/foxy-indirim",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -40156,7 +40074,7 @@
     {
      "id": "galataport",
      "url": "https://www.teb.com.tr/sizin-icin/galataport",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -40219,7 +40137,7 @@
     {
      "id": "intersport-4",
      "url": "https://www.teb.com.tr/sizin-icin/intersport-4",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -40280,7 +40198,7 @@
     {
      "id": "nakit-iade",
      "url": "https://www.teb.com.tr/sizin-icin/nakit-iade",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -48440,7 +48358,7 @@
     {
      "id": "trendyolplus#starbucks",
      "url": "https://www.trendyol.com/trendyolplus#starbucks",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -48504,7 +48422,7 @@
     {
      "id": "trendyolplus#youtube",
      "url": "https://www.trendyol.com/trendyolplus#youtube",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -48567,7 +48485,7 @@
     {
      "id": "trendyolplus#exxen",
      "url": "https://www.trendyol.com/trendyolplus#exxen",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -48630,7 +48548,7 @@
     {
      "id": "trendyolplus#spotify",
      "url": "https://www.trendyol.com/trendyolplus#spotify",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -48693,7 +48611,7 @@
     {
      "id": "trendyolplus#shell",
      "url": "https://www.trendyol.com/trendyolplus#shell",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -48758,7 +48676,7 @@
     {
      "id": "trendyolplus#garenta",
      "url": "https://www.trendyol.com/trendyolplus#garenta",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -48822,7 +48740,7 @@
     {
      "id": "trendyolplus#enuygun-com",
      "url": "https://www.trendyol.com/trendyolplus#enuygun-com",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -48888,7 +48806,7 @@
     {
      "id": "trendyolplus#enuygun-com",
      "url": "https://www.trendyol.com/trendyolplus#enuygun-com",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -48951,7 +48869,7 @@
     {
      "id": "trendyolplus#uber",
      "url": "https://www.trendyol.com/trendyolplus#uber",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -49015,7 +48933,7 @@
     {
      "id": "trendyolplus#hizli-cicek",
      "url": "https://www.trendyol.com/trendyolplus#hizli-cicek",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -49078,7 +48996,7 @@
     {
      "id": "trendyolplus#kupon-yuzde",
      "url": "https://www.trendyol.com/trendyolplus#kupon-yuzde",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -49143,7 +49061,7 @@
     {
      "id": "trendyolplus#kupon-tutar",
      "url": "https://www.trendyol.com/trendyolplus#kupon-tutar",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -49207,7 +49125,7 @@
     {
      "id": "premium?kampanya=6a8d76184e61c79aef829fbd",
      "url": "https://www.hepsiburada.com/premium?kampanya=6a8d76184e61c79aef829fbd",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -49272,7 +49190,7 @@
     {
      "id": "premium?kampanya=651d1b736d7d8ead3b9e27bf",
      "url": "https://www.hepsiburada.com/premium?kampanya=651d1b736d7d8ead3b9e27bf",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -49336,7 +49254,7 @@
     {
      "id": "premium?kampanya=6b0d77c5fe3a63ef3b38c152",
      "url": "https://www.hepsiburada.com/premium?kampanya=6b0d77c5fe3a63ef3b38c152",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -49401,7 +49319,7 @@
     {
      "id": "premium?kampanya=69f9f28f444fbc97cbf2bd60",
      "url": "https://www.hepsiburada.com/premium?kampanya=69f9f28f444fbc97cbf2bd60",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -49466,7 +49384,7 @@
     {
      "id": "premium?kampanya=6af443ce7e0436c6a1bd1668",
      "url": "https://www.hepsiburada.com/premium?kampanya=6af443ce7e0436c6a1bd1668",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -49530,7 +49448,7 @@
     {
      "id": "premium?kampanya=6b0e78e99e76b50f1d599926",
      "url": "https://www.hepsiburada.com/premium?kampanya=6b0e78e99e76b50f1d599926",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -49594,7 +49512,7 @@
     {
      "id": "premium?kampanya=62a9c35793444bfb97878841",
      "url": "https://www.hepsiburada.com/premium?kampanya=62a9c35793444bfb97878841",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -49658,7 +49576,7 @@
     {
      "id": "premium?kampanya=62a9c67193444bfb97878842",
      "url": "https://www.hepsiburada.com/premium?kampanya=62a9c67193444bfb97878842",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [
@@ -49671,5 +49589,10 @@
    }
   }
  ],
- "unread": []
+ "unread": [
+  {
+   "title": "Sözünüze 5.000 TL Maxipuan",
+   "url": "https://www.teb.com.tr/sizin-icin/harcama-sozu-5000"
+  }
+ ]
 }

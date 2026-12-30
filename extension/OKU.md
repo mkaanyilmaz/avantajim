@@ -1,13 +1,13 @@
 # Avantajım Toplayıcı
 
-GitHub'dan okunamayan dört kaynağı (Allianz, Halkbank/Paraf, Kuveyt Türk, DenizBank) kendi Chrome'undan okur.
+GitHub'dan okunamayan altı kaynağı (Allianz, Halkbank/Paraf, Kuveyt Türk, DenizBank, Trendyol Plus, Hepsiburada Premium) kendi Chrome'undan okur.
 
 ## Kurulum
 
 1. Chrome'da `chrome://extensions` adresini aç.
 2. Sağ üstten **Geliştirici modu**nu aç.
 3. **Paketlenmemiş öğe yükle**'ye basıp bu `extension` klasörünü seç.
-4. Eklenti simgesine tıklayıp **Şimdi tara**'ya bas.
+4. Eklenti simgesine tıklayıp **Hepsini tara**'ya ya da tek bir kaynağın yanındaki **Tara**'ya bas.
 
 ## Ne yapar
 
@@ -15,7 +15,7 @@ GitHub'dan okunamayan dört kaynağı (Allianz, Halkbank/Paraf, Kuveyt Türk, De
 - Arka planda tek sekme kullanır, sayfalar arasında en az 3 saniye bekler.
 - Sonucu `İndirilenler/avantajim` klasörüne yazar. Chrome'da "indirmeden önce konumu sor" açıksa her dosyada sorar.
 - Site doğrulama isterse çözmeye çalışmaz: durur ve bildirim gösterir. Sayfayı kendin açıp geçtikten sonra yeniden tarayabilirsin.
-- Yalnızca bu dört siteye erişebilir.
+- Yalnızca bu altı kaynağın sitelerine erişebilir.
 
 ## Sonucu içeri alma
 

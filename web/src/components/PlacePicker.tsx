@@ -1,5 +1,6 @@
 import { useId, useState, type KeyboardEvent } from 'react';
 import { normalize, places, type PlaceOption } from '../lib/data';
+import { Logo } from './Logo';
 
 interface Props { value: PlaceOption | null; onChange: (p: PlaceOption | null) => void }
 
@@ -31,7 +32,7 @@ export default function PlacePicker({ value, onChange }: Props) {
   };
 
   return (
-    <div className="picker">
+    <div className={value?.merchantId ? 'picker has-logo' : 'picker'}>
       <label htmlFor={id}>Mağaza veya sektör</label>
       <input
         id={id}
@@ -48,6 +49,7 @@ export default function PlacePicker({ value, onChange }: Props) {
         onChange={(e) => { setText(e.target.value); setActive(0); setOpen(true); onChange(null); }}
         onKeyDown={onKeyDown}
       />
+      {value?.merchantId && <Logo id={value.merchantId} name={value.label} />}
       {open && options.length > 0 && (
         <ul id={`${id}-list`} role="listbox" aria-label="Mağaza ve sektörler">
           {options.map((p, i) => (
@@ -59,7 +61,7 @@ export default function PlacePicker({ value, onChange }: Props) {
               onMouseDown={(e) => { e.preventDefault(); choose(p); }}
               onMouseEnter={() => setActive(i)}
             >
-              <span>{p.label}</span><small>{p.hint}</small>
+              {p.merchantId && <Logo id={p.merchantId} name={p.label} />}<span>{p.label}</span><small>{p.hint}</small>
             </li>
           ))}
         </ul>
