@@ -2,9 +2,10 @@ import sys
 import unittest
 from datetime import datetime, timezone
 from pathlib import Path
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from fetch_sites import SITES, due, links_of, read_campaign, to_read  # noqa: E402
+from fetch_sites import SITES, Site, Stop, due, links_of, read_campaign, to_read  # noqa: E402
 
 
 def known(read, end):
@@ -40,6 +41,15 @@ class Fetch(unittest.TestCase):
     def test_links_are_unique(self):
         html = '<a href="/kampanyalar/bir">x</a><a href="/kampanyalar/bir">y</a><a href="/kampanyalar/iki?x=1">z</a>'
         self.assertEqual(links_of(SITES["akbank"], html), ["https://www.akbank.com/kampanyalar/bir"])
+
+    def test_dropped_connection_is_retried_but_refusal_is_not(self):
+        lost, ok, refused = ({"status": None, "error": "timeout"}, ""), ({"status": 200, "error": None}, "x"), ({"status": 403, "error": None}, "")
+        with patch("fetch_sites.time.sleep"), patch("fetch_sites.fetch", side_effect=[lost, ok]) as fetch:
+            self.assertEqual(Site("axess", {}).get("https://x", check=False), ok)
+            self.assertEqual(fetch.call_count, 2)
+        with patch("fetch_sites.time.sleep"), patch("fetch_sites.fetch", side_effect=[refused]) as fetch:
+            self.assertRaises(Stop, Site("axess", {}).get, "https://x", check=False)
+            self.assertEqual(fetch.call_count, 1)
 
 
 if __name__ == "__main__":

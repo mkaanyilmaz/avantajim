@@ -28,6 +28,7 @@ SCANS = ROOT / "data/browser/scans"
 STATE = ROOT / "data/browser/fetch.json"
 LOCK = ROOT / "data/browser/fetch.lock"
 DELAY, BATCH = 2.0, 30
+WAITS = (5, 20)
 FRESH, RETRY, REREAD = timedelta(hours=20), timedelta(hours=3), timedelta(days=7)
 
 AXESS_CATEGORIES = ("akaryakit--otomotiv|biten-kampanyalar|chip-para-kampanyalari|diger|e-ticarette-9-taksit-firsatlari|egitim-kampanyalari|elektronik--iletisim|"
@@ -140,6 +141,11 @@ class Site:
             raise Stop("robots.txt izin vermiyor")
         time.sleep(max(0.0, self.last + DELAY - time.monotonic()))
         out, html = fetch(url)
+        for wait in WAITS:  # yanıt hiç gelmediyse (kopma, zaman aşımı) yeniden denenir; sitenin verdiği ret denenmez
+            if out["status"]:
+                break
+            time.sleep(wait)
+            out, html = fetch(url)
         self.last = time.monotonic()
         if out["status"] in (401, 403, 429) or (len(html) < 5000 and BLOCK.search(html)):
             raise Stop(f"site erişimi reddetti (HTTP {out['status']})")
@@ -159,7 +165,7 @@ class Site:
         try:
             out, body = self.get(self.site["root"] + "/robots.txt", check=False)
             if out["status"] != 200:
-                raise Stop("robots.txt okunamadı")
+                raise Stop(f"robots.txt okunamadı ({out['status'] or out['error']})")
             self.robots.parse(body.lstrip("\ufeff").splitlines())
             for path in self.site["lists"]:
                 out, html = self.get(self.site["root"] + path)

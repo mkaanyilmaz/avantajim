@@ -5,7 +5,7 @@ name: Kampanyaları topla
 on:
   schedule:
     - cron: '17 3 * * *'   # 06.17 Türkiye
-    - cron: '47 9 * * *'   # 12.47 Türkiye
+    - cron: '47 13 * * *'  # 16.47 Türkiye
   workflow_dispatch:
 
 permissions:

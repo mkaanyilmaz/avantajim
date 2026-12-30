@@ -12,7 +12,7 @@ Adres: `https://mkaanyilmaz.github.io/avantajim/`
 
 | Kaynak | Nerede toplanır | Siteye nasıl geçer |
 |---|---|---|
-| Garanti, Akbank, Axess, TEB, Yapı Kredi (World) | GitHub, her gün 06.17 ([collect.yml](../.github/workflows/collect.yml)); 12.47'de yalnızca sabah hata veren yeniden denenir | Kendiliğinden |
+| Garanti, Akbank, Axess, TEB, Yapı Kredi (World) | GitHub, her gün 06.17 ([collect.yml](../.github/workflows/collect.yml)); 16.47'de yalnızca sabah hata veren yeniden denenir | Kendiliğinden |
 | Halkbank, Kuveyt Türk, DenizBank, Allianz, Trendyol Plus, Hepsiburada Premium | Bu bilgisayardaki Chrome eklentisi | `python tools/publish.py` (`--dry-run` göndermeden gösterir) |
 
 - İki taraf yalnızca kendi kaynaklarını yeniler, ötekinin kayıtlarını korur.
@@ -43,7 +43,7 @@ Sayfa arama motorlarına "listeleme" der (`noindex`); adresi bilen yine açabili
 ## Bilinen eksikler
 
 - **Kart seçimleri cihaza özel:** telefonda ayrıca seçilir.
-- **GitHub'dan yalnızca liste ve birkaç sayfa denendi:** Garanti, Akbank ve TEB açıldı, Axess denenmedi. Tam tarama ilk çalışmada görülecek; reddeden banka olursa bu bilgisayardan okunur.
+- **İlk tam tarama (30.12.2026, elle başlatıldı):** Garanti, Akbank, TEB ve Yapı Kredi okundu, Axess'e bağlanılamadı. Kopan bağlantı artık üç kez deneniyor; Axess yine açılmazsa bu bilgisayardan okunur.
 - **5 paket uyarısı sürüyor** (`npm audit`): `svgo` ve bağlı paketler. `npm audit fix` çözmedi, çünkü `svgo` düzeltilmiş sürümü henüz kullanmıyor. Yalnızca derlemede, kendi dosyalarımızda çalışıyorlar; yayındaki sayfaya girmiyorlar.
 - **`docs/veri-toplama-plani.md` eski düzeni anlatıyor.**
 
