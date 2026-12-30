@@ -47688,7 +47688,7 @@
    },
    "scope": {
     "merchants": [
-     "turk-hava-yollari"
+     "thy"
     ],
     "categories": [],
     "all_merchants": false,
@@ -48988,73 +48988,6 @@
    }
   },
   {
-   "id": "328154",
-   "title": "Trendyol Plus üyeliği: ücreti iade",
-   "bank": "Enpara",
-   "benefit": {
-    "kind": "perk",
-    "tiers": [
-     {
-      "min_amount": 0,
-      "max_amount": null
-     }
-    ],
-    "max_total": null,
-    "max_uses": null,
-    "period": "month",
-    "first_purchase_excluded": false,
-    "purchases_required": 1,
-    "cumulative": false,
-    "max_cart_amount": null,
-    "extra": null
-   },
-   "scope": {
-    "merchants": [
-     "trendyol"
-    ],
-    "categories": [],
-    "all_merchants": false,
-    "channels": [
-     "online"
-    ]
-   },
-   "eligibility": {
-    "any_card": [
-     "enpara-kredi"
-    ],
-    "networks": [],
-    "any_membership": [
-     "ayin-enparalisi"
-    ]
-   },
-   "payment_method": null,
-   "participation": {
-    "required": false,
-    "channel": null,
-    "sms": null,
-    "code": null,
-    "paid_for": null
-   },
-   "starts_on": "2026-10-01",
-   "ends_on": "2027-01-31",
-   "sources": [
-    {
-     "id": "trendyol-plus-uyelik-ucretiniz-bizden",
-     "url": "https://www.enpara.com/kampanyalar/trendyol-plus-uyelik-ucretiniz-bizden",
-     "seen_at": "2026-12-30"
-    }
-   ],
-   "notes": [
-    "Yalnızca üyelik ücretini alışverişten ayrı ödersen.",
-    "Yalnızca harcadığın ayın sonunda Ayın Enparalısı isen.",
-    "İade bir sonraki ayın 7. gününde hesabına yatar."
-   ],
-   "review": {
-    "status": "ready",
-    "issues": []
-   }
-  },
-  {
    "id": "a33da1",
    "title": "Yurt dışı çıkış harcı: %20 indirim",
    "bank": "Enpara",
@@ -49183,73 +49116,6 @@
     "Yalnızca 2003 ve sonrası doğumlu, bankada öğrenci görünen müşterilere.",
     "Yalnızca o ay kartla en az 7.500 TL harcarsan.",
     "İade bir sonraki ayın 7. gününde hesabına yatar."
-   ],
-   "review": {
-    "status": "ready",
-    "issues": []
-   }
-  },
-  {
-   "id": "c186a3",
-   "title": "Okul ödemesi, Hastane, eczane: 6 taksit",
-   "bank": "Enpara",
-   "benefit": {
-    "kind": "installment",
-    "tiers": [
-     {
-      "min_amount": 150,
-      "max_amount": null,
-      "installments": 6
-     }
-    ],
-    "max_total": null,
-    "max_uses": null,
-    "period": "campaign",
-    "first_purchase_excluded": false,
-    "purchases_required": 1,
-    "cumulative": false,
-    "max_cart_amount": 15000,
-    "extra": null
-   },
-   "scope": {
-    "merchants": [],
-    "categories": [
-     "egitim",
-     "saglik"
-    ],
-    "all_merchants": false,
-    "channels": [
-     "store",
-     "online"
-    ]
-   },
-   "eligibility": {
-    "any_card": [
-     "enpara-kredi"
-    ],
-    "networks": [],
-    "any_membership": []
-   },
-   "payment_method": null,
-   "participation": {
-    "required": false,
-    "channel": null,
-    "sms": null,
-    "code": null,
-    "paid_for": null
-   },
-   "starts_on": "2024-04-01",
-   "ends_on": "2027-12-31",
-   "sources": [
-    {
-     "id": "egitim-saglik-harcamalarinizi-ve-vergi-odemelerinizi-faizsiz-sonradan-taksitlendirin",
-     "url": "https://www.enpara.com/kampanyalar/egitim-saglik-harcamalarinizi-ve-vergi-odemelerinizi-faizsiz-sonradan-taksitlendirin",
-     "seen_at": "2026-12-30"
-    }
-   ],
-   "notes": [
-    "Tek çekim öde, sonra Enpara Cep Şubesi'nden faizsiz taksitlendir.",
-    "Ekstre döneminde en fazla 3 işlem, toplam 15.000 TL; vergi ve sigorta ödemesinde de geçerli."
    ],
    "review": {
     "status": "ready",
