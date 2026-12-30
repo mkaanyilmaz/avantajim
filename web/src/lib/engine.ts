@@ -175,8 +175,8 @@ export function findOffers(campaigns: Campaign[], q: Query): Results {
     } else if (offer.gap > 0) {
       if (owned && !isInstallment && offer.gap <= q.amount / 2) r.nearMiss.push(offer);
     } else if (!owned) {
-      // Her yerde geçen ama ay boyu çok alışveriş isteyen kart (Encard Genç) her aramada önerilmesin.
-      const everywhereMonthly = c.scope.all_merchants && c.benefit.period === 'month' && c.benefit.purchases_required > 1;
+      // Her yerde, her ay geçen kart özelliği (Encard Genç, GetirFinans %1) sende yoksa her aramada önerilmesin.
+      const everywhereMonthly = c.scope.all_merchants && c.benefit.period === 'month';
       if (!isInstallment && !everywhereMonthly) r.notOwned.push(offer);
     } else if (isInstallment) r.installments.push(offer);
     else if (offer.value <= 0) continue;

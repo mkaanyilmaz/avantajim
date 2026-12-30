@@ -1,4 +1,4 @@
-"""Eklenti gerektirmeyen bankaları (Garanti, Akbank, Axess, TEB, Yapı Kredi World, Enpara) doğrudan okur.
+"""Eklenti gerektirmeyen bankaları (Garanti, Akbank, Axess, TEB, Yapı Kredi World, Enpara, GetirFinans) doğrudan okur.
 
 Sonucu eklentiyle aynı biçimde data/browser/scans/ klasörüne yazar; import_browser_scan.py oradan içeri alır.
 robots.txt'ye uyar, aynı siteye 2 saniyede en çok bir istek atar, site reddederse o sitede durur.
@@ -43,13 +43,16 @@ SITES = {
     # Tam listeyi yükleyen /ajax/ adresini robots.txt yasaklıyor: yalnızca açık sayfalarda görünen öne çıkan kampanyalar alınır.
     "axess": {"root": "https://www.axess.com.tr", "lists": ["/", "/axess/kampanyalar"], "links": rf'href="(/axess/kampanyalar/(?!(?:{AXESS_CATEGORIES})")[^"/?#]+)"',
               "start": 'class="pageTitle"', "end": r"Limitinizi Art|class=\"monthCampaing|<footer"},
-    "teb": {"root": "https://www.teb.com.tr", "lists": ["/sizin-icin/kampanyalar/"], "links": r'<div class="mhContBox kContBox">\s*<a href="(/[^"?#]+)"',
+    "teb": {"root": "https://www.teb.com.tr", "slash": True, "lists": ["/sizin-icin/kampanyalar/"], "links": r'<div class="mhContBox kContBox">\s*<a href="(/[^"?#]+)"',
             "start": "<h1", "after": "headerIcerikKategoriListe", "end": r"Favorilere Ekle|Yazdır|Sayfa içeriğini puanla"},
     # Kampanya listesi sayfası parça parça yüklenir; site haritası tam listeyi verir (biten kampanyalar da içindedir).
     "world": {"root": "https://www.worldcard.com.tr", "lists": ["/sitemap.xml"], "links": r"<loc>https://www\.worldcard\.com\.tr(/kampanyalar/(?!genel-kampanyalar<)[^</]+)</loc>",
               "archive": True, "start": "<h1", "end": r"Tüm Kampanyalar|Öne Çıkan Kampanyalar|<footer"},
     # Biten kampanya listede kalır ve aynı adreste yenilenir; bu yüzden arşiv sayılmaz, bitenler her gün yeniden okunur.
     "enpara": {"root": "https://www.enpara.com", "lists": ["/kampanyalar"], "links": r'href="(kampanyalar/[^"/?#]+)"', "start": "<h1", "end": r"<footer"},
+    # Liste sayfası biten yüzlerce kampanyayı da son günleriyle birlikte gömülü veride taşır: yalnızca süresi sürenler alınır.
+    "getirfinans": {"root": "https://www.getirfinans.com", "lists": ["/kampanyalar/"], "base": "/kampanyalar/", "slash": True,
+                    "links": r'\\"slug\\":\\"([^"\\]+)\\",\\"title\\":\\".*?\\",\\"last_date\\":(?:\\"(\d{4}-\d\d-\d\d)|null)', "start": "<h1", "end": r"hemen çok iyi faizli|<footer"},
 }
 
 
@@ -106,8 +109,11 @@ def read_campaign(site, html):
     return heading, to_text(part[begin:])
 
 
-def links_of(site, html):
-    return list(dict.fromkeys(urljoin(site["root"], h).rstrip("/") for h in re.findall(site["links"], html)))
+def links_of(site, html, today=None):
+    """Listedeki adresler; liste son günü de veriyorsa (ikinci grup) bitenler alınmaz."""
+    today = today or datetime.now(timezone.utc).date().isoformat()
+    found = [m.groups() for m in re.finditer(site["links"], html)]
+    return list(dict.fromkeys(urljoin(site["root"], site.get("base", "") + g[0]).rstrip("/") for g in found if len(g) < 2 or not g[1] or g[1] >= today))
 
 
 def to_read(links, known, now, archive=False):
@@ -182,7 +188,7 @@ class Site:
                 if not self.robots.can_fetch(AGENT, url):
                     failed.append({"url": url, "error": "robots.txt izin vermiyor"})
                     continue
-                out, html = self.get(url + ("/" if self.name == "teb" else ""))
+                out, html = self.get(url + ("/" if self.site.get("slash") else ""))
                 page = read_campaign(self.site, html) if out["status"] == 200 else None
                 # Başlığı olup metni olmayan sayfa (bankanın boş bıraktığı) hata değildir; okuma kuralında elenir.
                 if not page or not (page[0] or len(page[1]) >= 120):

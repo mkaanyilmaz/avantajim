@@ -30,10 +30,10 @@ REPORT = ROOT / "data/browser/report.json"
 PILOT = ROOT / "data/pilot"
 OUT = ROOT / "data/site"
 BANK = {"paraf": "Halkbank", "kuveytturk": "Kuveyt Türk", "denizbank": "DenizBank", "allianz": "Allianz 365",
-        "garanti": "Garanti BBVA", "akbank": "Akbank", "axess": "Akbank", "teb": "TEB", "world": "Yapı Kredi", "enpara": "Enpara",
+        "garanti": "Garanti BBVA", "akbank": "Akbank", "axess": "Akbank", "teb": "TEB", "world": "Yapı Kredi", "enpara": "Enpara", "getirfinans": "GetirFinans",
         "trendyol": "Trendyol Plus", "hepsiburada": "Hepsiburada Premium"}
 HOSTS = {"paraf.com.tr": "paraf", "kuveytturk.com.tr": "kuveytturk", "denizbank.com": "denizbank", "allianz.com.tr": "allianz",
-         "bonus.com.tr": "garanti", "akbank.com": "akbank", "axess.com.tr": "axess", "teb.com.tr": "teb", "worldcard.com.tr": "world", "enpara.com": "enpara",
+         "bonus.com.tr": "garanti", "akbank.com": "akbank", "axess.com.tr": "axess", "teb.com.tr": "teb", "worldcard.com.tr": "world", "enpara.com": "enpara", "getirfinans.com": "getirfinans",
          "trendyol.com": "trendyol", "hepsiburada.com": "hepsiburada"}
 
 CARDS = {
@@ -637,7 +637,7 @@ CATEGORY = {"market": "Market", "restoran": "Restoran", "giyim": "Giyim", "optik
             "yurt-disi": "Yurt dışı harcama", "dijital": "Dijital üyelik", "saglik": "Hastane, eczane", "ulasim": "Toplu taşıma",
             "egitim": "Okul ödemesi", "eglence": "Sinema, eğlence"}
 UNIT = {"bonus": {"Garanti BBVA": "bonus"}, "store_bonus": {"Garanti BBVA": "mağaza bonusu", "Yapı Kredi": "mağaza puanı", "Hepsiburada Premium": "Positive Puan"}, "chip_para": {"Akbank": "chip-para"},
-        "statement_credit": {}, "points": {"TEB": "puan", "Halkbank": "ParafPara", "Kuveyt Türk": "Altın Puan", "Yapı Kredi": "Worldpuan", "Hepsiburada Premium": "Hepsipara"}}
+        "statement_credit": {}, "points": {"TEB": "puan", "Halkbank": "ParafPara", "Kuveyt Türk": "Altın Puan", "Yapı Kredi": "Worldpuan", "GetirFinans": "GetirPara", "Hepsiburada Premium": "Hepsipara"}}
 
 
 def make_title(r, merchants):
@@ -831,13 +831,14 @@ def main():
 import rules_banks  # noqa: E402  (bu dosyadaki yardımcıları kullanır)
 
 import rules_enpara  # noqa: E402
+import rules_getirfinans  # noqa: E402
 import rules_plus  # noqa: E402
 import rules_world  # noqa: E402
 
 MEMBERSHIPS.update(rules_banks.MEMBERSHIPS)
 MEMBERSHIPS.update(rules_plus.MEMBERSHIPS)
 MEMBERSHIPS.update(rules_enpara.MEMBERSHIPS)
-for rules in (rules_banks, rules_world, rules_enpara, rules_plus):
+for rules in (rules_banks, rules_world, rules_enpara, rules_getirfinans, rules_plus):
     CARDS.update(rules.CARDS)
     KNOWN.update(rules.KNOWN)
     SKIP.update(rules.SKIP)

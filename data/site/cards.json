@@ -293,5 +293,15 @@
   "id": "enpara-encard-genc",
   "bank": "Enpara",
   "name": "Encard Genç"
+ },
+ {
+  "id": "getirfinans-hesap",
+  "bank": "GetirFinans",
+  "name": "GetirFinans Hesap Kartı"
+ },
+ {
+  "id": "getirfinans-kredi",
+  "bank": "GetirFinans",
+  "name": "GetirFinans Kredi Kartı"
  }
 ]

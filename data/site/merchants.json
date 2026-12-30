@@ -15,6 +15,11 @@
   "category": "giyim"
  },
  {
+  "id": "adl",
+  "name": "adL",
+  "category": "giyim"
+ },
+ {
   "id": "adore-mobilya",
   "name": "Adore Mobilya",
   "category": "ev"
@@ -78,6 +83,11 @@
   "id": "amazon",
   "name": "Amazon",
   "category": "e-ticaret"
+ },
+ {
+  "id": "amazon-prime",
+  "name": "Amazon Prime",
+  "category": "dijital"
  },
  {
   "id": "app-store",
@@ -235,6 +245,11 @@
   "category": "ulasim"
  },
  {
+  "id": "bitaksi",
+  "name": "BiTaksi",
+  "category": "ulasim"
+ },
+ {
   "id": "bonaliva",
   "name": "Bonaliva",
   "category": "bebek"
@@ -273,6 +288,11 @@
   "id": "cacharel",
   "name": "Cacharel",
   "category": "giyim"
+ },
+ {
+  "id": "caffe-nero",
+  "name": "Caffè Nero",
+  "category": "restoran"
  },
  {
   "id": "carrefoursa",
@@ -318,6 +338,11 @@
   "id": "civil",
   "name": "Civil",
   "category": "bebek"
+ },
+ {
+  "id": "claude",
+  "name": "Claude",
+  "category": "dijital"
  },
  {
   "id": "coffy",
@@ -383,6 +408,11 @@
   "id": "damat-tween",
   "name": "Damat Tween",
   "category": "giyim"
+ },
+ {
+  "id": "decathlon",
+  "name": "Decathlon",
+  "category": "spor"
  },
  {
   "id": "defacto",
@@ -540,6 +570,11 @@
   "category": "dijital"
  },
  {
+  "id": "espressolab",
+  "name": "Espressolab",
+  "category": "restoran"
+ },
+ {
   "id": "europcar",
   "name": "EUROPCAR",
   "category": "arac-kiralama"
@@ -652,6 +687,16 @@
  {
   "id": "getirbuyuk",
   "name": "GetirBüyük",
+  "category": "market"
+ },
+ {
+  "id": "getircarsi",
+  "name": "GetirÇarşı",
+  "category": "market"
+ },
+ {
+  "id": "getirsu",
+  "name": "GetirSu",
   "category": "market"
  },
  {
@@ -1045,6 +1090,11 @@
   "category": "restoran"
  },
  {
+  "id": "lululemon",
+  "name": "lululemon",
+  "category": "spor"
+ },
+ {
   "id": "machka",
   "name": "Machka",
   "category": "giyim"
@@ -1077,6 +1127,16 @@
  {
   "id": "marks-spencer",
   "name": "Marks & Spencer",
+  "category": "giyim"
+ },
+ {
+  "id": "massimo-dutti",
+  "name": "Massimo Dutti",
+  "category": "giyim"
+ },
+ {
+  "id": "mavi",
+  "name": "Mavi",
   "category": "giyim"
  },
  {
@@ -1485,6 +1545,11 @@
   "category": "restoran"
  },
  {
+  "id": "samsonite",
+  "name": "Samsonite",
+  "category": "giyim"
+ },
+ {
   "id": "samsung",
   "name": "Samsung",
   "category": "elektronik"
@@ -1745,6 +1810,11 @@
   "category": "restoran"
  },
  {
+  "id": "under-armour",
+  "name": "Under Armour",
+  "category": "spor"
+ },
+ {
   "id": "us-polo-assn",
   "name": "U.S. Polo Assn.",
   "category": "giyim"
@@ -1923,6 +1993,11 @@
   "id": "yurt-disi-cikis-harci",
   "name": "Yurt dışı çıkış harcı",
   "category": "diger"
+ },
+ {
+  "id": "zara",
+  "name": "Zara",
+  "category": "giyim"
  },
  {
   "id": "zorlu-psm",

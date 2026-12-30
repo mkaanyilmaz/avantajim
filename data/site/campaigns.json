@@ -11,6 +11,7 @@
   "teb": "2026-12-30",
   "world": "2026-12-30",
   "enpara": "2026-12-30",
+  "getirfinans": "2026-12-30",
   "trendyol": "2026-12-30",
   "hepsiburada": "2026-12-30"
  },
@@ -49249,6 +49250,1184 @@
    "notes": [
     "Tek çekim öde, sonra Enpara Cep Şubesi'nden faizsiz taksitlendir.",
     "Ekstre döneminde en fazla 3 işlem, toplam 15.000 TL; vergi ve sigorta ödemesinde de geçerli."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "082e47",
+   "title": "Yurt dışı çıkış harcı: 200 TL GetirPara",
+   "bank": "GetirFinans",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "amount": 200
+     }
+    ],
+    "max_total": 200,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "yurt-disi-cikis-harci"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "getirfinans-hesap",
+     "getirfinans-kredi"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-15",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "yurt-disi-avantaj",
+     "url": "https://www.getirfinans.com/kampanyalar/yurt-disi-avantaj",
+     "seen_at": "2026-12-30"
+    }
+   ],
+   "notes": [
+    "Yalnızca harcı GetirFinans hesabından ödersen; kartının açık olması yeter."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "9cbb2d",
+   "title": "Kahve zincirleri: %20 indirim",
+   "bank": "GetirFinans",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 20
+     }
+    ],
+    "max_total": 400,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "starbucks",
+     "espressolab",
+     "caffe-nero"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "getirfinans-hesap"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-12",
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "kahve-nakit-iade",
+     "url": "https://www.getirfinans.com/kampanyalar/kahve-nakit-iade",
+     "seen_at": "2026-12-30"
+    }
+   ],
+   "notes": [
+    "Yalnızca kahvecinin kendi uygulamasından bakiye yüklersen ya da ödersen.",
+    "İlk 5.000 kişiyle sınırlı.",
+    "İade anında hesabına yatar."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "113acf",
+   "title": "Amazon Prime: %20 indirim",
+   "bank": "GetirFinans",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 20
+     }
+    ],
+    "max_total": null,
+    "max_uses": 1,
+    "period": "month",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "amazon-prime"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "getirfinans-hesap"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "prime-video-nakit-iade",
+     "url": "https://www.getirfinans.com/kampanyalar/prime-video-nakit-iade",
+     "seen_at": "2026-12-30"
+    }
+   ],
+   "notes": [
+    "Yalnızca doğrudan ödemede; App Store, Google Play ya da AppGallery üzerinden ödemede geçmez.",
+    "İade anında hesabına yatar."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "fea555",
+   "title": "Spotify: %20 indirim",
+   "bank": "GetirFinans",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 20
+     }
+    ],
+    "max_total": null,
+    "max_uses": 1,
+    "period": "month",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "spotify"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "getirfinans-hesap"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "spotify-nakit-iade",
+     "url": "https://www.getirfinans.com/kampanyalar/spotify-nakit-iade",
+     "seen_at": "2026-12-30"
+    }
+   ],
+   "notes": [
+    "Yalnızca doğrudan ödemede; App Store, Google Play ya da AppGallery üzerinden ödemede geçmez.",
+    "İade anında hesabına yatar."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "266432",
+   "title": "Samsonite: 6 taksit",
+   "bank": "GetirFinans",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "samsonite"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "getirfinans-kredi"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "samsonite-taksit",
+     "url": "https://www.getirfinans.com/kampanyalar/samsonite-taksit",
+     "seen_at": "2026-12-30"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "24fa11",
+   "title": "ChatGPT, Claude: %20 indirim",
+   "bank": "GetirFinans",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 20
+     }
+    ],
+    "max_total": 250,
+    "max_uses": 1,
+    "period": "month",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "chatgpt",
+     "claude"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "getirfinans-hesap"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "chatgpt-claude-nakit-iade",
+     "url": "https://www.getirfinans.com/kampanyalar/chatgpt-claude-nakit-iade",
+     "seen_at": "2026-12-30"
+    }
+   ],
+   "notes": [
+    "Yalnızca doğrudan ödemede; App Store, Google Play ya da AppGallery üzerinden ödemede geçmez.",
+    "İade anında hesabına yatar."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "a48ad3",
+   "title": "Under Armour: 6 taksit",
+   "bank": "GetirFinans",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "under-armour"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "getirfinans-kredi"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "under-armour-taksit",
+     "url": "https://www.getirfinans.com/kampanyalar/under-armour-taksit",
+     "seen_at": "2026-12-30"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "f59737",
+   "title": "Mavi: 6 taksit",
+   "bank": "GetirFinans",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "mavi"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "getirfinans-kredi"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2027-02-28",
+   "sources": [
+    {
+     "id": "mavi-taksit",
+     "url": "https://www.getirfinans.com/kampanyalar/mavi-taksit",
+     "seen_at": "2026-12-30"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "61f7c9",
+   "title": "Tüm alışverişler: %1 indirim",
+   "bank": "GetirFinans",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 1
+     }
+    ],
+    "max_total": 1250,
+    "max_uses": null,
+    "period": "month",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [],
+    "all_merchants": true,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "getirfinans-hesap"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "hesap-kart-nakit-iade",
+     "url": "https://www.getirfinans.com/kampanyalar/hesap-kart-nakit-iade",
+     "seen_at": "2026-12-30"
+    }
+   ],
+   "notes": [
+    "Hesap kartını okut ya da karekodla öde; internet alışverişinde geçmez.",
+    "İade anında hesabına yatar."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "f2bc21",
+   "title": "Massimo Dutti: 6 taksit",
+   "bank": "GetirFinans",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "massimo-dutti"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "getirfinans-kredi"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "massimo-dutti-pesin-fiyatina-taksit",
+     "url": "https://www.getirfinans.com/kampanyalar/massimo-dutti-pesin-fiyatina-taksit",
+     "seen_at": "2026-12-30"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "b9a989",
+   "title": "Getir ve BiTaksi: %3 GetirPara",
+   "bank": "GetirFinans",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 3
+     }
+    ],
+    "max_total": 1250,
+    "max_uses": null,
+    "period": "month",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "getir",
+     "getircarsi",
+     "getirbuyuk",
+     "getirsu",
+     "bitaksi"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "getirfinans-hesap",
+     "getirfinans-kredi"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "getirde-getirpara",
+     "url": "https://www.getirfinans.com/kampanyalar/getirde-getirpara",
+     "seen_at": "2026-12-30"
+    }
+   ],
+   "notes": [
+    "Yalnızca peşin ödemede; taksitli harcama kazandırmaz.",
+    "GetirPara'yı Getir'de ve BiTaksi'de harcarsın; aylık sınır iki kart için ortak."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "c4285c",
+   "title": "lululemon: 6 taksit",
+   "bank": "GetirFinans",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "lululemon"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "getirfinans-kredi"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "lululemon-pesin-fiyatina-taksit",
+     "url": "https://www.getirfinans.com/kampanyalar/lululemon-pesin-fiyatina-taksit",
+     "seen_at": "2026-12-30"
+    }
+   ],
+   "notes": [
+    "Taksit sayısı ürüne göre değişebilir."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "1afa1a",
+   "title": "IKEA: 9 aya varan taksit",
+   "bank": "GetirFinans",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 1500,
+      "max_amount": null,
+      "installments": 3
+     },
+     {
+      "min_amount": 7500,
+      "max_amount": null,
+      "installments": 6
+     },
+     {
+      "min_amount": 20000,
+      "max_amount": null,
+      "installments": 9
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "ikea"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "getirfinans-kredi"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "ikea-pesin-fiyatina-taksit",
+     "url": "https://www.getirfinans.com/kampanyalar/ikea-pesin-fiyatina-taksit",
+     "seen_at": "2026-12-30"
+    }
+   ],
+   "notes": [
+    "Yalnızca IKEA Aile üyesiysen 3 taksitten fazlası."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "3b2307",
+   "title": "Decathlon: 6 taksit",
+   "bank": "GetirFinans",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "decathlon"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "getirfinans-kredi"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "decathlon-pesin-fiyatina-taksit",
+     "url": "https://www.getirfinans.com/kampanyalar/decathlon-pesin-fiyatina-taksit",
+     "seen_at": "2026-12-30"
+    }
+   ],
+   "notes": [
+    "Vade farkı uygulanır; toplam tutar artar.",
+    "Taksit sayısı ürüne göre değişebilir."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "2792bf",
+   "title": "Zara: 6 taksit",
+   "bank": "GetirFinans",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "zara"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "getirfinans-kredi"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "zara-pesin-fiyatina-taksit",
+     "url": "https://www.getirfinans.com/kampanyalar/zara-pesin-fiyatina-taksit",
+     "seen_at": "2026-12-30"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "771f4a",
+   "title": "Nine West: 6 taksit",
+   "bank": "GetirFinans",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "nine-west"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "getirfinans-kredi"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "nine-west-pesin-fiyatina-taksit",
+     "url": "https://www.getirfinans.com/kampanyalar/nine-west-pesin-fiyatina-taksit",
+     "seen_at": "2026-12-30"
+    }
+   ],
+   "notes": [
+    "Taksit sayısı ürüne göre değişebilir."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "c0c420",
+   "title": "Doğtaş: 9 taksit",
+   "bank": "GetirFinans",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 9
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "dogtas"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "getirfinans-kredi"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "dogtas-pesin-fiyatina-taksit",
+     "url": "https://www.getirfinans.com/kampanyalar/dogtas-pesin-fiyatina-taksit",
+     "seen_at": "2026-12-30"
+    }
+   ],
+   "notes": [
+    "Taksit sayısı ürüne göre değişebilir.",
+    "Yalnızca Maximum anlaşmalı mağazalarda."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "b77657",
+   "title": "adL: 6 taksit",
+   "bank": "GetirFinans",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "adl"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "getirfinans-kredi"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "adl-pesin-fiyatina-taksit",
+     "url": "https://www.getirfinans.com/kampanyalar/adl-pesin-fiyatina-taksit",
+     "seen_at": "2026-12-30"
+    }
+   ],
+   "notes": [
+    "Taksit sayısı ürüne göre değişebilir."
    ],
    "review": {
     "status": "ready",

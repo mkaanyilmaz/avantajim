@@ -1,6 +1,6 @@
 name: Kampanyaları topla
 
-# Garanti, Akbank, Axess, TEB, Yapı Kredi ve Enpara'yı okur, site verisini yeniler ve siteyi yayınlar.
+# Garanti, Akbank, Axess, TEB, Yapı Kredi, Enpara ve GetirFinans'ı okur, site verisini yeniler ve siteyi yayınlar.
 # İkinci saat yedektir: sabah okunan siteye yeniden istek atılmaz, yalnızca hata vermiş olan denenir.
 on:
   schedule:
