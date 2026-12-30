@@ -271,3 +271,16 @@ input[type='checkbox'], input[type='radio'] { width: 20px; height: 20px; margin:
 .browse .group h2 { font-size: 1.375rem; }
 .browse .count { margin-bottom: 12px; color: var(--muted); }
 .browse .blank { border-top: 0; }
+
+/* Ana ekrana ekleme sorusu: altta durur, yazı yazarken klavyenin üstüne binmesin diye gizlenir. */
+.install { position: fixed; z-index: 6; left: 0; right: 0; bottom: 0; padding: 14px 20px 16px; background: var(--paper); border-top: 2px solid var(--ink); font-size: 0.9375rem; }
+.install > * { max-width: 1120px; margin-inline: auto; }
+.install ol { margin-block: 0; padding-left: 20px; }
+.install li + li { margin-top: 6px; }
+.install svg { vertical-align: -4px; }
+.install ol + p { margin-top: 8px; color: var(--muted); font-size: 0.875rem; }
+.install > div { display: flex; gap: 8px; margin-top: 12px; }
+.install button { flex: 1; min-height: 44px; background: var(--ink); color: var(--paper); border: 2px solid var(--ink); font-weight: 600; cursor: pointer; }
+.install .plain { background: var(--paper); color: var(--ink); }
+body:has(.install) { padding-bottom: 190px; }
+body:has(input:not([type='checkbox'], [type='radio']):focus) .install { display: none; }

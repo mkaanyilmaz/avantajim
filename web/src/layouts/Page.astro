@@ -4,6 +4,7 @@ import '@fontsource/barlow/600.css';
 import '@fontsource/barlow-condensed/600.css';
 import '@fontsource/barlow-condensed/800.css';
 import '../styles/global.css';
+import InstallPrompt from '../components/InstallPrompt';
 import data from '../../../data/site/campaigns.json';
 
 interface Props { title: string; description: string }
@@ -27,6 +28,15 @@ const unread = data.unread as { title: string; url: string }[];
     <meta name="description" content={description} />
     <meta name="robots" content="noindex" />
     <meta name="theme-color" content="#ffd60a" />
+    <script is:inline>
+      // Chrome bu olayı sayfa hazır olmadan gönderebilir; InstallPrompt kullanana dek saklanır.
+      addEventListener('beforeinstallprompt', function (e) {
+        if (!matchMedia('(pointer: coarse)').matches) return;
+        e.preventDefault();
+        window.installEvent = e;
+        dispatchEvent(new Event('install-ready'));
+      });
+    </script>
     <link rel="manifest" href={`${base}manifest.webmanifest`} />
     <link rel="apple-touch-icon" href={`${base}icons/apple-touch-icon.png`} />
     <meta name="apple-mobile-web-app-title" content="Avantajım" />
@@ -46,5 +56,6 @@ const unread = data.unread as { title: string; url: string }[];
         </details>
       )}
     </footer>
+    <InstallPrompt client:idle />
   </body>
 </html>
