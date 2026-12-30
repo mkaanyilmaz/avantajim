@@ -75,7 +75,7 @@ jobs:
       id-token: write
     uses: ./.github/workflows/pages.yml
 
-  # Okunan bankalar yayınlanır; okunamayan varsa iş kırmızı biter ve GitHub e-posta atar.
+  # Okunan bankalar yayınlanır; okunamayan kaynak işi durdurmaz, çalışmanın sayfasında uyarı olarak yazar.
   report:
     needs: collect
     if: needs.collect.outputs.errors != ''
@@ -83,4 +83,4 @@ jobs:
     env:
       ERRORS: ${{ needs.collect.outputs.errors }}
     steps:
-      - run: echo "::error::Okunamayan kaynak var, $ERRORS"; exit 1
+      - run: echo "::warning::Okunamayan kaynak var, $ERRORS"

@@ -51,6 +51,10 @@ class Fetch(unittest.TestCase):
             self.assertRaises(Stop, Site("axess", {}).get, "https://x", check=False)
             self.assertEqual(fetch.call_count, 1)
 
+    def test_unexpected_error_is_reported_not_raised(self):
+        with patch("fetch_sites.time.sleep"), patch("fetch_sites.fetch", side_effect=ValueError("bozuk")):
+            self.assertIn("ValueError: bozuk", Site("axess", {}).run())
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -197,8 +197,8 @@ class Site:
                     pages = []
             self.write(pages, failed, list_ok=True)
             error = None
-        except Stop as e:
-            error = str(e)
+        except Exception as e:  # bir sitedeki beklenmedik hata öteki siteleri durdurmaz
+            error = str(e) if isinstance(e, Stop) else f"beklenmeyen hata ({type(e).__name__}: {e})"
             if pages or failed:
                 self.write(pages, failed, error=error)
         for f in failed:

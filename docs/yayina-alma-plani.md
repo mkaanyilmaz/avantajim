@@ -17,7 +17,7 @@ Adres: `https://mkaanyilmaz.github.io/avantajim/`
 
 - İki taraf yalnızca kendi kaynaklarını yeniler, ötekinin kayıtlarını korur.
 - Bir kaynağın süresi dolmamış kampanyaları birden %30'dan fazla azalırsa o kaynak yenilenmez, yayındaki kayıtları kalır.
-- Okunamayan banka varsa ötekiler yine yayınlanır; iş kırmızı biter ve GitHub e-posta atar.
+- Okunamayan banka varsa ötekiler yine yayınlanır; iş yeşil biter, okunamayan kaynak çalışmanın sayfasında uyarı olarak yazar. Hangi kaynağın eskidiği sitenin altındaki tarihlerden de görülür.
 - Ham sayfa metinleri depoya girmez, GitHub'ın önbelleğinde tutulur. Önbellek boşalırsa hepsi yeniden okunur.
 - Sitenin altında her kaynağın son güncellenme günü yazar.
 
