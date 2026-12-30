@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from structure_browser import combine, outdated  # noqa: E402
+from structure_browser import combine, never_opened, outdated  # noqa: E402
 
 GARANTI, TEB, PARAF = "https://www.bonus.com.tr/kampanyalar/", "https://www.teb.com.tr/sizin-icin/", "https://www.paraf.com.tr/tr/kampanyalar/market/"
 
@@ -24,6 +24,19 @@ class Combine(unittest.TestCase):
     def test_other_machines_records_are_kept(self):
         got, *_ = self.go([rec(PARAF + "a"), rec(GARANTI + "eski")], [rec(GARANTI + "yeni")], {"garanti"})
         self.assertEqual(urls(got), sorted([PARAF + "a", GARANTI + "yeni"]))
+
+    def test_unopened_page_keeps_its_published_record(self):
+        before = [rec(GARANTI + x) for x in ("a", "acilmadi", "kalkti")]
+        store = {"campaigns": {GARANTI + "a": {}}, "unopened": {"garanti": [GARANTI + "acilmadi"]}}
+        missing = never_opened(store, {"campaigns": before})
+        self.assertEqual(missing, {GARANTI + "acilmadi"})
+        got, *_ = self.go(before, [rec(GARANTI + "a")], {"garanti"}, unopened=missing)
+        self.assertEqual(urls(got), [GARANTI + "a", GARANTI + "acilmadi"])
+        got, *_ = self.go([rec(GARANTI + "acilmadi", ends="2027-01-01")], [], {"garanti"}, unopened=missing)
+        self.assertEqual(got, [])
+
+    def test_store_without_the_list_keeps_what_it_never_read(self):
+        self.assertEqual(never_opened({"campaigns": {TEB + "a": {}}}, {"campaigns": [rec(TEB + "a"), rec(TEB + "b")]}), {TEB + "b"})
 
     def test_expired_kept_records_are_dropped(self):
         got, *_ = self.go([rec(PARAF + "a", ends="2026-12-31")], [], {"garanti"})

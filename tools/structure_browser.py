@@ -741,11 +741,19 @@ def outdated(items, updated):
     return {src for src, day in last.items() if updated.get(src, "") > day}
 
 
-def combine(previous, records, unread, own, today, force=False):
+def never_opened(store, previous):
+    """Yayında olan ama bu çalışmanın hiç okuyamadığı sayfalar; listeden kalkmış olduğu bilinenler sayılmaz."""
+    published = {s["url"] for r in previous["campaigns"] for s in r["sources"]} - store["campaigns"].keys()
+    waiting = store.get("unopened", {})
+    return {u for u in published if source_of(u) not in waiting or u in waiting[source_of(u)]}
+
+
+def combine(previous, records, unread, own, today, force=False, unopened=frozenset()):
     """Yeni kayıtları yayındakilerle birleştirir; (kampanyalar, okunamayanlar, yenilenen kaynaklar, uyarılar) döndürür.
 
     GitHub ile bu bilgisayar farklı kaynakları toplar: bu çalışmada okunmayan kaynağın yayındaki kayıtları korunur.
     Kampanyası birden azalan kaynak da yenilenmez; sayfa yapısı değişmiş ya da tarama yarım kalmış olabilir.
+    Sayfası açılamayan kampanya (unopened) bitmiş sayılmaz: yayındaki kaydı süresi dolana kadar kalır.
     """
     alive = [r for r in previous["campaigns"] if not r["ends_on"] or r["ends_on"] >= today]
     before = Counter(src for r in alive for src in {source_of(s["url"]) for s in r["sources"]})
@@ -758,11 +766,11 @@ def combine(previous, records, unread, own, today, force=False):
 
     def only(rows, keep):
         for r in rows:
-            sources = [s for s in r["sources"] if keep(source_of(s["url"]))]
+            sources = [s for s in r["sources"] if keep(s["url"])]
             if sources:
                 yield {**r, "bank": BANK[source_of(sources[0]["url"])], "sources": sources}
 
-    merged = [*only(alive, lambda src: src not in fresh), *only(records, lambda src: src in fresh)]
+    merged = [*only(alive, lambda url: source_of(url) not in fresh or url in unopened), *only(records, lambda url: source_of(url) in fresh)]
     order = list(BANK)
     merged.sort(key=lambda r: order.index(source_of(r["sources"][0]["url"])))
     left = [{"title": x["title"], "url": x["url"]} for x in previous.get("unread", []) if source_of(x["url"]) not in fresh]
@@ -778,7 +786,8 @@ def main():
     args.add_argument("--out", type=Path, default=OUT)
     args.add_argument("--force", action="store_true", help="kampanya sayısı çok düşse de yenile")
     args = args.parse_args()
-    items = load(STORE)["campaigns"] if STORE.exists() else {}
+    store = load(STORE) if STORE.exists() else {"campaigns": {}}
+    items = store["campaigns"]
     if args.sources:
         items = {u: c for u, c in items.items() if c["source"] in args.sources.split(",")}
     if not items:
@@ -795,7 +804,8 @@ def main():
             return
     today = max(c["last_seen"][:10] for c in items.values())
     built, merchants, report = structure(items, base, today)
-    records, unread, fresh, warnings = combine(previous, built, report["unread"], {c["source"] for c in items.values()}, today, args.force)
+    records, unread, fresh, warnings = combine(previous, built, report["unread"], {c["source"] for c in items.values()}, today, args.force,
+                                              never_opened(store, previous))
     ids = Counter(c["id"] for c in records)
     if max(ids.values(), default=0) > 1:
         sys.exit(f"Tekrarlanan kimlik: {[k for k, n in ids.items() if n > 1]}")

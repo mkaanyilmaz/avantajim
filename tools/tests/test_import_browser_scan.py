@@ -60,6 +60,13 @@ class Apply(unittest.TestCase):
             apply_scan(store, scan(n, [], [], list_ok=False, error="dogrulama"))
         self.assertTrue(all(c["active"] for c in store["campaigns"].values()))
 
+    def test_listed_but_unread_pages_are_remembered(self):
+        store = {"campaigns": {}}
+        apply_scan(store, scan(1, ["a", "b"], ["a"]))
+        self.assertEqual(store["unopened"], {"x": ["b"]})
+        apply_scan(store, scan(2, ["a", "b"]))
+        self.assertEqual(store["unopened"], {"x": []})
+
     def test_body_drops_menu_and_related(self):
         page = {"heading": "Fırsat", "text": "Kartlar\nFırsat\nKoşul 1\nDiğer Kampanyalar\nBaşka fırsat"}
         self.assertEqual(body(page), "Fırsat Koşul 1")

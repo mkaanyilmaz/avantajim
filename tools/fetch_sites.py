@@ -142,7 +142,7 @@ def to_read(links, known, now, archive=False):
 class Site:
     def __init__(self, name, known):
         self.name, self.site, self.known = name, SITES[name], known
-        self.robots, self.last, self.links = RobotFileParser(), 0.0, []
+        self.robots, self.last, self.links, self.missed = RobotFileParser(), 0.0, [], 0
 
     def get(self, url, check=True):
         if check and not self.robots.can_fetch(AGENT, url):
@@ -205,19 +205,20 @@ class Site:
                     pages = []
             self.write(pages, failed, list_ok=True)
             error = None
+            self.missed = sum(f["error"] != "robots.txt izin vermiyor" for f in failed)
         except Exception as e:  # bir sitedeki beklenmedik hata öteki siteleri durdurmaz
             error = str(e) if isinstance(e, Stop) else f"beklenmeyen hata ({type(e).__name__}: {e})"
             if pages or failed:
                 self.write(pages, failed, error=error)
         for f in failed:
-            print(f"{self.name}: okunamadı {f['url']} ({f['error']})", flush=True)
+            print(("::warning::" if os.environ.get("GITHUB_ACTIONS") else "") + f"{self.name}: okunamadı {f['url']} ({f['error']})", flush=True)
         print(f"{self.name}: {count} sayfa okundu" + (f"; durdu: {error}" if error else ""), flush=True)
-        return error
+        return error, self.missed
 
 
 def due(state, name, now):
     s = state.get(name)
-    return not s or now - datetime.fromisoformat(s["at"]) > (RETRY if s["error"] else FRESH)
+    return not s or now - datetime.fromisoformat(s["at"]) > (RETRY if s["error"] or s.get("missed") else FRESH)
 
 
 def main():
@@ -246,8 +247,8 @@ def main():
 def scan(names, state):
     items = json.loads(STORE.read_text(encoding="utf-8"))["campaigns"] if STORE.exists() else {}
     with ThreadPoolExecutor(len(names)) as pool:  # farklı siteler aynı anda, aynı site içinde sırayla
-        for name, error in zip(names, pool.map(lambda n: Site(n, {u: c for u, c in items.items() if c["source"] == n}).run(), names)):
-            state[name] = {"at": datetime.now(timezone.utc).isoformat(), "error": error}
+        for name, (error, missed) in zip(names, pool.map(lambda n: Site(n, {u: c for u, c in items.items() if c["source"] == n}).run(), names)):
+            state[name] = {"at": datetime.now(timezone.utc).isoformat(), "error": error, "missed": missed}
     STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
 
 

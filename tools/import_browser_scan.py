@@ -104,6 +104,8 @@ def apply_scan(store, parts):
             "misses": 0, "active": True,
         }
 
+    if head["links"]:  # listede duran ama hiç okunamamış sayfalar: yayındaki kayıtları silinmesin
+        store.setdefault("unopened", {})[source] = sorted(set(head["links"]) - items.keys())
     if head["list_ok"]:
         links = set(head["links"])
         for url in links & mine.keys():

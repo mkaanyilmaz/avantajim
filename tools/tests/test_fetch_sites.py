@@ -32,6 +32,7 @@ class Fetch(unittest.TestCase):
         self.assertTrue(due({}, "teb", self.now))
         self.assertFalse(due({"teb": {"at": "2026-12-29T10:00:00+00:00", "error": None}}, "teb", self.now))
         self.assertTrue(due({"teb": {"at": "2026-12-29T20:00:00+00:00", "error": "HTTP 500"}}, "teb", self.now))
+        self.assertTrue(due({"teb": {"at": "2026-12-29T20:00:00+00:00", "error": None, "missed": 2}}, "teb", self.now))
 
     def test_page_text_stops_before_related_campaigns(self):
         html = '<nav>Menü</nav><h1>Başlık</h1><ul><li>Birinci madde</li><li>İkinci</li></ul><h3>İlgili Kampanyalar</h3><p>Başka kampanya</p>'
@@ -53,7 +54,7 @@ class Fetch(unittest.TestCase):
 
     def test_unexpected_error_is_reported_not_raised(self):
         with patch("fetch_sites.time.sleep"), patch("fetch_sites.fetch", side_effect=ValueError("bozuk")):
-            self.assertIn("ValueError: bozuk", Site("axess", {}).run())
+            self.assertIn("ValueError: bozuk", Site("axess", {}).run()[0])
 
 
 if __name__ == "__main__":
