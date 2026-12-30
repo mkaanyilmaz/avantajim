@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { quickStores, storeById } from '../src/lib/quick';
 import { browse, headline, type Filter } from '../src/lib/browse';
 import type { Campaign } from '../src/lib/engine';
 import { findOffers } from '../src/lib/engine';
@@ -43,4 +44,20 @@ it('mağazaya bağlı olmayan ayrıcalık başlayınca listede görünür, mağa
   expect([browse([promise], all, '2027-01-09').length, browse([promise], all, '2027-01-10').length]).toEqual([0, 1]);
   const wallet = { cards: [{ id: 'teb-maximum', troy: false }], memberships: [] };
   expect(findOffers([promise], { place: { merchantId: 'pelit', category: 'restoran' }, amount: 1000, channel: null, today: '2027-01-15', wallet }).perks).toEqual([]);
+});
+
+describe('hızlı marka seçimi', () => {
+  const scope = (merchants: string[], categories: string[] = [], all_merchants = false) => ({ scope: { merchants, categories, all_merchants, channels: ['store'] } });
+  it('mağazanın kendi kampanyasını başa, sektör ve genel kampanyayı arkaya koyar', () => {
+    const list = [
+      make('sektor', { ...scope([], ['giyim']), ends_on: '2027-01-03' }), make('genel', { ...scope([], [], true), ends_on: '2027-01-04' }),
+      make('boyner', scope(['boyner'])), make('migros', scope(['migros'])), make('market', scope([], ['market'])), make('soz', scope([], [], true), 'perk'),
+    ];
+    expect(ids(list, { store: { merchantId: 'boyner', category: 'giyim' } })).toEqual(['boyner', 'sektor', 'genel']);
+  });
+  it('kullanılan marka öne geçer, bilinmeyen kimlik atlanır', () => {
+    expect(quickStores()).toHaveLength(8);
+    expect(quickStores({ pelit: 1, ikea: 3, 'yok-boyle': 9 }).slice(0, 2).map((s) => s.merchantId)).toEqual(['ikea', 'pelit']);
+    expect([storeById('yok-boyle'), storeById(null)]).toEqual([null, null]);
+  });
 });

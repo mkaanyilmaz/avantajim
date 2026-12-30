@@ -3,9 +3,11 @@ import {
   campaigns, EMPTY, formatDate, membershipsOf, places, tl, todayInIstanbul, type PlaceOption, type Saved,
 } from '../lib/data';
 import { findOffers, type Channel, type Offer } from '../lib/engine';
+import { countStore } from '../lib/quick';
 import { loadWallet, saveWallet } from '../lib/wallet';
 import { BestOffer, OfferRow } from './OfferView';
 import PlacePicker from './PlacePicker';
+import QuickStores from './QuickStores';
 import WalletPanel from './WalletPanel';
 
 const NARROW = '(max-width: 859px)';
@@ -73,7 +75,7 @@ export default function App() {
       <form className="search" onSubmit={(e) => e.preventDefault()}>
         <h1>Hangi kartla ödemelisin?</h1>
         <div className="fields">
-          <PlacePicker key={pickerKey} value={place} onChange={setPlace} />
+          <PlacePicker key={pickerKey} value={place} onChange={(p) => { setPlace(p); if (p?.merchantId) countStore(p.merchantId); }} />
           <div className="amount">
             <label htmlFor={amountId}>Tutar (TL)</label>
             <input
@@ -107,6 +109,7 @@ export default function App() {
           <div className="blank">
             <p>Kartlarını işaretle, mağazayı ve tutarı yaz. En çok kazandıran kampanya burada çıkar.</p>
             <button type="button" onClick={tryExample}>Örnek: Boyner'de 7.500 TL</button>
+            <QuickStores label="Ya da bir markanın bütün kampanyalarına bak" />
           </div>
         )}
 

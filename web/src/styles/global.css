@@ -78,6 +78,19 @@ h1 { font: 800 clamp(2.5rem, 7vw, 4.25rem)/0.95 var(--display); letter-spacing: 
 .channel label { display: flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; }
 input[type='checkbox'], input[type='radio'] { width: 20px; height: 20px; margin: 0; flex: none; accent-color: var(--ink); cursor: pointer; }
 
+/* Hızlı marka seçimi */
+.quick { margin-bottom: 24px; }
+.quick p { margin-bottom: 8px; font-weight: 600; font-size: 0.9375rem; }
+.quick ul { display: flex; flex-wrap: wrap; gap: 8px; }
+.quick button, .quick a {
+  display: flex; align-items: center; gap: 8px; min-height: 44px; margin: 0; padding: 6px 12px 6px 8px; background: var(--paper); border: 1px solid var(--muted);
+  font-weight: 600; font-size: 0.9375rem; text-decoration: none; white-space: nowrap; cursor: pointer;
+}
+.quick button:hover, .quick a:hover { border-color: var(--ink); }
+.quick button[aria-pressed='true'] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.blank .quick { margin: 32px 0 0; }
+.blank .quick p { font-size: 1rem; }
+
 /* Kartlar */
 .wallet { background: var(--paper); }
 .wallet-head {
@@ -153,6 +166,9 @@ input[type='checkbox'], input[type='radio'] { width: 20px; height: 20px; margin:
   .fields .has-logo input { padding-left: 46px; }
   .row-figure { font-size: 1.25rem; }
   .row .details { padding: 0 0 16px; }
+  /* Tek satır, yana kayar: sağdaki düğme yarım göründüğü için devamı olduğu anlaşılır. */
+  .quick ul { flex-wrap: nowrap; overflow-x: auto; margin: 0 -20px; padding: 3px 20px 8px; scrollbar-width: none; }
+  .quick li { flex: none; }
   .channel legend { width: 100%; }
   .channel { gap: 0 12px; }
   .channel label { gap: 6px; }

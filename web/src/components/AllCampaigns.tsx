@@ -1,9 +1,11 @@
 import { useEffect, useMemo, useState } from 'react';
-import { browse, categoriesOf, EVERYWHERE, headline, type Filter, type Picked } from '../lib/browse';
-import { campaigns, CATEGORY_NAMES, EMPTY, formatDate, KIND_LABEL, membershipsOf, tl, todayInIstanbul, type Saved } from '../lib/data';
+import { browse, categoriesOf, EVERYWHERE, headline, isOwn, type Filter, type Picked } from '../lib/browse';
+import { campaigns, CATEGORY_NAMES, EMPTY, formatDate, KIND_LABEL, membershipsOf, tl, todayInIstanbul, type PlaceOption, type Saved } from '../lib/data';
 import { isEligible, matchingCards, type Campaign, type Offer } from '../lib/engine';
+import { storeById } from '../lib/quick';
 import { loadWallet } from '../lib/wallet';
 import { OfferRow } from './OfferView';
+import QuickStores from './QuickStores';
 
 interface Option { id: string; name: string }
 
@@ -46,28 +48,40 @@ function Picker({ label, options, value, onChange }: { label: string; options: O
 export default function AllCampaigns() {
   const [wallet, setWallet] = useState<Saved>(EMPTY);
   const [filter, setFilter] = useState<Filter>(NO_FILTER);
+  const [store, setStore] = useState<PlaceOption | null>(null);
   const [mine, setMine] = useState(false);
   const [shown, setShown] = useState(PAGE);
-  useEffect(() => setWallet(loadWallet()), []);
+  useEffect(() => {
+    setWallet(loadWallet());
+    setStore(storeById(new URLSearchParams(location.search).get('magaza')));
+  }, []);
+  const pickStore = (s: PlaceOption | null) => {
+    setStore(s);
+    setShown(PAGE);
+    // Yenileyince ya da bağlantı paylaşılınca seçim kaybolmasın.
+    history.replaceState(null, '', s ? `?magaza=${s.merchantId}` : location.pathname);
+  };
 
   const owned = useMemo(() => ({ cards: wallet.cards, memberships: membershipsOf(wallet) }), [wallet]);
   const hasWallet = owned.cards.length + owned.memberships.length > 0;
   const list = useMemo(
-    () => browse(campaigns, filter, todayInIstanbul()).filter((c) => !mine || isEligible(c, owned)),
-    [filter, mine, owned],
+    () => browse(campaigns, { ...filter, store }, todayInIstanbul()).filter((c) => !mine || isEligible(c, owned)),
+    [filter, store, mine, owned],
   );
   const change = (next: Partial<Filter>) => { setFilter({ ...filter, ...next }); setShown(PAGE); };
 
-  const filtered = mine || !!filter.text || !!filter.banks || !!filter.categories || !!filter.kinds;
+  const own = store ? list.filter((c) => isOwn(c, store)).length : 0;
+  const filtered = mine || !!store || !!filter.text || !!filter.banks || !!filter.categories || !!filter.kinds;
   const none = [filter.banks, filter.categories, filter.kinds].some((p) => p?.length === 0);
 
   const toOffer = (c: Campaign): Offer => ({
-    campaign: c, value: 0, extraValue: 0, installments: 0, fee: 0, cardIds: matchingCards(c, owned.cards), viaCategory: false, gap: 0,
+    campaign: c, value: 0, extraValue: 0, installments: 0, fee: 0, cardIds: matchingCards(c, owned.cards), viaCategory: !!store && !isOwn(c, store) && !c.scope.all_merchants, gap: 0,
   });
 
   return (
     <div className="browse">
       <h1>Tüm kampanyalar</h1>
+      <QuickStores label="Hızlı seçim" picked={store} onPick={pickStore} />
       <form className="filters" onSubmit={(e) => e.preventDefault()}>
         <label className="wide">
           <span>Ara</span>
@@ -84,7 +98,7 @@ export default function AllCampaigns() {
         )}
       </form>
 
-      <p className="count" aria-live="polite">{list.length} kampanya, bitişi yakın olan önce</p>
+      <p className="count" aria-live="polite">{store ? `${store.label}: ${own} mağaza kampanyası, ${list.length - own} sektör ve genel kampanya` : `${list.length} kampanya, bitişi yakın olan önce`}</p>
       {list.length > 0 && (
         <ul className="rows">
           {list.slice(0, shown).map((c) => <OfferRow key={c.id} offer={toOffer(c)} figure={headline(c)} caption={caption(c)} locked={!isEligible(c, owned)} logo />)}
@@ -92,7 +106,7 @@ export default function AllCampaigns() {
       )}
       <div className="blank">
         {!list.length && <p>{none ? 'Görmek için her süzgeçte en az bir seçenek işaretle.' : 'Bu seçimlere uyan kampanya yok.'}</p>}
-        {!list.length && filtered && <button type="button" onClick={() => { setFilter(NO_FILTER); setMine(false); setShown(PAGE); }}>Süzgeçleri temizle</button>}
+        {!list.length && filtered && <button type="button" onClick={() => { setFilter(NO_FILTER); setMine(false); pickStore(null); }}>Süzgeçleri temizle</button>}
         {list.length > shown && <button type="button" onClick={() => setShown(shown + PAGE)}>{Math.min(PAGE, list.length - shown)} kampanya daha göster</button>}
       </div>
     </div>
