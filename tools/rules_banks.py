@@ -13,6 +13,7 @@ CARDS = {
     "garanti-bonus-business": ("Garanti BBVA", "Bonus Business"), "garanti-paracard": ("Garanti BBVA", "Paracard Bonus"),
     "garanti-fenerbahce-bonus": ("Garanti BBVA", "Fenerbahçe Bonus"), "garanti-cevreci-bonus": ("Garanti BBVA", "Çevreci Bonus"),
     "teb-bonus": ("TEB", "TEB Bonus"), "teb-infinite": ("TEB", "TEB Infinite"), "teb-signature": ("TEB", "TEB Signature"), "teb-she": ("TEB", "She Card"),
+    "teb-maximum": ("TEB", "TEB Maximum"),
     "teb-emekli": ("TEB", "TEB Emekli Kredi Kartı"), "teb-banka-karti": ("TEB", "TEB banka kartı"),
     "akbank-axess": ("Akbank", "Axess"), "akbank-wings": ("Akbank", "Wings"), "akbank-free": ("Akbank", "Free"), "akbank-kart": ("Akbank", "Akbank Kart (banka kartı)"),
 }
@@ -381,6 +382,8 @@ def teb(b, url, c):
         raise Skip("yalnızca bankanın seçtiği müşterilere")
     if len(text) < 60:
         raise Skip("banka sayfası boş")
+    if re.search(r"harcama sözü ver", text, re.I):
+        return teb_promise(url, c, text)
     if re.search(r"my visa|Visa Infinite (?:veya|&|ve)", title + text, re.I):
         return teb_visa(b, url, c, title, text)
     title = title.replace("Seçili Nike mağazalarında", "Nike'da")
@@ -399,6 +402,19 @@ def teb(b, url, c):
     if re.search(r"CEPTETEB", text) and re.search(r"indirim kod|kampanya kod|kod", text, re.I):
         return teb_code(b, url, c, title, text)
     raise Unread("kural yok")
+
+
+def teb_promise(url, c, text):
+    """Harcama sözü: ödül baştan yüklenir, tutulmayan her ay için bir payı geri alınır. Tek alışverişin kazancı olmadığı için ayrıcalık sayılır."""
+    m = re.search(rf"(\d+) ay boyunca aylık en az {NUM} TL harcama sözü verin, {NUM} TL MaxiPuan", text)
+    back = re.search(rf"Her bir ay için karşılık gelen tutar yaklaşık {NUM} TL", text)
+    if not m or not back or "TEB Maximum" not in text:
+        raise Unread("harcama sözü koşulu okunamadı")
+    return [record(url, c, "perk", [tier(0)], all_merchants=True, cards=["teb-maximum"], join="CEPTETEB Mobil", channels=BOTH, uses=1,
+                   title=f"TEB Maximum: harcama sözüne {m[3]} TL MaxiPuan",
+                   notes=[f"{m[1]} ay boyunca ayda en az {m[2]} TL harcama sözü verilir; puan hemen yüklenir.",
+                          f"Söz tutulmayan her ay için yaklaşık {back[1]} TL geri alınır. Erken ayrılırsan kalan ayların payı tek seferde geri alınır.",
+                          "Söz, CEPTETEB Mobil'de Kart İşlemleri altındaki Harcama Sözü menüsünden verilir."])]
 
 
 def teb_sector(url, c, title, text, lead):

@@ -175,6 +175,11 @@
   "name": "She Card"
  },
  {
+  "id": "teb-maximum",
+  "bank": "TEB",
+  "name": "TEB Maximum"
+ },
+ {
   "id": "teb-emekli",
   "bank": "TEB",
   "name": "TEB Emekli Kredi Kartı"

@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { browse, headline, type Filter } from '../src/lib/browse';
 import type { Campaign } from '../src/lib/engine';
+import { findOffers } from '../src/lib/engine';
 
 const all: Filter = { text: '', banks: null, categories: null, kinds: null };
 const make = (id: string, more: Record<string, unknown> = {}, kind = 'discount', tier: Record<string, number> = { amount: 100 }) => ({
@@ -31,4 +32,15 @@ describe('tüm kampanyalar', () => {
     expect([make('a'), make('b', {}, 'discount', { percent: 10 }), make('c', {}, 'installment', { installments: 6 }), make('d', {}, 'perk')].map(headline))
       .toEqual(['100 TL', '%10', '6 taksit', 'Ayrıcalık']);
   });
+});
+
+it('mağazaya bağlı olmayan ayrıcalık başlayınca listede görünür, mağaza aramasına karışmaz', () => {
+  const promise = make('soz', {
+    starts_on: '2027-01-10', ends_on: '2027-02-28', scope: { merchants: [], categories: [], all_merchants: true, channels: ['store', 'online'] },
+    eligibility: { any_card: ['teb-maximum'], networks: [], any_membership: [] },
+    participation: { required: true, channel: 'CEPTETEB Mobil', sms: null, code: null, paid_for: null },
+  }, 'perk');
+  expect([browse([promise], all, '2027-01-09').length, browse([promise], all, '2027-01-10').length]).toEqual([0, 1]);
+  const wallet = { cards: [{ id: 'teb-maximum', troy: false }], memberships: [] };
+  expect(findOffers([promise], { place: { merchantId: 'pelit', category: 'restoran' }, amount: 1000, channel: null, today: '2027-01-15', wallet }).perks).toEqual([]);
 });

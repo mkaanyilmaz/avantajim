@@ -166,7 +166,8 @@ export function findOffers(campaigns: Campaign[], q: Query): Results {
     const offer = toOffer(c, q, match === 'category', owned);
     const isInstallment = c.benefit.kind === 'installment';
 
-    if (c.benefit.kind === 'perk') { if (owned) r.perks.push(offer); continue; }
+    // Mağazaya bağlı olmayan ayrıcalık her aramada yinelenmesin; tüm kampanyalar sayfasında durur.
+    if (c.benefit.kind === 'perk') { if (owned && !c.scope.all_merchants) r.perks.push(offer); continue; }
     if (!(q.amount > 0)) continue;
 
     if (offer.gap > 0 && c.benefit.cumulative) {

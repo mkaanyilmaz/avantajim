@@ -40210,6 +40210,70 @@
    }
   },
   {
+   "id": "7ce930",
+   "title": "TEB Maximum: harcama sözüne 5.000 TL MaxiPuan",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "perk",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null
+     }
+    ],
+    "max_total": null,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [],
+    "all_merchants": true,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-maximum"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-10",
+   "ends_on": "2027-02-28",
+   "sources": [
+    {
+     "id": "harcama-sozu-5000",
+     "url": "https://www.teb.com.tr/sizin-icin/harcama-sozu-5000",
+     "seen_at": "2026-12-30"
+    }
+   ],
+   "notes": [
+    "12 ay boyunca ayda en az 50.000 TL harcama sözü verilir; puan hemen yüklenir.",
+    "Söz tutulmayan her ay için yaklaşık 416 TL geri alınır. Erken ayrılırsan kalan ayların payı tek seferde geri alınır.",
+    "Söz, CEPTETEB Mobil'de Kart İşlemleri altındaki Harcama Sözü menüsünden verilir."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
    "id": "739bda",
    "title": "Özdilekteyim: 350 TL Worldpuan",
    "bank": "Yapı Kredi",
@@ -49589,10 +49653,5 @@
    }
   }
  ],
- "unread": [
-  {
-   "title": "Sözünüze 5.000 TL Maxipuan",
-   "url": "https://www.teb.com.tr/sizin-icin/harcama-sozu-5000"
-  }
- ]
+ "unread": []
 }

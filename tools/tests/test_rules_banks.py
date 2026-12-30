@@ -57,5 +57,24 @@ class Garanti(unittest.TestCase):
         self.assertEqual((made, len(report["unread"])), ([], 1))
 
 
+class TebPromise(unittest.TestCase):
+    URL = "https://www.teb.com.tr/sizin-icin/harcama-sozu-6000"
+    TEXT = ("Paylaş. Fırsat TEB Maximum kredi kartı kullanıcılarını bekliyor. 12 ay boyunca aylık en az 60.000 TL harcama sözü verin, 6.000 TL MaxiPuan'ınız hemen kartınıza yüklensin. "
+            "Harcama Sözü menüsünden 10 Ocak 2027 - 28 Şubat 2027 tarihleri arasında harcama sözü verebilirsiniz. ")
+
+    def test_reward_and_clawback(self):
+        made, report = run(self.URL, "Sözünüze 6.000 TL Maxipuan", self.TEXT + "Her bir ay için karşılık gelen tutar yaklaşık 500 TL'dir.", "teb")
+        self.assertEqual(report["unread"], [])
+        r = made[0]
+        self.assertEqual((r["title"], r["benefit"]["kind"], r["starts_on"], r["ends_on"]), ("TEB Maximum: harcama sözüne 6.000 TL MaxiPuan", "perk", "2027-01-10", "2027-02-28"))
+        self.assertEqual(r["eligibility"]["any_card"], ["teb-maximum"])
+        self.assertIn("60.000 TL", r["notes"][0])
+        self.assertIn("500 TL geri alınır", r["notes"][1])
+
+    def test_missing_clawback_is_not_published(self):
+        made, report = run(self.URL, "Sözünüze 6.000 TL Maxipuan", self.TEXT, "teb")
+        self.assertEqual((made, len(report["unread"])), ([], 1))
+
+
 if __name__ == "__main__":
     unittest.main()
