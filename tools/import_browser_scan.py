@@ -25,6 +25,7 @@ MISSES = 3        # kampanya kaç başarılı taramada görünmezse gizlenir
 _M = "|".join(MONTHS)
 WORD_RANGE = re.compile(rf"(\d{{1,2}})(?:\s+({_M}))?(?:\s+(\d{{4}}))?\s*(?:[-–—]|ile|ila)\s*(\d{{1,2}})\s+({_M})\s+(\d{{4}})")
 NUM_RANGE = re.compile(r"(\d{1,2})[./](\d{1,2})[./](\d{4})\s*(?:[-–—]|ile|ila)\s*(\d{1,2})[./](\d{1,2})[./](\d{4})")
+CLOCK = re.compile(r"(\d{4})\s+(?:saat\s+)?\d{1,2}[:.]\d{2}(?=\s*(?:[-–—]|ile|ila))")  # "31 Aralık 2026 saat 09:00 – 1 Ocak 2027"
 UNTIL = re.compile(rf"(\d{{1,2}})\s+({_M})\s+(\d{{4}})[’'`]?\w*\s+(?:tarihine\s+|akşamına\s+)?kadar")
 AMOUNT = re.compile(r"(?<![\d.,])(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d{1,2}))?\s*(?:TL|₺)", re.I)
 PERCENT = re.compile(r"%\s?(\d{1,2}(?:,\d+)?)|(\d{1,2})\s?%")
@@ -53,7 +54,7 @@ def iso(y, m, d):
 
 def find_dates(text):
     """Metindeki ilk geçerli tarih aralığı; yoksa '... tarihine kadar'. Bulunamazsa boş kalır."""
-    t, found = lower(text), []
+    t, found = CLOCK.sub(r"\1", lower(text)), []
     for m in WORD_RANGE.finditer(t):
         d1, m1, y1, d2, m2, y2 = m.groups()
         a_month = MONTHS[m1 or m2]

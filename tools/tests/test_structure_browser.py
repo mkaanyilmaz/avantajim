@@ -30,6 +30,24 @@ class Structure(unittest.TestCase):
         self.assertNotIn("paraf-genc", r["eligibility"]["any_card"])
         self.assertEqual((r["starts_on"], r["ends_on"]), ("2026-12-01", "2026-12-31"))
 
+    def test_paraf_range_with_hours_and_total_in_parafpara(self):
+        made, *_ = run(PARAF + "kafe-ve-restoran/y.html", "31 Aralık – 1 Ocak tarihlerinde restoranlarda 1.000 TL ve üzeri her harcamaya 200 TL ParafPara!",
+                       "Kampanya, 31 Aralık 2026 saat 09:00 – 1 Ocak 2027 saat 23:59 arasında geçerlidir. Yurt içinde restoran ve kahve zincirlerinde tek seferde yapılacak"
+                       " 1.000 TL ve üzeri her harcamaya 200 TL, toplam 400 ParafPara verilecektir." + END)
+        self.assertEqual((made[0]["starts_on"], made[0]["ends_on"], made[0]["benefit"]["max_total"]), ("2026-12-31", "2027-01-01", 400))
+
+    def test_kuveytturk_discount_and_installments_are_two_records(self):
+        made, _, report = run("https://saglamkart.kuveytturk.com.tr/kampanyalar/m", "Monster Notebook’ta 10.000 TL’ye Varan İndirim ve 12 Taksit Fırsatı!",
+                              "Kuveyt Türk Troy bireysel kredi kartlarınızla 31 Aralık 2026 tarihine kadar yapacağınız 90.000 TL ile 120.000 TL arasındaki alışverişlerde 5.000 TL,"
+                              " 120.000 TL ve üzerindeki alışverişlerde ise 10.000 TL indirim fırsatı sizi bekliyor! İlk alışverişinizde 120.000 TL ve üzerine 10.000 TL indirim. 10.000 TL'ye varan indirime ek olarak 90.000 TL'ye kadar vade farksız 6 taksit,"
+                              " 90.000 TL ile 120.000 TL arasında vade farksız 9 taksit, 120.000 TL ve üzerindeki alışverişlerinizde ise vade farksız 12 taksit avantajı sizi bekliyor!"
+                              " Sadece Sağlam Kart Troy ve Miles&Smiles Troy kartlar ile yapılan taksitli işlemler kampanyaya dahildir. İndirim tutarı kart ekstresine yansıtılacaktır.", "kuveytturk")
+        self.assertEqual(report["unread"], [])
+        self.assertEqual([[(t["min_amount"], t.get("amount") or t["installments"]) for t in r["benefit"]["tiers"]] for r in made],
+                         [[(90000, 5000), (120000, 10000)], [(0, 6), (90000, 9), (120000, 12)]])
+        self.assertEqual([r["eligibility"]["networks"] for r in made], [["troy"], ["troy"]])
+        self.assertEqual(made[0]["benefit"]["kind"], "statement_credit")
+
     def test_unreadable_middle_tier_is_rejected(self):
         """Bankanın yazım hatası yüzünden kaybolan kademe sessizce atlanmaz."""
         made, _, report = run(PARAF + "market/b.html", "Fakir'de 10.000 TL'ye varan ParafPara",

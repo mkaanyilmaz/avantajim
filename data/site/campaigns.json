@@ -1,10 +1,10 @@
 {
- "as_of": "2026-12-30",
+ "as_of": "2026-12-31",
  "updated": {
-  "paraf": "2026-12-29",
-  "kuveytturk": "2026-12-29",
-  "denizbank": "2026-12-29",
-  "allianz": "2026-12-29",
+  "paraf": "2026-12-31",
+  "kuveytturk": "2026-12-31",
+  "denizbank": "2026-12-31",
+  "allianz": "2026-12-31",
   "garanti": "2026-12-30",
   "akbank": "2026-12-30",
   "axess": "2026-12-29",
@@ -12,8 +12,8 @@
   "world": "2026-12-30",
   "enpara": "2026-12-30",
   "getirfinans": "2026-12-30",
-  "trendyol": "2026-12-30",
-  "hepsiburada": "2026-12-30"
+  "trendyol": "2026-12-31",
+  "hepsiburada": "2026-12-31"
  },
  "currency": "TRY",
  "campaigns": [
@@ -83,7 +83,7 @@
     {
      "id": "yeni-yila-ozel-mobilya-dekorasyon-ve-yapi-marketi-alisverislerinize-7000-tlye-varan-parafpara",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/yeni-yila-ozel-mobilya-dekorasyon-ve-yapi-marketi-alisverislerinize-7000-tlye-varan-parafpara.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -146,7 +146,7 @@
     {
      "id": "paraf-premium-ile-pelitte-yuzde20-indirim1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-pelitte-yuzde20-indirim1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -216,7 +216,7 @@
     {
      "id": "vestelde-7-aya-varan-taksit-firsati",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/vestelde-7-aya-varan-taksit-firsati.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -304,7 +304,7 @@
     {
      "id": "paraflytravelcomda-15000tlye-varan-indirim-kodu-veya-pesin-odemede-yuzde8-indirim21",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/seyahat/paraflytravelcomda-15000tlye-varan-indirim-kodu-veya-pesin-odemede-yuzde8-indirim21.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -378,7 +378,7 @@
     {
      "id": "digiturkte-1000tl-parafpara",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/digiturkte-1000tl-parafpara.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -450,7 +450,7 @@
     {
      "id": "n11de-pesin-fiyatina-3-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/e-ticaret/n11de-pesin-fiyatina-3-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -526,7 +526,7 @@
     {
      "id": "paraf-troy-kartlara-ozel-secili-sektorlerde-400tlye-varan-indirim-kampanyasi1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-troy-kartlara-ozel-secili-sektorlerde-400tlye-varan-indirim-kampanyasi1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -597,7 +597,7 @@
     {
      "id": "gurgenclerde-pesin-fiyatina-9-aya-varan-taksit2",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/gurgenclerde-pesin-fiyatina-9-aya-varan-taksit2.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -667,7 +667,7 @@
     {
      "id": "paraf-mastercard-sahiplerine-lcwaikiki-mobil-uygulamasi-ve-wwwlcwcom-da-3000-tl-ve-uzeri-siparislerde-500-tl-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/paraf-mastercard-sahiplerine-lcwaikiki-mobil-uygulamasi-ve-wwwlcwcom-da-3000-tl-ve-uzeri-siparislerde-500-tl-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -736,7 +736,7 @@
     {
      "id": "masterpasse-kayitli-paraf-mastercard-sahiplerine-pamukkale-turizmde-600-tlye-varan-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/seyahat/masterpasse-kayitli-paraf-mastercard-sahiplerine-pamukkale-turizmde-600-tlye-varan-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -799,7 +799,7 @@
     {
      "id": "silver-logolu-mastercard-sahiplerine-ozel-galataportta-otopark-1tl",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/silver-logolu-mastercard-sahiplerine-ozel-galataportta-otopark-1tl.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -868,7 +868,7 @@
     {
      "id": "elektrikli-arac-sarj-istasyonu-harcamalariniza-450-tl-parafpara11",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/akaryakit/elektrikli-arac-sarj-istasyonu-harcamalariniza-450-tl-parafpara11.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -931,7 +931,7 @@
     {
      "id": "paraf-premiumdan-amazon-prime-uyeligi-hediye",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/e-ticaret/paraf-premiumdan-amazon-prime-uyeligi-hediye.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -1003,7 +1003,7 @@
     {
      "id": "damat-tweende-2000-tl-parafpara21",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/damat-tweende-2000-tl-parafpara21.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -1065,7 +1065,7 @@
     {
      "id": "paraf-premiumdan-tabii-uyeligi-hediye1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/paraf-premiumdan-tabii-uyeligi-hediye1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -1137,7 +1137,7 @@
     {
      "id": "ds-damatta-1000tl-parafpara-agustos111",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/ds-damatta-1000tl-parafpara-agustos111.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -1208,7 +1208,7 @@
     {
      "id": "adv-magazalarinda-1000-tl-parafpara11111",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/adv-magazalarinda-1000-tl-parafpara11111.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -1279,7 +1279,7 @@
     {
      "id": "alfemoda-pesin-fiyatina-8-taksit-kampanyasi",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/alfemoda-pesin-fiyatina-8-taksit-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -1351,7 +1351,7 @@
     {
      "id": "paraf-mastercard-sahiplerine-yemeksepetinde-600-tl-ve-uzeri-siparislerde-150-tl-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-mastercard-sahiplerine-yemeksepetinde-600-tl-ve-uzeri-siparislerde-150-tl-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -1436,7 +1436,7 @@
     {
      "id": "secili-eticaret-alisverislerinize-8000tlye-varan-parafpara1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/e-ticaret/secili-eticaret-alisverislerinize-8000tlye-varan-parafpara1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -1509,7 +1509,7 @@
     {
      "id": "karacada-pesin-fiyatina-3-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/karacada-pesin-fiyatina-3-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -1581,7 +1581,7 @@
     {
      "id": "paraf-ile-ider-mobilyada-yedi-taksite-yuzde-on-bes-indirim1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/paraf-ile-ider-mobilyada-yedi-taksite-yuzde-on-bes-indirim1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -1656,7 +1656,7 @@
     {
      "id": "demirdokumde-9-aya-varan-taksit-ve-3000tl-parafpara2112",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/demirdokumde-9-aya-varan-taksit-ve-3000tl-parafpara2112.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -1724,7 +1724,7 @@
     {
      "id": "ejder-turizmde-10000tl-parafpara",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/seyahat/ejder-turizmde-10000tl-parafpara.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -1795,7 +1795,7 @@
     {
      "id": "ozdilek-magazalarinda-6-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/ozdilek-magazalarinda-6-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -1867,7 +1867,7 @@
     {
      "id": "vaillantta-9aya-varan-taksit-ve-3000-tl-parafpara2",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/vaillantta-9aya-varan-taksit-ve-3000-tl-parafpara2.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -1932,7 +1932,7 @@
     {
      "id": "aytemizden-paraf-esnaf-kartlara-ozel-yuzde-4-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/akaryakit/aytemizden-paraf-esnaf-kartlara-ozel-yuzde-4-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -2007,7 +2007,7 @@
     {
      "id": "paraf-ile-viessmannda-12-taksit-ve-5000tlye-varan-parafpara1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/paraf-ile-viessmannda-12-taksit-ve-5000tlye-varan-parafpara1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -2077,7 +2077,7 @@
     {
      "id": "schaferda-vade-farksiz-9-aya-varan-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/schaferda-vade-farksiz-9-aya-varan-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -2153,7 +2153,7 @@
     {
      "id": "secili-eticaret-alisverislerinize-2000tlye-varan-parafpara211",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/e-ticaret/secili-eticaret-alisverislerinize-2000tlye-varan-parafpara211.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -2224,7 +2224,7 @@
     {
      "id": "barbour-magazalarinda-3000-tl-parafpara1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/barbour-magazalarinda-3000-tl-parafpara1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -2294,7 +2294,7 @@
     {
      "id": "durumlede-150tl-indirim1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/durumlede-150tl-indirim1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -2355,7 +2355,7 @@
     {
      "id": "anadolu-lezzetleri-kampanyasi",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/anadolu-lezzetleri-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -2418,7 +2418,7 @@
     {
      "id": "anadolu-lezzetleri-kampanyasi1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/anadolu-lezzetleri-kampanyasi1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -2492,7 +2492,7 @@
     {
      "id": "paraf-ile-incehesapcomda-secili-urunlerde-pesin-fiyatina-6-aya-varan-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/e-ticaret/paraf-ile-incehesapcomda-secili-urunlerde-pesin-fiyatina-6-aya-varan-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -2563,7 +2563,7 @@
     {
      "id": "casper-comtrde-pesin-fiyatina-6-taksit1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/casper-comtrde-pesin-fiyatina-6-taksit1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -2634,7 +2634,7 @@
     {
      "id": "jimmy-keyde-3-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/jimmy-keyde-3-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -2702,7 +2702,7 @@
     {
      "id": "paraf-ile-lastikparkta-pesin-fiyatina-6-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/otomotiv/paraf-ile-lastikparkta-pesin-fiyatina-6-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -2773,7 +2773,7 @@
     {
      "id": "paraf-ile-copada-1500-tl-parafpara-ve-sade-farksiz-12-taksit31",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/paraf-ile-copada-1500-tl-parafpara-ve-sade-farksiz-12-taksit31.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -2844,7 +2844,7 @@
     {
      "id": "oxxoda-4-taksit-firsati",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/oxxoda-4-taksit-firsati.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -2915,7 +2915,7 @@
     {
      "id": "paraf-ile-vatanda-pesin-fiyatina-6-aya-varan-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/paraf-ile-vatanda-pesin-fiyatina-6-aya-varan-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -2985,7 +2985,7 @@
     {
      "id": "nezihde-pesin-fiyatina-2-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/egitim-kirtasiye/nezihde-pesin-fiyatina-2-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -3066,7 +3066,7 @@
     {
      "id": "trendyolda-pesin-fiyatina-9-aya-varan-taksit4",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/e-ticaret/trendyolda-pesin-fiyatina-9-aya-varan-taksit4.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -3133,13 +3133,13 @@
     "code": "TROY200",
     "paid_for": null
    },
-   "starts_on": "2026-12-01",
+   "starts_on": "2026-11-25",
    "ends_on": "2026-12-31",
    "sources": [
     {
      "id": "paraf-troy-kartla-dr-da-1000tl-ve-uzeri-alisverislerinize-200tl-toplamda-1000tl--indirim1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/egitim-kirtasiye/paraf-troy-kartla-dr-da-1000tl-ve-uzeri-alisverislerinize-200tl-toplamda-1000tl--indirim1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -3202,7 +3202,7 @@
     {
      "id": "paraf-platinum-ile-evurla-burgerde-yuzde10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-evurla-burgerde-yuzde10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -3265,7 +3265,7 @@
     {
      "id": "paraf-platinum-ile-kiffte-yuzde10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-kiffte-yuzde10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -3328,7 +3328,7 @@
     {
      "id": "paraf-premium-ile-kiffte-yuzde20-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-kiffte-yuzde20-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -3390,7 +3390,7 @@
     {
      "id": "paraf-premium-ile-diecide-yuzde20-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-diecide-yuzde20-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -3454,7 +3454,7 @@
     {
      "id": "paraf-platinum-ile-diecide-yuzde-10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-diecide-yuzde-10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -3519,7 +3519,7 @@
     {
      "id": "paraf-premium-ile-evurla-burgerde-yuzde20-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-evurla-burgerde-yuzde20-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -3582,7 +3582,7 @@
     {
      "id": "paraf-premium-ile-karargah-urlada-yuzde-20-indirim1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-karargah-urlada-yuzde-20-indirim1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -3645,7 +3645,7 @@
     {
      "id": "paraf-platinum-ile-karargah-urlada-yuzde-10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-karargah-urlada-yuzde-10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -3708,7 +3708,7 @@
     {
      "id": "paraf-platinum-ile-gumruk-urlada-yuzde-10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-gumruk-urlada-yuzde-10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -3771,7 +3771,7 @@
     {
      "id": "paraf-premium-ile-gumruk-urlada-yuzde-20-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-gumruk-urlada-yuzde-20-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -3834,7 +3834,7 @@
     {
      "id": "paraf-platinum-ile-takanikte-yuzde-10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-takanikte-yuzde-10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -3897,7 +3897,7 @@
     {
      "id": "paraf-premium-ile-takanikte-yuzde-20-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-takanikte-yuzde-20-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -3960,7 +3960,7 @@
     {
      "id": "paraf-premium-ile-villa-bosphorusta-yuzde20-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-villa-bosphorusta-yuzde20-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -4023,7 +4023,7 @@
     {
      "id": "paraf-platinum-ile-villa-bosphorusta-yuzde10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-villa-bosphorusta-yuzde10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -4086,7 +4086,7 @@
     {
      "id": "paraf-premium-ile-soireede-yuzde-20-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-soireede-yuzde-20-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -4149,7 +4149,7 @@
     {
      "id": "paraf-platinum-ile-soireede-yuzde-10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-soireede-yuzde-10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -4224,7 +4224,7 @@
     {
      "id": "hepsiburadada-pesin-fiyatina-6-aya-varan-taksit21",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/e-ticaret/hepsiburadada-pesin-fiyatina-6-aya-varan-taksit21.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -4289,7 +4289,7 @@
     {
      "id": "paraf-platinum-ile-Lokanta-Mini-de-yuzde-10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-Lokanta-Mini-de-yuzde-10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -4352,7 +4352,7 @@
     {
      "id": "paraf-premium-ile-lokanta-mini-de-yuzde-20-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-lokanta-mini-de-yuzde-20-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -4415,7 +4415,7 @@
     {
      "id": "paraf-premium-ile-okapi-suiteste-yuzde-20-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/seyahat/paraf-premium-ile-okapi-suiteste-yuzde-20-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -4478,7 +4478,7 @@
     {
      "id": "paraf-platinum-ile-okapi-suiteste-yuzde-10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/seyahat/paraf-platinum-ile-okapi-suiteste-yuzde-10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -4540,7 +4540,7 @@
     {
      "id": "paraf-premium-ile-bigchefste-yuzde20-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-bigchefste-yuzde20-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -4604,7 +4604,7 @@
     {
      "id": "paraf-platinum-ile-big-chefste-yuzde-10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-big-chefste-yuzde-10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -4669,7 +4669,7 @@
     {
      "id": "platinum-kartlar-ile-remi-de-yuzde-10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/platinum-kartlar-ile-remi-de-yuzde-10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -4732,7 +4732,7 @@
     {
      "id": "paraf-premium-ile-remi-de-yuzde-20-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-remi-de-yuzde-20-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -4795,7 +4795,7 @@
     {
      "id": "paraf-premium-ile-beyaz-firinda-yuzde-20-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-beyaz-firinda-yuzde-20-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -4860,7 +4860,7 @@
     {
      "id": "paraf-platinum-ile-beyaz-firinda-yuzde-10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-beyaz-firinda-yuzde-10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -4940,7 +4940,7 @@
     {
      "id": "amazon-com-trde-pesin-fiyatina-9-aya-varan-taksit-firsati1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/e-ticaret/amazon-com-trde-pesin-fiyatina-9-aya-varan-taksit-firsati1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -5004,7 +5004,7 @@
     {
      "id": "paraf-premium-ile-cookshop-arka-bahcede-yuzde20-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-cookshop-arka-bahcede-yuzde20-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -5069,7 +5069,7 @@
     {
      "id": "paraf-platinum-ile-cookshop-arka-bahcede-yuzde10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-cookshop-arka-bahcede-yuzde10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -5134,7 +5134,7 @@
     {
      "id": "paraf-platinum-ile-magnolia-shopta-yuzde10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-magnolia-shopta-yuzde10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -5199,7 +5199,7 @@
     {
      "id": "paraf-premium-ile-magnolia-shopta-yuzde20-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-magnolia-shopta-yuzde20-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -5264,7 +5264,7 @@
     {
      "id": "paraf-platinum-ile-cookshopta-yuzde-10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-cookshopta-yuzde-10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -5329,7 +5329,7 @@
     {
      "id": "paraf-premium-ile-cookshopta-yuzde20-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-cookshopta-yuzde20-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -5395,7 +5395,7 @@
     {
      "id": "paraf-premium-ile-nebyan-dogal-magazalarinda-yuzde20-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-nebyan-dogal-magazalarinda-yuzde20-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -5460,7 +5460,7 @@
     {
      "id": "paraf-platinum-ile-nebyan-dogal-magazalarinda-yuzde10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-nebyan-dogal-magazalarinda-yuzde10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -5525,7 +5525,7 @@
     {
      "id": "paraf-premium-ile-sahan-restaurantta-yuzde20-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-sahan-restaurantta-yuzde20-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -5590,7 +5590,7 @@
     {
      "id": "paraf-platinum-ile-sahan-restaurantta-yuzde10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-sahan-restaurantta-yuzde10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -5655,7 +5655,7 @@
     {
      "id": "paraf-premium-ile-tavaci-recep-ustada-yuzde20-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-tavaci-recep-ustada-yuzde20-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -5720,7 +5720,7 @@
     {
      "id": "paraf-platinum-ile-tavaci-recep-ustada-yuzde10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-tavaci-recep-ustada-yuzde10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -5784,7 +5784,7 @@
     {
      "id": "paraf-premium-ile-kaen-sushide-yuzde20-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-kaen-sushide-yuzde20-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -5848,7 +5848,7 @@
     {
      "id": "paraf-platinum-ile-kaen-sushide-yuzde10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-kaen-sushide-yuzde10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -5912,7 +5912,7 @@
     {
      "id": "paraf-premium-ile-bedri-ustada-yuzde20-indirim1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-bedri-ustada-yuzde20-indirim1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -5976,7 +5976,7 @@
     {
      "id": "paraf-platinum-ile-bedri-ustada-yuzde10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-bedri-ustada-yuzde10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -6042,7 +6042,7 @@
     {
      "id": "silver-logolu-mastercadiniza-ozel-sabiha-gokcen-havalimaninda-always-hizli-gecis-ucretsiz",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/silver-logolu-mastercadiniza-ozel-sabiha-gokcen-havalimaninda-always-hizli-gecis-ucretsiz.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -6114,7 +6114,7 @@
     {
      "id": "yeni-yila-ozel-market-alisverislerinize-toplam-2000-tlye-varan-parafpara",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/market/yeni-yila-ozel-market-alisverislerinize-toplam-2000-tlye-varan-parafpara.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -6186,7 +6186,7 @@
     {
      "id": "monster-notebookta-10000-tl-parafpara21",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/monster-notebookta-10000-tl-parafpara21.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -6262,7 +6262,7 @@
     {
      "id": "ikeada-taksit-kampanyasi",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/ikeada-taksit-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -6338,7 +6338,7 @@
     {
      "id": "madame-cocoda-400-tl-parafpara1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/madame-cocoda-400-tl-parafpara1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -6410,7 +6410,7 @@
     {
      "id": "gratiste-250tl-parafpara-firsati",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/gratiste-250tl-parafpara-firsati.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -6479,7 +6479,7 @@
     {
      "id": "so-chicte-3000tl-ve-uzeri-ilk-alisverisinize-500tl-indirim2",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/so-chicte-3000tl-ve-uzeri-ilk-alisverisinize-500tl-indirim2.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -6550,7 +6550,7 @@
     {
      "id": "saatvesaatte-pesin-fiyatina-5-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/saatvesaatte-pesin-fiyatina-5-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -6624,7 +6624,7 @@
     {
      "id": "gustoda-1000tl-parafpara",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/gustoda-1000tl-parafpara.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -6695,7 +6695,7 @@
     {
      "id": "vakkoda-4-taksit-firsati1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/vakkoda-4-taksit-firsati1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -6765,7 +6765,7 @@
     {
      "id": "beymende-4-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/beymende-4-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -6837,7 +6837,7 @@
     {
      "id": "yeni-yila-ozel-market-alisverislerinize-1000tl-parafpara1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/market/yeni-yila-ozel-market-alisverislerinize-1000tl-parafpara1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -6908,7 +6908,7 @@
     {
      "id": "atasun-optikte-7500-tl-ve-uzeri-ilk-gunes-gozlugu-alisverisinize-500-tl-parafpara",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/atasun-optikte-7500-tl-ve-uzeri-ilk-gunes-gozlugu-alisverisinize-500-tl-parafpara.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -6985,7 +6985,7 @@
     {
      "id": "paraf-ile-fakirde-3000-tlye-varan-parafpara",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/paraf-ile-fakirde-3000-tlye-varan-parafpara.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -7063,7 +7063,7 @@
     {
      "id": "ucak-bileti-harcamalariniza-2250-tlye-varan-parafpara111",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/seyahat/ucak-bileti-harcamalariniza-2250-tlye-varan-parafpara111.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -7143,7 +7143,7 @@
     {
      "id": "seyahat-konaklama-ve-arac-kiralama-harcamalariniza-3500tl-parafpara411",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/seyahat/seyahat-konaklama-ve-arac-kiralama-harcamalariniza-3500tl-parafpara411.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -7230,7 +7230,7 @@
     {
      "id": "touristica-com-tr-de-8500tlye-varan-parafpara-ve-pesin-fiyatina-9-taksit-agustos111",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/seyahat/touristica-com-tr-de-8500tlye-varan-parafpara-ve-pesin-fiyatina-9-taksit-agustos111.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -7313,7 +7313,7 @@
     {
      "id": "yurt-disi-alisverislerinize-10000tlye-varan-parafpara1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/yurt-disi/yurt-disi-alisverislerinize-10000tlye-varan-parafpara1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -7380,7 +7380,7 @@
     {
      "id": "yurt-disi-online-alisverislerinize-750-tl-parafpara11",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/yurt-disi/yurt-disi-online-alisverislerinize-750-tl-parafpara11.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -7449,7 +7449,7 @@
     {
      "id": "veteriner-ve-pet-shop-harcamalariniza-ozel-600tl-parafpara2",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/veteriner-ve-pet-shop-harcamalariniza-ozel-600tl-parafpara2.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -7511,7 +7511,7 @@
     {
      "id": "premiuma-ozel-yurt-disi-online-alisverislerinize-3000-tl-parafpara1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/yurt-disi/premiuma-ozel-yurt-disi-online-alisverislerinize-3000-tl-parafpara1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -7578,7 +7578,7 @@
     {
      "id": "yurt-disi-online-seyahat-alisverislerinize-1500tl-parafpara11",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/yurt-disi/yurt-disi-online-seyahat-alisverislerinize-1500tl-parafpara11.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -7654,7 +7654,7 @@
     {
      "id": "yeni-yila-ozel-giyim-optik-ve-saat-alisverislerinize-3000tlye-varan-parafpara",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/yeni-yila-ozel-giyim-optik-ve-saat-alisverislerinize-3000tlye-varan-parafpara.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -7721,7 +7721,7 @@
     {
      "id": "premiuma-ozel-yurtdisi-online-seyahat-alisverislerinize-6000tlye-varan-parafpara11",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/yurt-disi/premiuma-ozel-yurtdisi-online-seyahat-alisverislerinize-6000tlye-varan-parafpara11.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -7789,7 +7789,7 @@
     {
      "id": "paraf-premium-troy-ile-yakit-harcamalarinda-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/akaryakit/paraf-premium-troy-ile-yakit-harcamalarinda-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -7860,7 +7860,7 @@
     {
      "id": "app-store-harcamalariniza-100-tl-parafpara2211",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/app-store-harcamalariniza-100-tl-parafpara2211.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -7931,7 +7931,7 @@
     {
      "id": "akaryakit-harcamalariniza-450-parafpara1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/akaryakit/akaryakit-harcamalariniza-450-parafpara1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -8002,7 +8002,7 @@
     {
      "id": "porlandda-pesin-fiyatina-3-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/porlandda-pesin-fiyatina-3-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -8083,7 +8083,7 @@
     {
      "id": "otomotiv-lastik-yedek-parca-ve-arac-bakim-harcamalariniza-1500tlye-varan-parafpara21",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/otomotiv/otomotiv-lastik-yedek-parca-ve-arac-bakim-harcamalariniza-1500tlye-varan-parafpara21.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -8156,7 +8156,7 @@
     {
      "id": "parafa-ozel-budgetta-yuzde33-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/otomotiv/parafa-ozel-budgetta-yuzde33-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -8224,7 +8224,7 @@
     {
      "id": "paraf-esnafa-ozel-budgetta-yuzde33-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/otomotiv/paraf-esnafa-ozel-budgetta-yuzde33-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -8295,7 +8295,7 @@
     {
      "id": "paraf-ile-madame-coco-magazalarinda-pesin-fiyatina-3-taksit-firsati",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/paraf-ile-madame-coco-magazalarinda-pesin-fiyatina-3-taksit-firsati.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -8368,7 +8368,7 @@
     {
      "id": "konfor-mobilyada-pesin-fiyatina-9-taksit1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/konfor-mobilyada-pesin-fiyatina-9-taksit1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -8445,7 +8445,7 @@
     {
      "id": "yeni-yila-ozel-giyim-ve-kozmetik-alisverislerinize-2500tl-parafpara",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/yeni-yila-ozel-giyim-ve-kozmetik-alisverislerinize-2500tl-parafpara.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -8514,7 +8514,7 @@
     {
      "id": "bambi-yatakta-pesin-fiyatina-9-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/bambi-yatakta-pesin-fiyatina-9-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -8584,7 +8584,7 @@
     {
      "id": "paraf-ile-lastikcim-com-da-pesin-fiyatina-6-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/otomotiv/paraf-ile-lastikcim-com-da-pesin-fiyatina-6-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -8654,7 +8654,7 @@
     {
      "id": "paraf-ile-goodyearda-pesin-fiyatina-6-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/otomotiv/paraf-ile-goodyearda-pesin-fiyatina-6-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -8719,7 +8719,7 @@
     {
      "id": "silver-logolu-paraf-premium-mastercard-sahiplerine-yurt-disi-otel-harcamalarinda-yuzde10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/seyahat/silver-logolu-paraf-premium-mastercard-sahiplerine-yurt-disi-otel-harcamalarinda-yuzde10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -8800,7 +8800,7 @@
     {
      "id": "metatechtrde-pesin-fiyatina-6-taksit-ve-6000tl-ye-varan-parafpara1111",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/metatechtrde-pesin-fiyatina-6-taksit-ve-6000tl-ye-varan-parafpara1111.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -8877,7 +8877,7 @@
     {
      "id": "schaferda-1000tl-ye-varan-parafpara",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/schaferda-1000tl-ye-varan-parafpara.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -8947,7 +8947,7 @@
     {
      "id": "zsa-zsa-zsu-magazalarinda-6-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/zsa-zsa-zsu-magazalarinda-6-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -9020,7 +9020,7 @@
     {
      "id": "pttavmcomda-pesin-fiyatina-3-taksit-firsati11",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/e-ticaret/pttavmcomda-pesin-fiyatina-3-taksit-firsati11.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -9093,7 +9093,7 @@
     {
      "id": "mielede-pesin-fiyatina-6-taksit-firsati",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/mielede-pesin-fiyatina-6-taksit-firsati.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -9167,7 +9167,7 @@
     {
      "id": "yeni-yila-ozel-kozmetik-guzellik-salonu-ve-kuafor-harcamalariniza-1250tlye-varan-parafpara",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/yeni-yila-ozel-kozmetik-guzellik-salonu-ve-kuafor-harcamalariniza-1250tlye-varan-parafpara.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -9242,7 +9242,7 @@
     {
      "id": "pazaramada-pesin-fiyatina-6-taksit1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/e-ticaret/pazaramada-pesin-fiyatina-6-taksit1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -9312,7 +9312,7 @@
     {
      "id": "istanbul-resim-ve-heykel-muzesi-girisi-paraftan-hediye",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/istanbul-resim-ve-heykel-muzesi-girisi-paraftan-hediye.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -9377,7 +9377,7 @@
     {
      "id": "paraf-premium-ile-nextplusta-yuzde50-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/paraf-premium-ile-nextplusta-yuzde50-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -9448,7 +9448,7 @@
     {
      "id": "ipekyolda-4-taksit-firsati",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/ipekyolda-4-taksit-firsati.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -9519,7 +9519,7 @@
     {
      "id": "twistte-4-taksit-firsati",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/twistte-4-taksit-firsati.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -9589,7 +9589,7 @@
     {
      "id": "damat-tweende-6-aya-varan-taksit-firsati",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/damat-tweende-6-aya-varan-taksit-firsati.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -9659,7 +9659,7 @@
     {
      "id": "ds-damatta-6-aya-varan-taksit-firsati",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/ds-damatta-6-aya-varan-taksit-firsati.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -9729,7 +9729,7 @@
     {
      "id": "us-polo-assn-de-5-taksit-firsati",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/us-polo-assn-de-5-taksit-firsati.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -9799,7 +9799,7 @@
     {
      "id": "beymen-clubda-4-taksit-firsati",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/beymen-clubda-4-taksit-firsati.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -9869,7 +9869,7 @@
     {
      "id": "yeni-yila-ozel-kitap-kirtasiye-ve-oyuncak-alisverislerinize-1000tl-parafpara-mobil-qr-ile-odemelerinize-1500-tl-ye-varan-parafpara",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/egitim-kirtasiye/yeni-yila-ozel-kitap-kirtasiye-ve-oyuncak-alisverislerinize-1000tl-parafpara-mobil-qr-ile-odemelerinize-1500-tl-ye-varan-parafpara.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -9939,7 +9939,7 @@
     {
      "id": "paraf-ile-cacharelde-5-taksit-firsati",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/paraf-ile-cacharelde-5-taksit-firsati.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -10009,7 +10009,7 @@
     {
      "id": "pierre-cardinde-5-taksit-firsati",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/pierre-cardinde-5-taksit-firsati.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -10080,7 +10080,7 @@
     {
      "id": "divaresede-4-taksit-firsati",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/divaresede-4-taksit-firsati.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -10151,7 +10151,7 @@
     {
      "id": "ramseyde-bes-taksit-firsati",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/ramseyde-bes-taksit-firsati.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -10222,7 +10222,7 @@
     {
      "id": "networkte-4-taksit-firsati",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/networkte-4-taksit-firsati.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -10292,7 +10292,7 @@
     {
      "id": "kipte-5-taksit-firsati",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/kipte-5-taksit-firsati.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -10363,7 +10363,7 @@
     {
      "id": "evideada-4-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/evideada-4-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -10434,7 +10434,7 @@
     {
      "id": "a101de-pesin-fiyatina-6-aya-varan-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/market/a101de-pesin-fiyatina-6-aya-varan-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -10497,7 +10497,7 @@
     {
      "id": "paraf-premium-ile-batis-dukkanda-yuzde20-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-premium-ile-batis-dukkanda-yuzde20-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -10560,7 +10560,7 @@
     {
      "id": "paraf-platinum-ile-batis-dukkanda-yuzde10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-batis-dukkanda-yuzde10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -10640,7 +10640,7 @@
     {
      "id": "yeni-yila-ozel-beyaz-esya-elektronik-ve-bilgisayar-alisverislerinize-5000tl-tlye-varan-parafpara-mobil-qr-ile-odemelerinize-1500-tl-ye-varan-parafpara1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/yeni-yila-ozel-beyaz-esya-elektronik-ve-bilgisayar-alisverislerinize-5000tl-tlye-varan-parafpara-mobil-qr-ile-odemelerinize-1500-tl-ye-varan-parafpara1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -10704,7 +10704,7 @@
     {
      "id": "silver-logolu-mastercardiniza-sabiha-gokcen-havalimani-ic-hatlar-terminalinde-hizli-gecis-ucretsiz",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/seyahat/silver-logolu-mastercardiniza-sabiha-gokcen-havalimani-ic-hatlar-terminalinde-hizli-gecis-ucretsiz.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -10765,7 +10765,7 @@
     {
      "id": "paraflytravelcomda-uceti-bileti-alisverisine-2500tl-arac-kiralamaya-5000tl-ve-otobus-biletinde-50tlye-varan-indirim1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/seyahat/paraflytravelcomda-uceti-bileti-alisverisine-2500tl-arac-kiralamaya-5000tl-ve-otobus-biletinde-50tlye-varan-indirim1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -10829,7 +10829,7 @@
     {
      "id": "touristicada-paraf-degerlimize-ozel-2000tl-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/seyahat/touristicada-paraf-degerlimize-ozel-2000tl-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -10892,7 +10892,7 @@
     {
      "id": "paraf-premiuma-ozel-yolcu360tan-yurt-ici-arac-kiralamalarina-net-yuzde15-indirim-ustelik-pesin-fiyatina-3-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/otomotiv/paraf-premiuma-ozel-yolcu360tan-yurt-ici-arac-kiralamalarina-net-yuzde15-indirim-ustelik-pesin-fiyatina-3-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -10961,7 +10961,7 @@
     {
      "id": "parafa-ozel-yolcu360ta-yurt-ici-arac-kiralamalarina-net-yuzde10-indirim-ustelik-pesin-fiyatina-3-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/otomotiv/parafa-ozel-yolcu360ta-yurt-ici-arac-kiralamalarina-net-yuzde10-indirim-ustelik-pesin-fiyatina-3-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -11025,7 +11025,7 @@
     {
      "id": "paraf-premiuma-ozel-yolcu360ta-yurt-disi-arac-kiralamalarina-net-yuzde20-indirim-ustelik-pesin-fiyatina-3-taksit-temmuz11",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/otomotiv/paraf-premiuma-ozel-yolcu360ta-yurt-disi-arac-kiralamalarina-net-yuzde20-indirim-ustelik-pesin-fiyatina-3-taksit-temmuz11.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -11093,7 +11093,7 @@
     {
      "id": "parafa-ozel-yolcu360ta-yurt-disi-arac-kiralamalarina-net-yuzde15-indirim-ustelik-pesin-fiyatina-3-taksit-temmuz1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/otomotiv/parafa-ozel-yolcu360ta-yurt-disi-arac-kiralamalarina-net-yuzde15-indirim-ustelik-pesin-fiyatina-3-taksit-temmuz1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -11166,7 +11166,7 @@
     {
      "id": "dysonda-pesin-fiyatina-9-aya-varan-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/dysonda-pesin-fiyatina-9-aya-varan-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -11237,7 +11237,7 @@
     {
      "id": "adv-magazalarinda-6-aya-varan-taksit-firsati",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/adv-magazalarinda-6-aya-varan-taksit-firsati.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -11308,7 +11308,7 @@
     {
      "id": "troy-appleda-vade-farksiz-5-aya-varan-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/troy-appleda-vade-farksiz-5-aya-varan-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -11383,7 +11383,7 @@
     {
      "id": "yeni-yila-ozel-mobilya-dekorasyon-ve-yapi-marketi-alisverislerinize-1500-tlye-varan-parafpara",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/yeni-yila-ozel-mobilya-dekorasyon-ve-yapi-marketi-alisverislerinize-1500-tlye-varan-parafpara.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -11454,7 +11454,7 @@
     {
      "id": "vakkoramada-4-taksit-firsati",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/vakkoramada-4-taksit-firsati.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -11523,7 +11523,7 @@
     {
      "id": "nocturne-magazalarinda-4-taksit-firsati",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/nocturne-magazalarinda-4-taksit-firsati.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -11594,7 +11594,7 @@
     {
      "id": "yatasta-pesin-fiyatina-8-taksit-",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/yatasta-pesin-fiyatina-8-taksit-.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -11667,7 +11667,7 @@
     {
      "id": "itopyada-vade-farksiz-6-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/itopyada-vade-farksiz-6-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -11738,7 +11738,7 @@
     {
      "id": "yargici-4-taksit-firsati",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/giyim-kozmetik-ve-aksesuar/yargici-4-taksit-firsati.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -11823,7 +11823,7 @@
     {
      "id": "monster-notebookta-pesin-fiyatina-12-aya-varan-taksit1",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/beyaz-esya-ve-elektronik/monster-notebookta-pesin-fiyatina-12-aya-varan-taksit1.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -11891,7 +11891,7 @@
     {
      "id": "koctasta-10000-tl-uzeri-alisverise-pesin-fiyatina-5-taksit",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/mobilya-ve-dekorasyon/koctasta-10000-tl-uzeri-alisverise-pesin-fiyatina-5-taksit.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -11956,7 +11956,76 @@
     {
      "id": "paraf-platinum-ile-pelitte-yuzde10-indirim",
      "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/paraf-platinum-ile-pelitte-yuzde10-indirim.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "a3143d",
+   "title": "Restoran: 400 TL'ye varan ParafPara",
+   "bank": "Halkbank",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 1000,
+      "max_amount": null,
+      "amount": 200
+     }
+    ],
+    "max_total": 400,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "restoran"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "paraf",
+     "paraf-premium",
+     "paraf-platinum",
+     "parafly",
+     "paraf-kadin",
+     "paraf-degerlimiz",
+     "paraf-dogal"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "Paraf Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-31",
+   "ends_on": "2027-01-01",
+   "sources": [
+    {
+     "id": "yeni-yil-restoran-harcamalariniza-400tlye-varan-parafpara",
+     "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/yeni-yil-restoran-harcamalariniza-400tlye-varan-parafpara.html",
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -12018,7 +12087,7 @@
     {
      "id": "akaryakitta-900-tlye-varan-indirim-3182",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/akaryakitta-900-tlye-varan-indirim-3182",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -12084,7 +12153,7 @@
     {
      "id": "vatan-bilgisayar-ile-vade-farksiz-3-taksit-firsati-2598",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/vatan-bilgisayar-ile-vade-farksiz-3-taksit-firsati-2598",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -12150,7 +12219,7 @@
     {
      "id": "kuveyt-turklulere-windy-carda-30-indirim-firsati-3146",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/kuveyt-turklulere-windy-carda-30-indirim-firsati-3146",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -12229,7 +12298,7 @@
     {
      "id": "monsterdan-2000-tl-indirim-2748",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/monsterdan-2000-tl-indirim-2748",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-30"
     }
    ],
    "notes": [],
@@ -12296,7 +12365,7 @@
     {
      "id": "wome-deluxe-hotelde-9-aya-varan-taksit-firsati-2890",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/wome-deluxe-hotelde-9-aya-varan-taksit-firsati-2890",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -12363,7 +12432,7 @@
     {
      "id": "gurgenclerde-magazalara-ozel-12-taksit-firsati-2806",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/gurgenclerde-magazalara-ozel-12-taksit-firsati-2806",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -12430,7 +12499,7 @@
     {
      "id": "korayspor-ile-vade-farksiz-4-taksit-firsati-2754",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/korayspor-ile-vade-farksiz-4-taksit-firsati-2754",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -12497,7 +12566,7 @@
     {
      "id": "yenilio-ile-vade-farksiz-12-taksit-firsati-2792",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/yenilio-ile-vade-farksiz-12-taksit-firsati-2792",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -12564,7 +12633,7 @@
     {
      "id": "saatandsaat-alisverislerinizde-6-taksit-firsati-2668",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/saatandsaat-alisverislerinizde-6-taksit-firsati-2668",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -12629,7 +12698,7 @@
     {
      "id": "rentgo-ile-40-indirim-firsati-2606",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/rentgo-ile-40-indirim-firsati-2606",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -12697,7 +12766,7 @@
     {
      "id": "lastikcimcom-ile-vade-farksiz-3-taksit-firsati-2596",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/lastikcimcom-ile-vade-farksiz-3-taksit-firsati-2596",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -12759,7 +12828,7 @@
     {
      "id": "saglam-kart-tatilde-de-yaninizda-2042",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/saglam-kart-tatilde-de-yaninizda-2042",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -12827,7 +12896,7 @@
     {
      "id": "saglam-kart-kampus-ile-restoran-harcamalariniza-10-indirim-2404",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/saglam-kart-kampus-ile-restoran-harcamalariniza-10-indirim-2404",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -12893,7 +12962,7 @@
     {
      "id": "saglam-kart-kampus-ile-market-harcamalariniza-10-indirim-2218",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/saglam-kart-kampus-ile-market-harcamalariniza-10-indirim-2218",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -12960,7 +13029,7 @@
     {
      "id": "konforda-pesin-fiyatina-9-aya-varan-taksit-imkani-2898",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/konforda-pesin-fiyatina-9-aya-varan-taksit-imkani-2898",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -13027,7 +13096,7 @@
     {
      "id": "ramseyde-vade-farksiz-4-aya-varan-taksit-firsati-2900",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/ramseyde-vade-farksiz-4-aya-varan-taksit-firsati-2900",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -13094,7 +13163,7 @@
     {
      "id": "terganda-vade-farksiz-3-aya-varan-taksit-firsati-2912",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/terganda-vade-farksiz-3-aya-varan-taksit-firsati-2912",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -13160,7 +13229,7 @@
     {
      "id": "starwood-yapi-markette-vade-farksiz-3-aya-varan-taksit-firsati-2914",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/starwood-yapi-markette-vade-farksiz-3-aya-varan-taksit-firsati-2914",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -13227,7 +13296,7 @@
     {
      "id": "columbiada-vade-farksiz-6-aya-varan-taksit-firsati-2916",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/columbiada-vade-farksiz-6-aya-varan-taksit-firsati-2916",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -13293,7 +13362,7 @@
     {
      "id": "desa-grupta-vade-farksiz-2-taksit-firsati-2930",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/desa-grupta-vade-farksiz-2-taksit-firsati-2930",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -13360,7 +13429,7 @@
     {
      "id": "fakir-de-vade-farksiz-3-aya-varan-taksit-firsati-2934",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/fakir-de-vade-farksiz-3-aya-varan-taksit-firsati-2934",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -13427,7 +13496,7 @@
     {
      "id": "dogtas-grubunda-pesin-fiyatina-8-aya-varan-taksit-imkani-2942",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/dogtas-grubunda-pesin-fiyatina-8-aya-varan-taksit-imkani-2942",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -13493,7 +13562,7 @@
     {
      "id": "imzada-vade-farksiz-6-aya-varan-taksit-firsati-2970",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/imzada-vade-farksiz-6-aya-varan-taksit-firsati-2970",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -13559,7 +13628,7 @@
     {
      "id": "lazzonide-9-aya-varan-taksit-firsati-2986",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/lazzonide-9-aya-varan-taksit-firsati-2986",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -13626,7 +13695,7 @@
     {
      "id": "gundogdu-mobilya-da-vade-farksiz-9-aya-varan-taksit-firsati-3024",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/gundogdu-mobilya-da-vade-farksiz-9-aya-varan-taksit-firsati-3024",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -13692,7 +13761,7 @@
     {
      "id": "divaresede-vade-farksiz-4-aya-varan-taksit-firsati-3028",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/divaresede-vade-farksiz-4-aya-varan-taksit-firsati-3028",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -13759,7 +13828,7 @@
     {
      "id": "weltewde-9-aya-varan-taksit-firsati-3054",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/weltewde-9-aya-varan-taksit-firsati-3054",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -13835,7 +13904,7 @@
     {
      "id": "vatanda-10000-tlye-varan-indirim-firsati-3308",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/vatanda-10000-tlye-varan-indirim-firsati-3308",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -13904,7 +13973,7 @@
     {
      "id": "kigilida-vade-farksiz-4-aya-varan-taksit-firsati-3056",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/kigilida-vade-farksiz-4-aya-varan-taksit-firsati-3056",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -13971,7 +14040,7 @@
     {
      "id": "koctasta-vade-farksiz-6-aya-varan-taksit-firsati-3060",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/koctasta-vade-farksiz-6-aya-varan-taksit-firsati-3060",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -14037,7 +14106,7 @@
     {
      "id": "brandys-magazalarinda-vade-farksiz-3-aya-varan-taksit-firsati-3064",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/brandys-magazalarinda-vade-farksiz-3-aya-varan-taksit-firsati-3064",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -14104,7 +14173,7 @@
     {
      "id": "penelope-ve-othelloda-vade-farksiz-4-aya-varan-taksit-firsati-3066",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/penelope-ve-othelloda-vade-farksiz-4-aya-varan-taksit-firsati-3066",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -14171,7 +14240,7 @@
     {
      "id": "gree-tlc-klimada-vade-farksiz-9-aya-varan-taksit-firsati-3068",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/gree-tlc-klimada-vade-farksiz-9-aya-varan-taksit-firsati-3068",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -14237,7 +14306,7 @@
     {
      "id": "vaillantta-vade-farksiz-12-taksit-firsati-3070",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/vaillantta-vade-farksiz-12-taksit-firsati-3070",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -14305,7 +14374,7 @@
     {
      "id": "demirdokumde-vade-farksiz-9-taksit-firsati-3072",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/demirdokumde-vade-farksiz-9-taksit-firsati-3072",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -14374,7 +14443,7 @@
     {
      "id": "lajivert-ve-ritmik-mobilyada-vade-farksiz-9-aya-varan-taksit-firsati-3104",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/lajivert-ve-ritmik-mobilyada-vade-farksiz-9-aya-varan-taksit-firsati-3104",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -14441,7 +14510,7 @@
     {
      "id": "yuki-motorda-vade-farksiz-12-aya-varan-taksit-firsati-3112",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/yuki-motorda-vade-farksiz-12-aya-varan-taksit-firsati-3112",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -14507,7 +14576,7 @@
     {
      "id": "adore-mobilyada-vade-farksiz-9-aya-varan-taksit-firsati-3122",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/adore-mobilyada-vade-farksiz-9-aya-varan-taksit-firsati-3122",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -14573,7 +14642,7 @@
     {
      "id": "altinyildizda-vade-farksiz-2-taksit-firsati-3156",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/altinyildizda-vade-farksiz-2-taksit-firsati-3156",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -14640,7 +14709,7 @@
     {
      "id": "almila-mobilyada-9-aya-varan-taksit-firsati-3126",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/almila-mobilyada-9-aya-varan-taksit-firsati-3126",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -14706,7 +14775,7 @@
     {
      "id": "civilde-vade-farksiz-4-aya-varan-taksit-firsati-3138",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/civilde-vade-farksiz-4-aya-varan-taksit-firsati-3138",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -14769,7 +14838,7 @@
     {
      "id": "avansasda-vade-farksiz-5-aya-varan-taksit-firsati-3152",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/avansasda-vade-farksiz-5-aya-varan-taksit-firsati-3152",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -14836,7 +14905,7 @@
     {
      "id": "colinsde-vade-farksiz-4-aya-varan-taksit-firsati-3158",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/colinsde-vade-farksiz-4-aya-varan-taksit-firsati-3158",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -14903,7 +14972,7 @@
     {
      "id": "kuba-motorda-12-aya-varan-taksit-firsati-3160",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/kuba-motorda-12-aya-varan-taksit-firsati-3160",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -14969,7 +15038,7 @@
     {
      "id": "kayrada-vade-farksiz-3-aya-varan-taksit-firsati-3162",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/kayrada-vade-farksiz-3-aya-varan-taksit-firsati-3162",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -15035,7 +15104,7 @@
     {
      "id": "vivensede-vade-farksiz-5-aya-varan-taksit-firsati-3164",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/vivensede-vade-farksiz-5-aya-varan-taksit-firsati-3164",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -15101,7 +15170,7 @@
     {
      "id": "evideada-4-aya-varan-taksit-firsati-3166",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/evideada-4-aya-varan-taksit-firsati-3166",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -15168,7 +15237,7 @@
     {
      "id": "yali-sporda-vade-farksiz-4-aya-varan-taksit-firsati-3172",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/yali-sporda-vade-farksiz-4-aya-varan-taksit-firsati-3172",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -15234,7 +15303,7 @@
     {
      "id": "getmobilde-vade-farksiz-12-aya-varan-taksit-firsati-3174",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/getmobilde-vade-farksiz-12-aya-varan-taksit-firsati-3174",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -15300,7 +15369,7 @@
     {
      "id": "isbir-yatak-ile-6ya-varan-taksit-imkani-3326",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/isbir-yatak-ile-6ya-varan-taksit-imkani-3326",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -15369,7 +15438,7 @@
     {
      "id": "dandrda-troy-kartla-1000-tlye-varan-indirim-3310",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/dandrda-troy-kartla-1000-tlye-varan-indirim-3310",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -15445,7 +15514,7 @@
     {
      "id": "e-ticaret-harcamalariniza-2000-tlye-varan-altin-puan-3322",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/e-ticaret-harcamalariniza-2000-tlye-varan-altin-puan-3322",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -15514,7 +15583,7 @@
     {
      "id": "barcin-sporda-4-taksit-firsati-3154",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/barcin-sporda-4-taksit-firsati-3154",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -15580,7 +15649,7 @@
     {
      "id": "babymallda-vade-farksiz-5-aya-varan-taksit-firsati-3306",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/babymallda-vade-farksiz-5-aya-varan-taksit-firsati-3306",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -15646,7 +15715,154 @@
     {
      "id": "beymende-vade-farksiz-4-aya-varan-taksit-firsati-3136",
      "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/beymende-vade-farksiz-4-aya-varan-taksit-firsati-3136",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "dee0d4",
+   "title": "Monster Notebook: 10.000 TL'ye varan indirim",
+   "bank": "Kuveyt Türk",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 90000,
+      "max_amount": null,
+      "amount": 5000
+     },
+     {
+      "min_amount": 120000,
+      "max_amount": null,
+      "amount": 10000
+     }
+    ],
+    "max_total": null,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "monster-notebook"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "kt-saglam",
+     "kt-miles-smiles"
+    ],
+    "networks": [
+     "troy"
+    ],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "monster-notebookta-10000-tlye-varan-indirim-ve-12-taksit-firsati-3324",
+     "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/monster-notebookta-10000-tlye-varan-indirim-ve-12-taksit-firsati-3324",
+     "seen_at": "2026-12-31"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "c4975d",
+   "title": "Monster Notebook: 12 aya varan taksit",
+   "bank": "Kuveyt Türk",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     },
+     {
+      "min_amount": 90000,
+      "max_amount": null,
+      "installments": 9
+     },
+     {
+      "min_amount": 120000,
+      "max_amount": null,
+      "installments": 12
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "monster-notebook"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "kt-saglam",
+     "kt-miles-smiles"
+    ],
+    "networks": [
+     "troy"
+    ],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2026-12-31",
+   "sources": [
+    {
+     "id": "monster-notebookta-10000-tlye-varan-indirim-ve-12-taksit-firsati-3324",
+     "url": "https://saglamkart.kuveytturk.com.tr/kampanyalar/monster-notebookta-10000-tlye-varan-indirim-ve-12-taksit-firsati-3324",
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -15709,7 +15925,7 @@
     {
      "id": "ofixten-aninda-indirim",
      "url": "https://www.denizbank.com/kampanya/isletme-kart-kampanyalari/ofixten-aninda-indirim",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -15773,7 +15989,7 @@
     {
      "id": "totalenergies-istasyonlarinda-yakitmatikte-indirim",
      "url": "https://www.denizbank.com/kampanya/isletme-kart-kampanyalari/totalenergies-istasyonlarinda-yakitmatikte-indirim",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -15837,7 +16053,7 @@
     {
      "id": "hizli-cicekte-indirim-firsati",
      "url": "https://www.denizbank.com/kampanya/mobildeniz-firsatlari/hizli-cicekte-indirim-firsati",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -15899,7 +16115,7 @@
     {
      "id": "istanbul-ciceklerinde-indirim-firsati",
      "url": "https://www.denizbank.com/kampanya/mobildeniz-firsatlari/istanbul-ciceklerinde-indirim-firsati",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -15961,7 +16177,7 @@
     {
      "id": "ozelbeslenmecomda-indirim",
      "url": "https://www.denizbank.com/kampanya/mobildeniz-firsatlari/ozelbeslenmecomda-indirim",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -16027,7 +16243,7 @@
     {
      "id": "english-homeda-15-indirim-firsati",
      "url": "https://www.denizbank.com/kampanya/mobildeniz-firsatlari/english-homeda-15-indirim-firsati",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -16091,7 +16307,7 @@
     {
      "id": "enterprise-arac-kiralama",
      "url": "https://www.denizbank.com/kampanya/afililere-ozel-kampanyalar/enterprise-arac-kiralama",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -16155,7 +16371,7 @@
     {
      "id": "sevimli-dostlarimiz-icin-sepette-bir-surprizimiz-var",
      "url": "https://www.denizbank.com/kampanya/diger-kampanyalar/sevimli-dostlarimiz-icin-sepette-bir-surprizimiz-var",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -16217,7 +16433,7 @@
     {
      "id": "mobildenize-ozel-tiktakta-1000-tl-indirim",
      "url": "https://www.denizbank.com/kampanya/mobildeniz-firsatlari/mobildenize-ozel-tiktakta-1000-tl-indirim",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -16281,7 +16497,7 @@
     {
      "id": "hop-ile-suruslerinizde-indirim-firsati",
      "url": "https://www.denizbank.com/kampanya/mobildeniz-firsatlari/hop-ile-suruslerinizde-indirim-firsati",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -16344,7 +16560,7 @@
     {
      "id": "sosyopixte-indirim-ayricaligi",
      "url": "https://www.denizbank.com/kampanya/mobildeniz-firsatlari/sosyopixte-indirim-ayricaligi",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -16406,7 +16622,7 @@
     {
      "id": "kahhvecomda-indirim-firsati",
      "url": "https://www.denizbank.com/kampanya/mobildeniz-firsatlari/kahhvecomda-indirim-firsati",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -16469,7 +16685,7 @@
     {
      "id": "kidpixide-40-indirim-firsati",
      "url": "https://www.denizbank.com/kampanya/mobildeniz-firsatlari/kidpixide-40-indirim-firsati",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -16531,7 +16747,7 @@
     {
      "id": "vitaminlercomda-15-indirim",
      "url": "https://www.denizbank.com/kampanya/mobildeniz-firsatlari/vitaminlercomda-15-indirim",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -16593,7 +16809,7 @@
     {
      "id": "magly",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/magly.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -16659,7 +16875,7 @@
     {
      "id": "zuber",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/zuber.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -16724,7 +16940,7 @@
     {
      "id": "yapikredi-yayinlari",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/yapikredi-yayinlari.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -16790,7 +17006,7 @@
     {
      "id": "novakid",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/novakid.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -16856,7 +17072,7 @@
     {
      "id": "gymy-kids",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/gymy-kids.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -16922,7 +17138,7 @@
     {
      "id": "tegv",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/tegv.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -16987,7 +17203,7 @@
     {
      "id": "wonjo-kids",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/wonjo-kids.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -17056,7 +17272,7 @@
     {
      "id": "migros-ve-macrocenter-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/migros-ve-macrocenter-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -17124,7 +17340,7 @@
     {
      "id": "migros-ve-macrocenter-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/migros-ve-macrocenter-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -17189,7 +17405,7 @@
     {
      "id": "tazedirekt-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/tazedirekt-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -17253,7 +17469,7 @@
     {
      "id": "samsung-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/samsung-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -17318,7 +17534,7 @@
     {
      "id": "taze-cicek-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/taze-cicek-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -17382,7 +17598,7 @@
     {
      "id": "bonaliva",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/bonaliva.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -17446,7 +17662,7 @@
     {
      "id": "kahhve-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/kahhve-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -17511,7 +17727,7 @@
     {
      "id": "network-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/network-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -17576,7 +17792,7 @@
     {
      "id": "divarese-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/divarese-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -17642,7 +17858,7 @@
     {
      "id": "nezih-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/nezih-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -17707,7 +17923,7 @@
     {
      "id": "gap-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/gap-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -17773,7 +17989,7 @@
     {
      "id": "marks-and-spancer-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/marks-and-spancer-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -17838,7 +18054,7 @@
     {
      "id": "beymen-club-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/beymen-club-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -17902,7 +18118,7 @@
     {
      "id": "meditopia-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/meditopia-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -17968,7 +18184,7 @@
     {
      "id": "atasun-optik-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/atasun-optik-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -18033,7 +18249,7 @@
     {
      "id": "enuygun-arac-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/enuygun-arac-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -18098,7 +18314,7 @@
     {
      "id": "incia",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/incia.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -18164,7 +18380,7 @@
     {
      "id": "budget-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/budget-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -18227,7 +18443,7 @@
     {
      "id": "ispark-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/ispark-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -18292,7 +18508,7 @@
     {
      "id": "storytel-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/storytel-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -18357,7 +18573,7 @@
     {
      "id": "kitapyurdu-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/kitapyurdu-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -18422,7 +18638,7 @@
     {
      "id": "kitapyurdu-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/kitapyurdu-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -18486,7 +18702,7 @@
     {
      "id": "rahmi-m-koc-muzesi-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/rahmi-m-koc-muzesi-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -18551,7 +18767,7 @@
     {
      "id": "gazete-oksijen-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/gazete-oksijen-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -18615,7 +18831,7 @@
     {
      "id": "mubi-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/mubi-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -18679,7 +18895,7 @@
     {
      "id": "neo-skola-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/neo-skola-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -18742,7 +18958,7 @@
     {
      "id": "istanbul-havalimani-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/istanbul-havalimani-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -18806,7 +19022,7 @@
     {
      "id": "enuygun-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/enuygun-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -18872,7 +19088,7 @@
     {
      "id": "minycenter",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/minycenter.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -18937,7 +19153,7 @@
     {
      "id": "enuygun-otel-kampanyasi",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/enuygun-otel-kampanyasi.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -19002,7 +19218,7 @@
     {
      "id": "mustela",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/mustela.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -19067,7 +19283,7 @@
     {
      "id": "mucit-panda",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/mucit-panda.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -19134,7 +19350,7 @@
     {
      "id": "panco",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/panco.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -19199,7 +19415,7 @@
     {
      "id": "siveno",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/siveno.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -19264,7 +19480,7 @@
     {
      "id": "biletinial-kids",
      "url": "https://www.allianz.com.tr/tr_TR/allianz-365/biletinial-kids.html",
-     "seen_at": "2026-12-29"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -50487,7 +50703,7 @@
     {
      "id": "trendyolplus#starbucks",
      "url": "https://www.trendyol.com/trendyolplus#starbucks",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -50551,7 +50767,7 @@
     {
      "id": "trendyolplus#youtube",
      "url": "https://www.trendyol.com/trendyolplus#youtube",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -50614,7 +50830,7 @@
     {
      "id": "trendyolplus#exxen",
      "url": "https://www.trendyol.com/trendyolplus#exxen",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -50677,7 +50893,7 @@
     {
      "id": "trendyolplus#spotify",
      "url": "https://www.trendyol.com/trendyolplus#spotify",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -50740,7 +50956,7 @@
     {
      "id": "trendyolplus#shell",
      "url": "https://www.trendyol.com/trendyolplus#shell",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -50805,7 +51021,7 @@
     {
      "id": "trendyolplus#garenta",
      "url": "https://www.trendyol.com/trendyolplus#garenta",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -50869,7 +51085,7 @@
     {
      "id": "trendyolplus#enuygun-com",
      "url": "https://www.trendyol.com/trendyolplus#enuygun-com",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -50935,7 +51151,7 @@
     {
      "id": "trendyolplus#enuygun-com",
      "url": "https://www.trendyol.com/trendyolplus#enuygun-com",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -50998,7 +51214,7 @@
     {
      "id": "trendyolplus#uber",
      "url": "https://www.trendyol.com/trendyolplus#uber",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -51062,7 +51278,7 @@
     {
      "id": "trendyolplus#hizli-cicek",
      "url": "https://www.trendyol.com/trendyolplus#hizli-cicek",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -51125,7 +51341,7 @@
     {
      "id": "trendyolplus#kupon-yuzde",
      "url": "https://www.trendyol.com/trendyolplus#kupon-yuzde",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -51190,7 +51406,7 @@
     {
      "id": "trendyolplus#kupon-tutar",
      "url": "https://www.trendyol.com/trendyolplus#kupon-tutar",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -51254,7 +51470,7 @@
     {
      "id": "premium?kampanya=6a8d76184e61c79aef829fbd",
      "url": "https://www.hepsiburada.com/premium?kampanya=6a8d76184e61c79aef829fbd",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -51314,12 +51530,12 @@
     "paid_for": null
    },
    "starts_on": null,
-   "ends_on": "2026-12-31",
+   "ends_on": "2027-12-31",
    "sources": [
     {
      "id": "premium?kampanya=651d1b736d7d8ead3b9e27bf",
      "url": "https://www.hepsiburada.com/premium?kampanya=651d1b736d7d8ead3b9e27bf",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -51383,7 +51599,7 @@
     {
      "id": "premium?kampanya=6b0d77c5fe3a63ef3b38c152",
      "url": "https://www.hepsiburada.com/premium?kampanya=6b0d77c5fe3a63ef3b38c152",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -51448,7 +51664,7 @@
     {
      "id": "premium?kampanya=69f9f28f444fbc97cbf2bd60",
      "url": "https://www.hepsiburada.com/premium?kampanya=69f9f28f444fbc97cbf2bd60",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -51513,7 +51729,7 @@
     {
      "id": "premium?kampanya=6af443ce7e0436c6a1bd1668",
      "url": "https://www.hepsiburada.com/premium?kampanya=6af443ce7e0436c6a1bd1668",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -51577,7 +51793,7 @@
     {
      "id": "premium?kampanya=6b0e78e99e76b50f1d599926",
      "url": "https://www.hepsiburada.com/premium?kampanya=6b0e78e99e76b50f1d599926",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -51641,7 +51857,7 @@
     {
      "id": "premium?kampanya=62a9c35793444bfb97878841",
      "url": "https://www.hepsiburada.com/premium?kampanya=62a9c35793444bfb97878841",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -51705,7 +51921,7 @@
     {
      "id": "premium?kampanya=62a9c67193444bfb97878842",
      "url": "https://www.hepsiburada.com/premium?kampanya=62a9c67193444bfb97878842",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [

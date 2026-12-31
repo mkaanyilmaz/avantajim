@@ -381,7 +381,7 @@ def paraf(b, url, c):
     if m:
         extra = {"payment_method": "mobile_contactless_or_qr", "amount": num(m[1]), "max_total": None}
         tiers = money_tiers(plain) or tiers
-    total = re.search(rf"toplam(?:da)?\s+{NUM} TL(?!\s*(?:ve|harcama))", plain)
+    total = re.search(rf"toplam(?:da)?\s+{NUM} (?:TL(?!\s*(?:ve|harcama))|ParafPara)", plain)
     kind = "points" if re.search("parafpara", plain + title, re.I) else "statement_credit" if re.search(r"indirim\w*[^.]*yansıtıl", text) else "discount"
     cumulative = bool(re.search(r"toplamda yap|toplamda harca", plain))
     if re.search(r"taksitli alışverişe", plain) and "tek çekim" not in plain:
@@ -403,6 +403,16 @@ def kt_cards(text):
     return [k for k in CARDS if k in found] or (KT_ALL if re.search("Kuveyt Türk (?:[Bb]ireysel )?[Kk]redi [Kk]art", text) else [])
 
 
+def kt_steps(text):
+    """'A TL'ye kadar 6, A TL ile B TL arasında 9, B TL ve üzerinde 12 taksit' yazımı; yoksa boş döner."""
+    m = re.search(rf"{NUM} TL'ye kadar vade farksız \d+ taksit[^!]*", text)
+    s = m[0] if m else ""
+    marks = [(m.start(), 0) for m in re.finditer(rf"{NUM} TL'ye kadar vade", s)] + [(m.end(), num(m[1])) for m in RANGE.finditer(s)]
+    marks += [(m.end(), num(m[1] or m[2])) for m in FROM.finditer(s)]
+    tiers = [{"min_amount": lo, "max_amount": None, "installments": int(n[1])} for at, lo in sorted(marks) for n in [COUNT.search(s, at, at + 60)] if n]
+    return tiers if len(tiers) == len(marks) else []
+
+
 def kuveytturk(b, url, c):
     title, text = flat(c["title"]), content(c)
     name = merchant_name(title)
@@ -414,10 +424,22 @@ def kuveytturk(b, url, c):
     key = b.merchant(name, None)
     if not re.search("taksit", title, re.I):
         raise Unread("taksit dışı kampanya için kural yok")
-    tiers = installment_tiers(title, text)
+    tiers = kt_steps(text) or installment_tiers(title, text)
     if not tiers:
         raise Unread("taksit kademesi okunamadı")
-    return [record(url, c, "installment", tiers, merchants=[key], cards=cards)]
+    if not re.search("indirim", title, re.I):
+        return [record(url, c, "installment", tiers, merchants=[key], cards=cards)]
+    # Aynı sayfada hem indirim hem taksit: ikisi ayrı kayıt olur.
+    lead = next((s for s in sentences(text) if "indirim" in s and money_tiers(s)), None)
+    if not lead:
+        raise Unread("indirim kuralı okunamadı")
+    steps = money_tiers(lead)
+    for t, after in zip(steps, steps[1:]):
+        if t["max_amount"] == after["min_amount"]:  # "90.000-120.000" ve "120.000 üzeri": sınırdaki tutar üst kademenindir
+            t["max_amount"] = None
+    return [record(url, c, "statement_credit" if re.search("ekstre\\w* yansıt", text) else "discount", steps, merchants=[key], cards=cards, key="indirim",
+                   networks=["troy"] if re.search("troy", lead, re.I) else [], uses=1 if re.search("yalnızca bir alışveriş|tek seferlik", text) else None),
+            record(url, c, "installment", tiers, merchants=[key], cards=cards, networks=["troy"] if re.search(r"[Ss]adece [^.]*Troy[^.]*taksitli", text) else [])]
 
 
 # --- DenizBank --------------------------------------------------------------------------------------------------------
