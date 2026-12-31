@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { quickStores, storeById } from '../src/lib/quick';
 import { browse, groupOf, headline, type Filter } from '../src/lib/browse';
 import type { Campaign } from '../src/lib/engine';
-import { endsText } from '../src/lib/data';
+import { endsText, isNew } from '../src/lib/data';
 import { findOffers } from '../src/lib/engine';
 
 const all: Filter = { text: '', banks: null, categories: null, kinds: null };
@@ -34,6 +34,12 @@ describe('tüm kampanyalar', () => {
     expect([make('a'), make('b', {}, 'discount', { percent: 10 }), make('c', {}, 'installment', { installments: 6 }), make('d', {}, 'perk')].map(headline))
       .toEqual(['100 TL', '%10', '6 taksit', 'Ayrıcalık']);
   });
+});
+
+it('siteye yeni giren ya da yeni başlayan kampanya üç gün yeni sayılır', () => {
+  const on = (more: Record<string, unknown>) => isNew(make('a', more), '2027-01-03');
+  expect([on({}), on({ added_on: '2027-01-03' }), on({ added_on: '2027-01-01' }), on({ added_on: '2026-12-31' })]).toEqual([false, true, true, false]);
+  expect([on({ added_on: '2026-12-20', starts_on: '2027-01-01' }), on({ starts_on: '2026-12-01' })]).toEqual([true, false]);
 });
 
 it('mağazaya bağlı olmayan ayrıcalık başlayınca listede görünür, mağaza aramasına karışmaz', () => {

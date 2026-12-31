@@ -118,4 +118,12 @@ export function endsText(iso: string, today: string): string {
   return days > 1 && days <= 7 ? `${days} gün kaldı` : `son gün ${endDate(iso, today)}`;
 }
 
+const NEW_DAYS = 3;
+/** Siteye son üç günde girdi ya da son üç günde başladı. */
+export function isNew(c: Campaign, today: string): boolean {
+  const since = [c.added_on ?? '', c.starts_on ?? ''].sort()[1];
+  const age = since ? daysUntil(today, since) : NEW_DAYS;
+  return age >= 0 && age < NEW_DAYS;
+}
+
 export const todayInIstanbul = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Istanbul' });

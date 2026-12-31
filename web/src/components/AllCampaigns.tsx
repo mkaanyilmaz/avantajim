@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { browse, categoriesOf, EVERYWHERE, groupOf, GROUPS, headline, isOwn, type Filter, type Group, type Picked } from '../lib/browse';
-import { campaigns, CATEGORY_NAMES, EMPTY, KIND_LABEL, membershipsOf, tl, todayInIstanbul, updated, type PlaceOption, type Saved } from '../lib/data';
+import { campaigns, CATEGORY_NAMES, EMPTY, isNew, KIND_LABEL, membershipsOf, tl, todayInIstanbul, updated, type PlaceOption, type Saved } from '../lib/data';
 import { isEligible, matchingCards, type Campaign, type Offer } from '../lib/engine';
 import { storeById } from '../lib/quick';
 import { loadWallet } from '../lib/wallet';
@@ -104,7 +104,7 @@ export default function AllCampaigns() {
   });
 
   const row = (c: Campaign) => (
-    <OfferRow key={c.id} offer={toOffer(c)} figure={headline(c)} caption={caption(c)} today={today} locked={!isEligible(c, owned)} logo={store ? 'giver' : true} />
+    <OfferRow key={c.id} offer={toOffer(c)} figure={headline(c)} caption={caption(c)} today={today} locked={!isEligible(c, owned)} fresh={isNew(c, today)} logo={store ? 'giver' : true} />
   );
 
   return (

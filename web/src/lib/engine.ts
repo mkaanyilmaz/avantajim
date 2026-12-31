@@ -42,6 +42,8 @@ export interface Campaign {
   };
   starts_on: string | null;
   ends_on: string | null;
+  /** Siteye ilk girdiği gün; bu bilgi tutulmaya başlamadan önce girenlerde yok */
+  added_on?: string;
   sources: { id: string; url: string; seen_at: string }[];
   notes: string[];
   review: { status: 'ready' | 'needs_review'; issues: string[] };

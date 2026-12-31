@@ -38,6 +38,11 @@ class Combine(unittest.TestCase):
     def test_store_without_the_list_keeps_what_it_never_read(self):
         self.assertEqual(never_opened({"campaigns": {TEB + "a": {}}}, {"campaigns": [rec(TEB + "a"), rec(TEB + "b")]}), {TEB + "b"})
 
+    def test_first_day_on_site_is_kept(self):
+        before = [rec(GARANTI + "eski"), {**rec(GARANTI + "dun"), "added_on": "2027-01-01"}, rec(GARANTI + "yenilenen", ends="2026-12-31")]
+        got, *_ = self.go(before, [rec(GARANTI + x) for x in ("eski", "dun", "yenilenen", "yeni")], {"garanti"})
+        self.assertEqual([r.get("added_on") for r in got], [None, "2027-01-01", "2027-01-02", "2027-01-02"])
+
     def test_expired_kept_records_are_dropped(self):
         got, *_ = self.go([rec(PARAF + "a", ends="2026-12-31")], [], {"garanti"})
         self.assertEqual(got, [])

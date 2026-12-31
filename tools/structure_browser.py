@@ -770,6 +770,18 @@ def never_opened(store, previous):
     return {u for u in published if source_of(u) not in waiting or u in waiting[source_of(u)]}
 
 
+def dated(records, alive, today):
+    """Siteye ilk girdiği günü (added_on) taşır; yayında süren kaydı olmayan kampanya bugün girmiş sayılır.
+
+    Günü bilinmeyen eski kayıtlarda alan boş kalır. Süresi bitip aynı adreste yenilenen kampanya yeniden yeni olur.
+    """
+    known = {s["url"]: r.get("added_on") for r in alive for s in r["sources"]}
+    for r in records:
+        urls = [s["url"] for s in r["sources"] if s["url"] in known]
+        day = known[urls[0]] if urls else today
+        yield {**r, "added_on": day} if day else r
+
+
 def combine(previous, records, unread, own, today, force=False, unopened=frozenset()):
     """Yeni kayıtları yayındakilerle birleştirir; (kampanyalar, okunamayanlar, yenilenen kaynaklar, uyarılar) döndürür.
 
@@ -792,7 +804,7 @@ def combine(previous, records, unread, own, today, force=False, unopened=frozens
             if sources:
                 yield {**r, "bank": BANK[source_of(sources[0]["url"])], "sources": sources}
 
-    merged = [*only(alive, lambda url: source_of(url) not in fresh or url in unopened), *only(records, lambda url: source_of(url) in fresh)]
+    merged = [*only(alive, lambda url: source_of(url) not in fresh or url in unopened), *only(dated(records, alive, today), lambda url: source_of(url) in fresh)]
     order = list(BANK)
     merged.sort(key=lambda r: order.index(source_of(r["sources"][0]["url"])))
     left = [{"title": x["title"], "url": x["url"]} for x in previous.get("unread", []) if source_of(x["url"]) not in fresh]

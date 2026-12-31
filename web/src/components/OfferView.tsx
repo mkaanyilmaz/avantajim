@@ -111,8 +111,10 @@ interface RowProps {
   store?: string;
   /** Verilirse satırda bitişe kalan süre de yazar; bir iki gün kaldıysa koyu. */
   today?: string;
+  /** Başlığın yanında küçük "Yeni" yazar. */
+  fresh?: boolean;
 }
-export function OfferRow({ offer: o, figure, caption, locked, logo, store, today }: RowProps) {
+export function OfferRow({ offer: o, figure, caption, locked, logo, store, today, fresh }: RowProps) {
   const c = o.campaign;
   const ends = today && c.ends_on ? endsText(c.ends_on, today) : null;
   const byCard = store !== undefined;
@@ -127,7 +129,7 @@ export function OfferRow({ offer: o, figure, caption, locked, logo, store, today
           <span className="row-figure">{figure}</span>
           {logo && <CampaignLogo campaign={c} giver={logo === 'giver'} />}
           <span className="row-text">
-            <strong>{byCard ? who : c.title}</strong>
+            <strong>{byCard ? who : c.title}{fresh && <> <i className="new">Yeni</i></>}</strong>
             <small>
               {sentence(about.filter(Boolean).join(', '))}
               {ends && <>, {/bitiyor$/.test(ends) ? <b>{ends}</b> : ends}</>}
