@@ -10,8 +10,8 @@
   "axess": "2026-12-29",
   "teb": "2026-12-31",
   "world": "2026-12-31",
-  "enpara": "2026-12-30",
-  "getirfinans": "2026-12-30",
+  "enpara": "2026-12-31",
+  "getirfinans": "2026-12-31",
   "trendyol": "2026-12-31",
   "hepsiburada": "2026-12-31"
  },
@@ -48720,140 +48720,6 @@
    }
   },
   {
-   "id": "328154",
-   "title": "Trendyol Plus üyeliği: ücreti iade",
-   "bank": "Enpara",
-   "benefit": {
-    "kind": "perk",
-    "tiers": [
-     {
-      "min_amount": 0,
-      "max_amount": null
-     }
-    ],
-    "max_total": null,
-    "max_uses": null,
-    "period": "month",
-    "first_purchase_excluded": false,
-    "purchases_required": 1,
-    "cumulative": false,
-    "max_cart_amount": null,
-    "extra": null
-   },
-   "scope": {
-    "merchants": [
-     "trendyol"
-    ],
-    "categories": [],
-    "all_merchants": false,
-    "channels": [
-     "online"
-    ]
-   },
-   "eligibility": {
-    "any_card": [
-     "enpara-kredi"
-    ],
-    "networks": [],
-    "any_membership": [
-     "ayin-enparalisi"
-    ]
-   },
-   "payment_method": null,
-   "participation": {
-    "required": false,
-    "channel": null,
-    "sms": null,
-    "code": null,
-    "paid_for": null
-   },
-   "starts_on": "2026-10-01",
-   "ends_on": "2027-01-31",
-   "sources": [
-    {
-     "id": "trendyol-plus-uyelik-ucretiniz-bizden",
-     "url": "https://www.enpara.com/kampanyalar/trendyol-plus-uyelik-ucretiniz-bizden",
-     "seen_at": "2026-12-30"
-    }
-   ],
-   "notes": [
-    "Yalnızca üyelik ücretini alışverişten ayrı ödersen.",
-    "Yalnızca harcadığın ayın sonunda Ayın Enparalısı isen.",
-    "İade bir sonraki ayın 7. gününde hesabına yatar."
-   ],
-   "review": {
-    "status": "ready",
-    "issues": []
-   }
-  },
-  {
-   "id": "c186a3",
-   "title": "Okul ödemesi, Hastane, eczane: 6 taksit",
-   "bank": "Enpara",
-   "benefit": {
-    "kind": "installment",
-    "tiers": [
-     {
-      "min_amount": 150,
-      "max_amount": null,
-      "installments": 6
-     }
-    ],
-    "max_total": null,
-    "max_uses": null,
-    "period": "campaign",
-    "first_purchase_excluded": false,
-    "purchases_required": 1,
-    "cumulative": false,
-    "max_cart_amount": 15000,
-    "extra": null
-   },
-   "scope": {
-    "merchants": [],
-    "categories": [
-     "egitim",
-     "saglik"
-    ],
-    "all_merchants": false,
-    "channels": [
-     "store",
-     "online"
-    ]
-   },
-   "eligibility": {
-    "any_card": [
-     "enpara-kredi"
-    ],
-    "networks": [],
-    "any_membership": []
-   },
-   "payment_method": null,
-   "participation": {
-    "required": false,
-    "channel": null,
-    "sms": null,
-    "code": null,
-    "paid_for": null
-   },
-   "starts_on": "2024-04-01",
-   "ends_on": "2027-12-31",
-   "sources": [
-    {
-     "id": "egitim-saglik-harcamalarinizi-ve-vergi-odemelerinizi-faizsiz-sonradan-taksitlendirin",
-     "url": "https://www.enpara.com/kampanyalar/egitim-saglik-harcamalarinizi-ve-vergi-odemelerinizi-faizsiz-sonradan-taksitlendirin",
-     "seen_at": "2026-12-30"
-    }
-   ],
-   "notes": [
-    "Tek çekim öde, sonra Enpara Cep Şubesi'nden faizsiz taksitlendir.",
-    "Ekstre döneminde en fazla 3 işlem, toplam 15.000 TL; vergi ve sigorta ödemesinde de geçerli."
-   ],
-   "review": {
-    "status": "ready",
-    "issues": []
-   }
-  },
-  {
    "id": "a8a30e",
    "title": "ChatGPT, Gemini: %50 indirim",
    "bank": "Enpara",
@@ -48910,7 +48776,7 @@
     {
      "id": "chatgpt-gemini-kampanyasi",
      "url": "https://www.enpara.com/kampanyalar/chatgpt-gemini-kampanyasi",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -48974,7 +48840,7 @@
     {
      "id": "encard-genc-kampanyasi",
      "url": "https://www.enpara.com/kampanyalar/encard-genc-kampanyasi",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -49042,7 +48908,7 @@
     {
      "id": "netflix-spotify-youtube-kampanyasi",
      "url": "https://www.enpara.com/kampanyalar/netflix-spotify-youtube-kampanyasi",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -49112,7 +48978,7 @@
     {
      "id": "ucak-bileti-kampanyasi",
      "url": "https://www.enpara.com/kampanyalar/ucak-bileti-kampanyasi",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -49181,7 +49047,7 @@
     {
      "id": "uber-kampanyasi",
      "url": "https://www.enpara.com/kampanyalar/uber-kampanyasi",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -49252,7 +49118,7 @@
     {
      "id": "oyun-kampanyasi",
      "url": "https://www.enpara.com/kampanyalar/oyun-kampanyasi",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -49321,7 +49187,7 @@
     {
      "id": "kahve-kampanyasi",
      "url": "https://www.enpara.com/kampanyalar/kahve-kampanyasi",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -49390,7 +49256,7 @@
     {
      "id": "kitapyurdu-alisveris-kampanyasi",
      "url": "https://www.enpara.com/kampanyalar/kitapyurdu-alisveris-kampanyasi",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -49458,7 +49324,7 @@
     {
      "id": "yurt-disi-cikis-harci-kampanyasi",
      "url": "https://www.enpara.com/kampanyalar/yurt-disi-cikis-harci-kampanyasi",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -49525,13 +49391,147 @@
     {
      "id": "ogrenci-kampanyasi",
      "url": "https://www.enpara.com/kampanyalar/ogrenci-kampanyasi",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
     "Yalnızca 2003 ve sonrası doğumlu, bankada öğrenci görünen müşterilere.",
     "Yalnızca o ay kartla en az 7.500 TL harcarsan.",
     "İade bir sonraki ayın 7. gününde hesabına yatar."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "328154",
+   "title": "Trendyol Plus üyeliği: ücreti iade",
+   "bank": "Enpara",
+   "benefit": {
+    "kind": "perk",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "month",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "trendyol"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "enpara-kredi"
+    ],
+    "networks": [],
+    "any_membership": [
+     "ayin-enparalisi"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-10-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "trendyol-plus-uyelik-ucretiniz-bizden",
+     "url": "https://www.enpara.com/kampanyalar/trendyol-plus-uyelik-ucretiniz-bizden",
+     "seen_at": "2026-12-31"
+    }
+   ],
+   "notes": [
+    "Yalnızca üyelik ücretini alışverişten ayrı ödersen.",
+    "Yalnızca harcadığın ayın sonunda Ayın Enparalısı isen.",
+    "İade bir sonraki ayın 7. gününde hesabına yatar."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "c186a3",
+   "title": "Okul ödemesi, Hastane, eczane: 6 taksit",
+   "bank": "Enpara",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 150,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": 15000,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "egitim",
+     "saglik"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "enpara-kredi"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2024-04-01",
+   "ends_on": "2027-12-31",
+   "sources": [
+    {
+     "id": "egitim-saglik-harcamalarinizi-ve-vergi-odemelerinizi-faizsiz-sonradan-taksitlendirin",
+     "url": "https://www.enpara.com/kampanyalar/egitim-saglik-harcamalarinizi-ve-vergi-odemelerinizi-faizsiz-sonradan-taksitlendirin",
+     "seen_at": "2026-12-31"
+    }
+   ],
+   "notes": [
+    "Tek çekim öde, sonra Enpara Cep Şubesi'nden faizsiz taksitlendir.",
+    "Ekstre döneminde en fazla 3 işlem, toplam 15.000 TL; vergi ve sigorta ödemesinde de geçerli."
    ],
    "review": {
     "status": "ready",
@@ -49592,7 +49592,7 @@
     {
      "id": "yurt-disi-avantaj",
      "url": "https://www.getirfinans.com/kampanyalar/yurt-disi-avantaj",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -49659,7 +49659,7 @@
     {
      "id": "kahve-nakit-iade",
      "url": "https://www.getirfinans.com/kampanyalar/kahve-nakit-iade",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -49725,7 +49725,7 @@
     {
      "id": "prime-video-nakit-iade",
      "url": "https://www.getirfinans.com/kampanyalar/prime-video-nakit-iade",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -49790,7 +49790,7 @@
     {
      "id": "spotify-nakit-iade",
      "url": "https://www.getirfinans.com/kampanyalar/spotify-nakit-iade",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -49856,7 +49856,7 @@
     {
      "id": "samsonite-taksit",
      "url": "https://www.getirfinans.com/kampanyalar/samsonite-taksit",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -49919,7 +49919,7 @@
     {
      "id": "chatgpt-claude-nakit-iade",
      "url": "https://www.getirfinans.com/kampanyalar/chatgpt-claude-nakit-iade",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -49985,7 +49985,7 @@
     {
      "id": "under-armour-taksit",
      "url": "https://www.getirfinans.com/kampanyalar/under-armour-taksit",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -50048,7 +50048,7 @@
     {
      "id": "mavi-taksit",
      "url": "https://www.getirfinans.com/kampanyalar/mavi-taksit",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -50108,7 +50108,7 @@
     {
      "id": "hesap-kart-nakit-iade",
      "url": "https://www.getirfinans.com/kampanyalar/hesap-kart-nakit-iade",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -50173,7 +50173,7 @@
     {
      "id": "massimo-dutti-pesin-fiyatina-taksit",
      "url": "https://www.getirfinans.com/kampanyalar/massimo-dutti-pesin-fiyatina-taksit",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -50241,7 +50241,7 @@
     {
      "id": "getirde-getirpara",
      "url": "https://www.getirfinans.com/kampanyalar/getirde-getirpara",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -50307,7 +50307,7 @@
     {
      "id": "lululemon-pesin-fiyatina-taksit",
      "url": "https://www.getirfinans.com/kampanyalar/lululemon-pesin-fiyatina-taksit",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -50382,7 +50382,7 @@
     {
      "id": "ikea-pesin-fiyatina-taksit",
      "url": "https://www.getirfinans.com/kampanyalar/ikea-pesin-fiyatina-taksit",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -50447,7 +50447,7 @@
     {
      "id": "decathlon-pesin-fiyatina-taksit",
      "url": "https://www.getirfinans.com/kampanyalar/decathlon-pesin-fiyatina-taksit",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -50512,7 +50512,7 @@
     {
      "id": "zara-pesin-fiyatina-taksit",
      "url": "https://www.getirfinans.com/kampanyalar/zara-pesin-fiyatina-taksit",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [],
@@ -50575,7 +50575,7 @@
     {
      "id": "nine-west-pesin-fiyatina-taksit",
      "url": "https://www.getirfinans.com/kampanyalar/nine-west-pesin-fiyatina-taksit",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -50639,7 +50639,7 @@
     {
      "id": "dogtas-pesin-fiyatina-taksit",
      "url": "https://www.getirfinans.com/kampanyalar/dogtas-pesin-fiyatina-taksit",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
@@ -50705,7 +50705,7 @@
     {
      "id": "adl-pesin-fiyatina-taksit",
      "url": "https://www.getirfinans.com/kampanyalar/adl-pesin-fiyatina-taksit",
-     "seen_at": "2026-12-30"
+     "seen_at": "2026-12-31"
     }
    ],
    "notes": [
