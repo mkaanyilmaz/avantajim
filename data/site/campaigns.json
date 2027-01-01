@@ -5,11 +5,11 @@
   "kuveytturk": "2027-01-01",
   "denizbank": "2027-01-01",
   "allianz": "2026-12-31",
-  "garanti": "2026-12-31",
-  "akbank": "2026-12-31",
+  "garanti": "2027-01-01",
+  "akbank": "2027-01-01",
   "axess": "2026-12-29",
-  "teb": "2026-12-31",
-  "world": "2026-12-31",
+  "teb": "2027-01-01",
+  "world": "2027-01-01",
   "enpara": "2026-12-31",
   "getirfinans": "2026-12-31",
   "trendyol": "2027-01-01",
@@ -15940,7 +15940,7 @@
     {
      "id": "bonus-genc-indirim-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-indirim-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [
@@ -16010,7 +16010,7 @@
     {
      "id": "turkcell-pasaj-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/turkcell-pasaj-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -16063,7 +16063,6 @@
    },
    "eligibility": {
     "any_card": [
-     "teb-bonus",
      "garanti-bonus-amex",
      "garanti-bonus-business",
      "garanti-bonus-genc",
@@ -16091,7 +16090,7 @@
     {
      "id": "amazon-eticaret-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/amazon-eticaret-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [
@@ -16141,7 +16140,6 @@
    },
    "eligibility": {
     "any_card": [
-     "teb-bonus",
      "garanti-bonus-business",
      "garanti-bonus-genc",
      "garanti-money-bonus",
@@ -16168,7 +16166,7 @@
     {
      "id": "hepsiburada-eticaret-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/hepsiburada-eticaret-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -16235,7 +16233,7 @@
     {
      "id": "beymen-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/beymen-giyim-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -16303,7 +16301,7 @@
     {
      "id": "pierrecardin-taksit-giyim-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/pierrecardin-taksit-giyim-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -16371,7 +16369,7 @@
     {
      "id": "uspoloassn-taksit-giyim-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/uspoloassn-taksit-giyim-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -16439,7 +16437,7 @@
     {
      "id": "cacharel-taksit-giyim-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/cacharel-taksit-giyim-kampanyalari",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -16447,6 +16445,82 @@
     "status": "ready",
     "issues": []
    }
+  },
+  {
+   "id": "17cc83",
+   "title": "Lazzoni: 6 taksit",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "lazzoni"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-bonus",
+     "garanti-bonus",
+     "garanti-money-bonus",
+     "garanti-bonus-genc",
+     "garanti-flexi",
+     "garanti-bonus-amex",
+     "garanti-amex",
+     "garanti-shop-fly",
+     "garanti-miles-smiles",
+     "garanti-bonus-business",
+     "garanti-fenerbahce-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-08",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "lazzoni-mobilya-taksit-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/lazzoni-mobilya-taksit-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Taksit sayısı ürüne ya da bayiye göre değişebilir."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
   },
   {
    "id": "05c01a",
@@ -16509,7 +16583,7 @@
     {
      "id": "sixt-arac-kiralama-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/sixt-arac-kiralama-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [
@@ -16559,7 +16633,6 @@
    },
    "eligibility": {
     "any_card": [
-     "teb-bonus",
      "garanti-bonus-amex",
      "garanti-bonus-business",
      "garanti-bonus-genc",
@@ -16587,7 +16660,7 @@
     {
      "id": "trendyol-eticaret-taksit-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/trendyol-eticaret-taksit-kampanyalari",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [
@@ -16657,7 +16730,7 @@
     {
      "id": "ozdilek-magazalarinda-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/ozdilek-magazalarinda-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -16705,7 +16778,6 @@
    },
    "eligibility": {
     "any_card": [
-     "teb-bonus",
      "garanti-money-bonus",
      "garanti-flexi",
      "garanti-miles-smiles",
@@ -16730,7 +16802,7 @@
     {
      "id": "n11-eticaret-taksit-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/n11-eticaret-taksit-kampanyalari",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [
@@ -16801,7 +16873,7 @@
     {
      "id": "demirdokum-isitma-sogutma-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/demirdokum-isitma-sogutma-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -16870,7 +16942,7 @@
     {
      "id": "vaillant-isitma-sogutma-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/vaillant-isitma-sogutma-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -16942,7 +17014,7 @@
     {
      "id": "evidea-taksit-firsati-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/evidea-taksit-firsati-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -17011,7 +17083,7 @@
     {
      "id": "migros-elektronik-taksit-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/migros-elektronik-taksit-kampanyalari",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [
@@ -17082,7 +17154,7 @@
     {
      "id": "europcar-com-indirim-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/europcar-com-indirim-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -17150,7 +17222,7 @@
     {
      "id": "carrefoursa-market-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/carrefoursa-market-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [
@@ -17220,7 +17292,7 @@
     {
      "id": "a101-market-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/a101-market-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [
@@ -17291,7 +17363,7 @@
     {
      "id": "jumbo-ev-tekstili-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/jumbo-ev-tekstili-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -17358,7 +17430,7 @@
     {
      "id": "ted-baker-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/ted-baker-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -17426,7 +17498,7 @@
     {
      "id": "communite-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/communite-giyim-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -17495,7 +17567,7 @@
     {
      "id": "daikin-isitma-sogutma-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/daikin-isitma-sogutma-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -17570,7 +17642,7 @@
     {
      "id": "pazarama-eticaret-taksit-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/pazarama-eticaret-taksit-kampanyalari",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -17640,7 +17712,7 @@
     {
      "id": "qcar-mobilite-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/qcar-mobilite-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [
@@ -17711,7 +17783,7 @@
     {
      "id": "alarko-carrier-taksit-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/alarko-carrier-taksit-kampanyalari",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -17780,7 +17852,7 @@
     {
      "id": "burberry-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/burberry-giyim-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -17849,7 +17921,7 @@
     {
      "id": "converse-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/converse-giyim-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -17918,7 +17990,7 @@
     {
      "id": "fashfed-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/fashfed-giyim-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -17987,7 +18059,7 @@
     {
      "id": "gant-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/gant-giyim-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -18056,7 +18128,7 @@
     {
      "id": "heartbeat-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/heartbeat-giyim-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -18125,7 +18197,7 @@
     {
      "id": "house-of-superstep-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/house-of-superstep-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -18194,7 +18266,7 @@
     {
      "id": "intersport-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/intersport-giyim-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -18263,7 +18335,7 @@
     {
      "id": "lacoste-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/lacoste-giyim-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -18332,7 +18404,7 @@
     {
      "id": "nautica-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/nautica-giyim-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -18401,7 +18473,7 @@
     {
      "id": "occasion-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/occasion-giyim-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -18470,7 +18542,7 @@
     {
      "id": "superstep-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/superstep-giyim-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -18533,12 +18605,12 @@
     "paid_for": null
    },
    "starts_on": "2026-01-06",
-   "ends_on": "2027-01-31",
+   "ends_on": "2027-12-31",
    "sources": [
     {
      "id": "kip-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/kip-giyim-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -18606,7 +18678,7 @@
     {
      "id": "ramsey-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/ramsey-giyim-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -18674,7 +18746,7 @@
     {
      "id": "avva-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/avva-giyim-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -18743,7 +18815,7 @@
     {
      "id": "derimod-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/derimod-giyim-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -18751,6 +18823,302 @@
     "status": "ready",
     "issues": []
    }
+  },
+  {
+   "id": "a18a94",
+   "title": "Divanev: 9 taksit",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 9
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "divanev"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-bonus",
+     "garanti-bonus",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-bonus-amex",
+     "garanti-amex",
+     "garanti-shop-fly",
+     "garanti-miles-smiles",
+     "garanti-fenerbahce-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2025-12-10",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "divanev-mobilya-taksit-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/divanev-mobilya-taksit-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Taksit sayısı ürüne ya da bayiye göre değişebilir."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "b1b6fd",
+   "title": "Puffy: 9 taksit",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 9
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "puffy"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-bonus",
+     "garanti-bonus",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-bonus-amex",
+     "garanti-amex",
+     "garanti-shop-fly",
+     "garanti-miles-smiles",
+     "garanti-fenerbahce-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2025-12-10",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "puffy-mobilya-taksit-kampanyalari",
+     "url": "https://www.bonus.com.tr/kampanyalar/puffy-mobilya-taksit-kampanyalari",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Taksit sayısı ürüne ya da bayiye göre değişebilir."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "b61e74",
+   "title": "Enza Home: 9 taksit",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 9
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "enza-home"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-bonus",
+     "garanti-bonus",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-bonus-amex",
+     "garanti-amex",
+     "garanti-shop-fly",
+     "garanti-miles-smiles",
+     "garanti-fenerbahce-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2025-12-10",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "enza-home-taksit-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/enza-home-taksit-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Taksit sayısı ürüne ya da bayiye göre değişebilir."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "28ed43",
+   "title": "Yataş Bedding: 9 taksit",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 9
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "yatas-bedding"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-bonus",
+     "garanti-bonus",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-bonus-amex",
+     "garanti-amex",
+     "garanti-shop-fly",
+     "garanti-miles-smiles",
+     "garanti-fenerbahce-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2025-12-10",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "yatas-bedding-taksit-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/yatas-bedding-taksit-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Taksit sayısı ürüne ya da bayiye göre değişebilir."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
   },
   {
    "id": "c5ef3c",
@@ -18812,7 +19180,7 @@
     {
      "id": "baymak-isitma-sogutma-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/baymak-isitma-sogutma-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -18880,7 +19248,7 @@
     {
      "id": "puma-giyim-taksit-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/puma-giyim-taksit-kampanyalari",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -18949,7 +19317,7 @@
     {
      "id": "barcin-spor-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/barcin-spor-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -19018,7 +19386,7 @@
     {
      "id": "kale-seramik-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/kale-seramik-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -19086,7 +19454,7 @@
     {
      "id": "yargici-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/yargici-giyim-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -19153,7 +19521,7 @@
     {
      "id": "brooks-brothers-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/brooks-brothers-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -19221,7 +19589,7 @@
     {
      "id": "altinyildiz-classics-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/altinyildiz-classics-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -19289,7 +19657,7 @@
     {
      "id": "beymen-business-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/beymen-business-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -19358,7 +19726,7 @@
     {
      "id": "boyner-giyim-taksit-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/boyner-giyim-taksit-kampanyalari",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -19426,7 +19794,7 @@
     {
      "id": "lee-wrangler-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/lee-wrangler-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -19494,7 +19862,7 @@
     {
      "id": "teknosa-taksit-elektronik-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/teknosa-taksit-elektronik-kampanyalari",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -19563,7 +19931,7 @@
     {
      "id": "bauhaus-yapi-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/bauhaus-yapi-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -19632,7 +20000,7 @@
     {
      "id": "jolly-turizm-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/jolly-turizm-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -19700,7 +20068,7 @@
     {
      "id": "defacto-taksit-giyim-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/defacto-taksit-giyim-kampanyalari",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -19781,7 +20149,7 @@
     {
      "id": "ikea-aile-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/ikea-aile-taksit-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -19789,6 +20157,6020 @@
     "status": "ready",
     "issues": []
    }
+  },
+  {
+   "id": "98ff27",
+   "title": "Market: 1.500 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 2000,
+      "max_amount": null,
+      "amount": 100
+     }
+    ],
+    "max_total": 1500,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": {
+     "payment_method": "bonusflas",
+     "amount": 25,
+     "max_total": 1500
+    }
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "market"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": [
+     "GIDA",
+     "3340"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-market-alisveris-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-market-alisveris-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Bonus üye iş yerlerinde geçerli."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "40cd42",
+   "title": "Giyim, Kozmetik: 1.500 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 3000,
+      "max_amount": null,
+      "amount": 120
+     }
+    ],
+    "max_total": 1500,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": {
+     "payment_method": "garantipay",
+     "amount": 30,
+     "max_total": 1500
+    }
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "giyim",
+     "kozmetik"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": [
+     "KAZAN",
+     "3340"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-giyim-canta-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-giyim-canta-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Bonus üye iş yerlerinde geçerli."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "8f4265",
+   "title": "Seçili alışveriş siteleri: 1.200 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 3500,
+      "max_amount": null,
+      "amount": 175
+     }
+    ],
+    "max_total": 1200,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": {
+     "payment_method": "garantipay",
+     "amount": 25,
+     "max_total": 1200
+    }
+   },
+   "scope": {
+    "merchants": [
+     "amazon",
+     "idefix",
+     "n11",
+     "pazarama",
+     "pttavm",
+     "trendyol"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": [
+     "ETICARETOCAK",
+     "3340"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-15",
+   "sources": [
+    {
+     "id": "bonus-eticaret-gp-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-eticaret-gp-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "dc8f11",
+   "title": "Elektronik, Beyaz eşya: 1.750 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 15000,
+      "max_amount": null,
+      "amount": 400
+     },
+     {
+      "min_amount": 20000,
+      "max_amount": null,
+      "amount": 600
+     },
+     {
+      "min_amount": 50000,
+      "max_amount": null,
+      "amount": 1000
+     },
+     {
+      "min_amount": 100000,
+      "max_amount": null,
+      "amount": 1750
+     }
+    ],
+    "max_total": 1750,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "elektronik",
+     "beyaz-esya"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": [
+     "ELEKTRONIKBONUS",
+     "3340"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-beyaz-esya-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-beyaz-esya-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Bonus üye iş yerlerinde geçerli."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "99d791",
+   "title": "Market: 1.050 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 10000,
+      "max_amount": null,
+      "amount": 500
+     }
+    ],
+    "max_total": 1050,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": {
+     "payment_method": "bonusflas",
+     "amount": 50,
+     "max_total": null
+    }
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "market"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-market-alisveris-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-market-alisveris-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Bonus üye iş yerlerinde geçerli."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "1eda1f",
+   "title": "Mobilya, dekorasyon: 2.050 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 15000,
+      "max_amount": null,
+      "amount": 750
+     },
+     {
+      "min_amount": 30000,
+      "max_amount": null,
+      "amount": 1000
+     },
+     {
+      "min_amount": 50000,
+      "max_amount": null,
+      "amount": 1200
+     },
+     {
+      "min_amount": 100000,
+      "max_amount": null,
+      "amount": 2000
+     }
+    ],
+    "max_total": 2050,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": {
+     "payment_method": "mobile_contactless_or_qr",
+     "amount": 50,
+     "max_total": null
+    }
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "ev"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-mobilya-alisveris-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-mobilya-alisveris-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Bonus üye iş yerlerinde geçerli."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "eea21f",
+   "title": "Lastik, bakım, yedek parça: 600 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 10000,
+      "max_amount": null,
+      "amount": 300
+     },
+     {
+      "min_amount": 50000,
+      "max_amount": null,
+      "amount": 600
+     }
+    ],
+    "max_total": 600,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "otomotiv"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": [
+     "OTOMOTIVOCAK",
+     "3340"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-otomotiv-lastik-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-otomotiv-lastik-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Bonus üye iş yerlerinde geçerli."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "16fce4",
+   "title": "Restoran: 600 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 1500,
+      "max_amount": null,
+      "amount": 100
+     }
+    ],
+    "max_total": 600,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": {
+     "payment_method": "mobile_contactless_or_qr",
+     "amount": 20,
+     "max_total": 100
+    }
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "restoran"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-restoran-bf-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-restoran-bf-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "ceebda",
+   "title": "Duty Free: 400 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 2500,
+      "max_amount": null,
+      "amount": 200
+     }
+    ],
+    "max_total": 400,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "yurt-disi"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-duty-free-kampanyalari",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-duty-free-kampanyalari",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Sanal kartlar dahil değil."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "807d25",
+   "title": "Yurt dışı harcama: 1.250 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 30000,
+      "max_amount": null,
+      "amount": 500
+     },
+     {
+      "min_amount": 80000,
+      "max_amount": null,
+      "amount": 1250
+     }
+    ],
+    "max_total": 1250,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": true,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "yurt-disi"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-yurt-disi-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-yurt-disi-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "a1e655",
+   "title": "Yurt dışı harcama: 500 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 7000,
+      "max_amount": null,
+      "amount": 500
+     }
+    ],
+    "max_total": 500,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "yurt-disi"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-alisveris-bf-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-alisveris-bf-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Sanal kartlar dahil değil."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "d43fb1",
+   "title": "Yurt dışı siteler: 250 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 3000,
+      "max_amount": null,
+      "amount": 250
+     }
+    ],
+    "max_total": 250,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "yurt-disi"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-alisveris-internet-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-alisveris-internet-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "d50da4",
+   "title": "Restoran: 325 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 2000,
+      "max_amount": null,
+      "amount": 150
+     }
+    ],
+    "max_total": 325,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": {
+     "payment_method": "mobile_contactless_or_qr",
+     "amount": 25,
+     "max_total": null
+    }
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "restoran"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-cevreci-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-platinum-restoran-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-platinum-restoran-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Yalnızca Bonus Platinum kartlarda geçerli."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "c24d19",
+   "title": "İnternet alışverişi: 150 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 5000,
+      "max_amount": null,
+      "amount": 150
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [],
+    "all_merchants": true,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-cevreci-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-platinum-eticaret-kampanyalari",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-platinum-eticaret-kampanyalari",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Yalnızca Bonus Platinum kartlarda geçerli.",
+    "Bonus üye iş yerlerinde geçerli."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "31c1f6",
+   "title": "Bonus Parkorman: %10 bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 10
+     }
+    ],
+    "max_total": 500,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "parkorman"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus",
+     "garanti-money-bonus",
+     "garanti-bonus-genc",
+     "garanti-flexi"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-parkorman-eglence-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-parkorman-eglence-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "c400d2",
+   "title": "Veteriner, pet shop: %10 bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 750,
+      "max_amount": null,
+      "percent": 10
+     }
+    ],
+    "max_total": 200,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "evcil-hayvan"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-cevreci-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": [
+     "DOST",
+     "3340"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-veteriner-petshop-kampanyalari",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-veteriner-petshop-kampanyalari",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "f5ca86",
+   "title": "Giyim: 500 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 1000,
+      "max_amount": null,
+      "amount": 100
+     }
+    ],
+    "max_total": 500,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "giyim"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-genc"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": [
+     "GIYIMGENC",
+     "3340"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-genc-giyim-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-giyim-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Bonus üye iş yerlerinde geçerli."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "a68bbe",
+   "title": "Steam, iTunes, GeForce NOW: 500 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 300,
+      "max_amount": null,
+      "amount": 100
+     }
+    ],
+    "max_total": 500,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "steam",
+     "itunes",
+     "geforce-now"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-genc"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-genc-steam-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-steam-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "9cd9d6",
+   "title": "Market: 550 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 500,
+      "max_amount": null,
+      "amount": 80
+     }
+    ],
+    "max_total": 550,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": {
+     "payment_method": "mobile_contactless_or_qr",
+     "amount": 30,
+     "max_total": 150
+    }
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "market"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-genc"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": [
+     "GENCMARKET",
+     "3340"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-genc-market-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-market-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Bonus üye iş yerlerinde geçerli."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "d5afac",
+   "title": "Kitap, kırtasiye: 500 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 500,
+      "max_amount": null,
+      "amount": 100
+     }
+    ],
+    "max_total": 500,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "kitap-kirtasiye"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-genc"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": [
+     "GENCKIRTASIYE",
+     "3340"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-genc-kirtasiye-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-kirtasiye-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Bonus üye iş yerlerinde geçerli."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "540d55",
+   "title": "Restoran: 550 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 500,
+      "max_amount": null,
+      "amount": 80
+     }
+    ],
+    "max_total": 550,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": {
+     "payment_method": "mobile_contactless_or_qr",
+     "amount": 30,
+     "max_total": 150
+    }
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "restoran"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-genc"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-genc-restoran-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-restoran-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Bonus üye iş yerlerinde geçerli."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "e4a3dd",
+   "title": "Network: 6 taksit",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "network"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-miles-smiles",
+     "garanti-shop-fly",
+     "garanti-amex",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-12-31",
+   "sources": [
+    {
+     "id": "network-giyim-taksit-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/network-giyim-taksit-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "8b3a93",
+   "title": "Divarese: 6 taksit",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "divarese"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-miles-smiles",
+     "garanti-shop-fly",
+     "garanti-amex",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-12-31",
+   "sources": [
+    {
+     "id": "divarese-giyim-taksit-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/divarese-giyim-taksit-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "1e0952",
+   "title": "Beymen Club: 6 taksit",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "installments": 6
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "beymen-club"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-bonus",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-miles-smiles",
+     "garanti-shop-fly",
+     "garanti-amex",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-12-31",
+   "sources": [
+    {
+     "id": "beymen-club-taksit-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/beymen-club-taksit-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "cfbf57",
+   "title": "Petrol Ofisi: 500 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 1700,
+      "max_amount": null,
+      "amount": 500
+     }
+    ],
+    "max_total": 500,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 4,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "petrol-ofisi"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-bonus",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": [
+     "POAS",
+     "3340"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-02-15",
+   "sources": [
+    {
+     "id": "petrol-ofisi-bonus-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/petrol-ofisi-bonus-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Sanal kartlar dahil değil.",
+    "Taksitli işlemler dahil değil."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "68901d",
+   "title": "Petrol Ofisi: 50 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 1700,
+      "max_amount": null,
+      "amount": 50
+     }
+    ],
+    "max_total": 50,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "petrol-ofisi"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-amex",
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-02-15",
+   "sources": [
+    {
+     "id": "petrol-ofisi-qr-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/petrol-ofisi-qr-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Sanal kartlar dahil değil.",
+    "Taksitli işlemler dahil değil."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "b9654e",
+   "title": "Seçili alışveriş siteleri: 1.250 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 15000,
+      "max_amount": null,
+      "amount": 500
+     },
+     {
+      "min_amount": 30000,
+      "max_amount": null,
+      "amount": 800
+     },
+     {
+      "min_amount": 50000,
+      "max_amount": null,
+      "amount": 1250
+     }
+    ],
+    "max_total": 1250,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "amazon",
+     "hepsiburada",
+     "idefix",
+     "n11",
+     "pazarama",
+     "pttavm",
+     "trendyol"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": [
+     "OCAKBONUS",
+     "3340"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-alisveris-eticaret-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-alisveris-eticaret-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "5c8a2d",
+   "title": "Bath & Body Works: 300 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 3000,
+      "max_amount": null,
+      "amount": 300
+     }
+    ],
+    "max_total": 300,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "bath-body-works"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bathandbodyworks-kozmetik-bf-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/bathandbodyworks-kozmetik-bf-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Taksitli işlemler dahil değil."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "c6c69b",
+   "title": "Yapı marketi: 1.500 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 10000,
+      "max_amount": null,
+      "amount": 400
+     },
+     {
+      "min_amount": 25000,
+      "max_amount": null,
+      "amount": 600
+     },
+     {
+      "min_amount": 50000,
+      "max_amount": null,
+      "amount": 1000
+     },
+     {
+      "min_amount": 75000,
+      "max_amount": null,
+      "amount": 1500
+     }
+    ],
+    "max_total": 1500,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "yapi-market"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": [
+     "YAPIMARKET",
+     "3340"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-yapi-market-kampanyalari",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-yapi-market-kampanyalari",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "9128d9",
+   "title": "AVVA: 800 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 10000,
+      "max_amount": null,
+      "amount": 800
+     }
+    ],
+    "max_total": 800,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "avva"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "avva-bf-giyim-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/avva-bf-giyim-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "7efd21",
+   "title": "AVVA: 500 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 5000,
+      "max_amount": null,
+      "amount": 500
+     }
+    ],
+    "max_total": 500,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "avva"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "garantipay",
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "avva-gp-giyim-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/avva-gp-giyim-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "6d3147",
+   "title": "Uber Eats Trendyol Go, GetirYemek: %15 bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 1000,
+      "max_amount": null,
+      "percent": 15
+     }
+    ],
+    "max_total": 500,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "uber-eats-trendyol-go",
+     "getiryemek"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "ubereats-trendyolgo-getiryemek-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/ubereats-trendyolgo-getiryemek-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "22a103",
+   "title": "Shell: %50 bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 600,
+      "max_amount": null,
+      "percent": 50
+     }
+    ],
+    "max_total": 500,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "shell"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "shell-recharge-bonus-kampanyalari",
+     "url": "https://www.bonus.com.tr/kampanyalar/shell-recharge-bonus-kampanyalari",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "326b94",
+   "title": "Pierre Cardin: 600 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 7000,
+      "max_amount": null,
+      "amount": 600
+     }
+    ],
+    "max_total": 600,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "pierre-cardin"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "garantipay",
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "pierrecardin-com-tr-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/pierrecardin-com-tr-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "8f4b9e",
+   "title": "U.S. Polo Assn.: 500 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 6000,
+      "max_amount": null,
+      "amount": 500
+     }
+    ],
+    "max_total": 500,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "us-polo-assn"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "garantipay",
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "uspoloassn-gp-giyim-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/uspoloassn-gp-giyim-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "84286d",
+   "title": "Kip: 650 TL mağaza bonusu",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 6500,
+      "max_amount": null,
+      "amount": 650
+     }
+    ],
+    "max_total": 650,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "kip"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "kip-giyim-bf-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/kip-giyim-bf-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "4d23b9",
+   "title": "Ramsey: 850 TL mağaza bonusu",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 8500,
+      "max_amount": null,
+      "amount": 850
+     }
+    ],
+    "max_total": 850,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "ramsey"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "ramsey-bf-giyim-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/ramsey-bf-giyim-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "81b592",
+   "title": "Derimod: 750 TL mağaza bonusu",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 7500,
+      "max_amount": null,
+      "amount": 750
+     }
+    ],
+    "max_total": 750,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "derimod"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-amex",
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "derimod-giyim-bf-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/derimod-giyim-bf-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "94f9b1",
+   "title": "DeFacto: 500 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 2500,
+      "max_amount": null,
+      "amount": 500
+     }
+    ],
+    "max_total": 500,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "defacto"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-carsi-defacto-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-carsi-defacto-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Alışveriş Bonus Çarşı üzerinden yapılır."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "1422e9",
+   "title": "DeFacto: 150 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 5000,
+      "max_amount": null,
+      "amount": 150
+     }
+    ],
+    "max_total": 150,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "defacto"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-amex",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "mobile_contactless_or_qr",
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "defacto-bonus-odeme-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/defacto-bonus-odeme-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "52b6e9",
+   "title": "DeFacto: 500 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 3000,
+      "max_amount": null,
+      "amount": 500
+     }
+    ],
+    "max_total": 500,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "defacto"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "garantipay",
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "defacto-com-tr-kampanyalari",
+     "url": "https://www.bonus.com.tr/kampanyalar/defacto-com-tr-kampanyalari",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "f65e0a",
+   "title": "DeFacto: 450 TL mağaza bonusu",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 4500,
+      "max_amount": null,
+      "amount": 450
+     }
+    ],
+    "max_total": 450,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "defacto"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-amex",
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "defacto-bf-giyim-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/defacto-bf-giyim-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "dd509a",
+   "title": "Karaca, Emsan: 1.000 TL'ye varan mağaza bonusu",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 4999,
+      "max_amount": null,
+      "amount": 500
+     },
+     {
+      "min_amount": 49999,
+      "max_amount": null,
+      "amount": 1000
+     }
+    ],
+    "max_total": 1000,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "karaca",
+     "emsan"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-amex",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "karaca-grup-bonus-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/karaca-grup-bonus-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "363f9d",
+   "title": "Uber Eats Trendyol Go, GetirYemek: 300 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 1250,
+      "max_amount": null,
+      "amount": 300
+     }
+    ],
+    "max_total": 300,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "uber-eats-trendyol-go",
+     "getiryemek"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "trendyol-go-bonus-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/trendyol-go-bonus-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "9a92dc",
+   "title": "DeFacto: 500 TL indirim",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 2500,
+      "max_amount": null,
+      "amount": 500
+     }
+    ],
+    "max_total": 500,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "defacto"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-genc"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-genc-defacto-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-defacto-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "ef5f40",
+   "title": "Coffy: 300 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 300,
+      "max_amount": null,
+      "amount": 50
+     }
+    ],
+    "max_total": 300,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "coffy"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-genc-coffy-kampanyalari",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-coffy-kampanyalari",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Yalnızca 12-29 yaş arasındakilere."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "c4f5bf",
+   "title": "Giyim, Kozmetik: 1.000 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 10000,
+      "max_amount": null,
+      "amount": 350
+     },
+     {
+      "min_amount": 15000,
+      "max_amount": null,
+      "amount": 500
+     },
+     {
+      "min_amount": 50000,
+      "max_amount": null,
+      "amount": 1000
+     }
+    ],
+    "max_total": 1000,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "giyim",
+     "kozmetik"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-is-yeri-kampanyalari",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-is-yeri-kampanyalari",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Bonus üye iş yerlerinde geçerli."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "ba8cbf",
+   "title": "Jolly: seçili otel ve turlarda 7.500 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "perk",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "jolly-tur"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-paracard",
+     "garanti-flexi"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "jolly-tur-bf-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/jolly-tur-bf-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "e4fa10",
+   "title": "Domino's: 400 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 1000,
+      "max_amount": null,
+      "amount": 100
+     }
+    ],
+    "max_total": 400,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "domino-s"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-genc-dominos-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-dominos-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Yalnızca 12-29 yaş arasındakilere.",
+    "Bonus üye iş yerlerinde geçerli."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "cb404a",
+   "title": "Ted Baker: %10 indirim",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 20000,
+      "max_amount": null,
+      "percent": 10
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "ted-baker"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus",
+     "garanti-money-bonus",
+     "garanti-bonus-genc",
+     "garanti-flexi",
+     "garanti-bonus-amex",
+     "garanti-amex",
+     "garanti-shop-fly",
+     "garanti-miles-smiles",
+     "garanti-fenerbahce-bonus",
+     "garanti-paracard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "ted-baker-indirim-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/ted-baker-indirim-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "0e9139",
+   "title": "Tüm alışverişler: 600 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 1500,
+      "max_amount": null,
+      "amount": 25
+     }
+    ],
+    "max_total": 600,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [],
+    "all_merchants": true,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-amex",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "mobile_contactless_or_qr",
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-mobil-odeme-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-mobil-odeme-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "777ac2",
+   "title": "Open English: 1.000 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 20000,
+      "max_amount": null,
+      "amount": 1000
+     }
+    ],
+    "max_total": 1000,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "open-english"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-open-english-kampanyalari",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-open-english-kampanyalari",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Yalnızca 18-29 yaş arasındakilere.",
+    "Taksitli işlemler dahil değil."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "1d83ae",
+   "title": "Starbucks: 300 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 300,
+      "max_amount": null,
+      "amount": 50
+     }
+    ],
+    "max_total": 300,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "starbucks"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-genc-starbucks-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-starbucks-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Yalnızca 12-29 yaş arasındakilere."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "10f721",
+   "title": "A101: 1.200 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 10000,
+      "max_amount": null,
+      "amount": 600
+     }
+    ],
+    "max_total": 1200,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "a101"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "garantipay",
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "a101-ekstra-market-kampanyalari",
+     "url": "https://www.bonus.com.tr/kampanyalar/a101-ekstra-market-kampanyalari",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "4c1029",
+   "title": "Ovolt: 750 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 350,
+      "max_amount": null,
+      "amount": 75
+     }
+    ],
+    "max_total": 750,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "ovolt"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "ovolt-akaryakit-bonus-kampanyalari",
+     "url": "https://www.bonus.com.tr/kampanyalar/ovolt-akaryakit-bonus-kampanyalari",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "3efb52",
+   "title": "A101 Kapıda: 150 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 2000,
+      "max_amount": null,
+      "amount": 150
+     }
+    ],
+    "max_total": 150,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "a101-kapida"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "a101-kapida-bonus-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/a101-kapida-bonus-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "70e9a8",
+   "title": "A101 Pati: 150 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 1000,
+      "max_amount": null,
+      "amount": 75
+     }
+    ],
+    "max_total": 150,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "a101-pati"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "garantipay",
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "a101-pati-bonus-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/a101-pati-bonus-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "7458de",
+   "title": "Brooks Brothers: %10 indirim",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 20000,
+      "max_amount": null,
+      "percent": 10
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "brooks-brothers"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus",
+     "garanti-money-bonus",
+     "garanti-bonus-genc",
+     "garanti-flexi",
+     "garanti-bonus-amex",
+     "garanti-amex",
+     "garanti-shop-fly",
+     "garanti-miles-smiles",
+     "garanti-fenerbahce-bonus",
+     "garanti-paracard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "brooks-brothers-indirim-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/brooks-brothers-indirim-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "d42c64",
+   "title": "Lee, Wrangler, Dockers: 500 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 7500,
+      "max_amount": null,
+      "amount": 500
+     }
+    ],
+    "max_total": 500,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "lee",
+     "wrangler",
+     "dockers"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "lee-wrangler-dockers-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/lee-wrangler-dockers-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "eae734",
+   "title": "Jumbo: 1.000 TL'ye varan mağaza bonusu",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 4999,
+      "max_amount": null,
+      "amount": 500
+     },
+     {
+      "min_amount": 49999,
+      "max_amount": null,
+      "amount": 1000
+     }
+    ],
+    "max_total": 1000,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "jumbo"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-amex",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "jumbo-ev-tekstili-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/jumbo-ev-tekstili-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "70a33a",
+   "title": "Yargıcı: 1.000 TL mağaza bonusu",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 15000,
+      "max_amount": null,
+      "amount": 1000
+     }
+    ],
+    "max_total": 1000,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "yargici"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "yargici-giyim-bf-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/yargici-giyim-bf-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Sanal kartlar dahil değil."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "0ba470",
+   "title": "Market: 1.300 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 30000,
+      "max_amount": null,
+      "amount": 1250
+     }
+    ],
+    "max_total": 1300,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": {
+     "payment_method": "bonusflas",
+     "amount": 50,
+     "max_total": 1300
+    }
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "market"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": [
+     "BONUSGIDA",
+     "3340"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-market-alisveris-kampanyalari",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-market-alisveris-kampanyalari",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Bonus üye iş yerlerinde geçerli."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "6c953e",
+   "title": "PUMA: 500 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 5000,
+      "max_amount": null,
+      "amount": 500
+     }
+    ],
+    "max_total": 500,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "puma"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "puma-giyim-bf-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/puma-giyim-bf-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "0258ad",
+   "title": "COMMUNITÉ: 2.000 TL mağaza bonusu",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 20000,
+      "max_amount": null,
+      "amount": 2000
+     }
+    ],
+    "max_total": 2000,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "communite"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-amex",
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "communite-giyim-bonus-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/communite-giyim-bonus-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "e1f436",
+   "title": "Cacharel: 900 TL mağaza bonusu",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 10000,
+      "max_amount": null,
+      "amount": 900
+     }
+    ],
+    "max_total": 900,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "cacharel"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "cacharel-bf-bonus-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/cacharel-bf-bonus-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "c51bda",
+   "title": "Pierre Cardin: 800 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 8000,
+      "max_amount": null,
+      "amount": 800
+     }
+    ],
+    "max_total": 800,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "pierre-cardin"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "pierre-cardin-bf-kampanyalari",
+     "url": "https://www.bonus.com.tr/kampanyalar/pierre-cardin-bf-kampanyalari",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Sanal kartlar dahil değil."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "0add66",
+   "title": "U.S. Polo Assn.: 600 TL mağaza bonusu",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 7000,
+      "max_amount": null,
+      "amount": 600
+     }
+    ],
+    "max_total": 600,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "us-polo-assn"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "uspoloassn-bf-giyim-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/uspoloassn-bf-giyim-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "b23093",
+   "title": "U.S. Polo Assn.: 150 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 5000,
+      "max_amount": null,
+      "amount": 150
+     }
+    ],
+    "max_total": 150,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "us-polo-assn"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-amex",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "mobile_contactless_or_qr",
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "uspoloassn-giyim-alisveris-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/uspoloassn-giyim-alisveris-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "fa61e3",
+   "title": "Boyner: 750 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 5000,
+      "max_amount": null,
+      "amount": 750
+     }
+    ],
+    "max_total": 750,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "boyner"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "garantipay",
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "boyner-giyim-gp-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/boyner-giyim-gp-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "a1dfca",
+   "title": "Victoria's Secret: 700 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 7000,
+      "max_amount": null,
+      "amount": 600
+     }
+    ],
+    "max_total": 700,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": {
+     "payment_method": "garantipay",
+     "amount": 100,
+     "max_total": null
+    }
+   },
+   "scope": {
+    "merchants": [
+     "victorias-secret"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "victorias-secret-bf-kampanyalari",
+     "url": "https://www.bonus.com.tr/kampanyalar/victorias-secret-bf-kampanyalari",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "908c4d",
+   "title": "Altınyıldız Classics: 1.000 TL mağaza bonusu",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "store_bonus",
+    "tiers": [
+     {
+      "min_amount": 10000,
+      "max_amount": null,
+      "amount": 1000
+     }
+    ],
+    "max_total": 1000,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "altinyildiz-classics"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "altinyildiz-classics-bf-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/altinyildiz-classics-bf-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "db14ac",
+   "title": "Altınyıldız Classics: 500 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 5000,
+      "max_amount": null,
+      "amount": 500
+     }
+    ],
+    "max_total": 500,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "altinyildiz-classics"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "garantipay",
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "altinyildizclassics-com-giyim-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/altinyildizclassics-com-giyim-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "091f32",
+   "title": "Yataş Bedding: 400 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 4000,
+      "max_amount": null,
+      "amount": 400
+     }
+    ],
+    "max_total": 400,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "yatas-bedding"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-carsi-yatasbedding-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-carsi-yatasbedding-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Alışveriş Bonus Çarşı üzerinden yapılır."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "03a993",
+   "title": "Karaca, Emsan: 8 taksit",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 49999,
+      "max_amount": null,
+      "installments": 8
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "karaca",
+     "emsan"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-miles-smiles",
+     "garanti-shop-fly",
+     "garanti-amex",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "karaca-grup-taksit-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/karaca-grup-taksit-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "b3583c",
+   "title": "Ted Baker: 1.500 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 15000,
+      "max_amount": null,
+      "amount": 1500
+     }
+    ],
+    "max_total": 1500,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "ted-baker"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "ted-baker-bonus-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/ted-baker-bonus-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "6708f3",
+   "title": "Brooks Brothers: 1.500 TL bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 15000,
+      "max_amount": null,
+      "amount": 1500
+     }
+    ],
+    "max_total": 1500,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "brooks-brothers"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "brooks-brothers-bf-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/brooks-brothers-bf-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "ad3665",
+   "title": "Boyner: 900 TL indirim",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 7500,
+      "max_amount": null,
+      "amount": 900
+     }
+    ],
+    "max_total": 900,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "boyner"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus",
+     "garanti-money-bonus",
+     "garanti-bonus-genc",
+     "garanti-flexi",
+     "garanti-bonus-amex",
+     "garanti-amex",
+     "garanti-shop-fly",
+     "garanti-miles-smiles",
+     "garanti-fenerbahce-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "boyner-giyim-indirim-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/boyner-giyim-indirim-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "7ea87f",
+   "title": "Tüm alışverişler: 250 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 500,
+      "max_amount": null,
+      "amount": 25
+     }
+    ],
+    "max_total": 250,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [],
+    "all_merchants": true,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-genc"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "mobile_contactless_or_qr",
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "bonus-genc-odeme-kampanyalari",
+     "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-odeme-kampanyalari",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "763cbb",
+   "title": "Migros Hemen: 400 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 1000,
+      "max_amount": null,
+      "amount": 100
+     }
+    ],
+    "max_total": 400,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "migros-hemen"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "migros-hemen-gp-kampanya",
+     "url": "https://www.bonus.com.tr/kampanyalar/migros-hemen-gp-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Yalnızca 18-29 yaş arasındakilere.",
+    "Taksitli işlemler dahil değil."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "84433a",
+   "title": "Payfour: 400 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 5000,
+      "max_amount": null,
+      "amount": 200
+     }
+    ],
+    "max_total": 400,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "payfour"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-amex",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-27",
+   "sources": [
+    {
+     "id": "payfour-market-bonus-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/payfour-market-bonus-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "3dcc3d",
+   "title": "CarrefourSA: 500 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 3000,
+      "max_amount": null,
+      "amount": 200
+     }
+    ],
+    "max_total": 500,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "carrefoursa"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-amex",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-27",
+   "sources": [
+    {
+     "id": "carrefoursa-market-odeme-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/carrefoursa-market-odeme-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "ca5d13",
+   "title": "CarrefourSA: 500 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 3000,
+      "max_amount": null,
+      "amount": 200
+     }
+    ],
+    "max_total": 500,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": {
+     "payment_method": "garantipay",
+     "amount": 50,
+     "max_total": 500
+    }
+   },
+   "scope": {
+    "merchants": [
+     "carrefoursa"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-paracard",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-27",
+   "sources": [
+    {
+     "id": "carrefoursa-com-bonus-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/carrefoursa-com-bonus-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "a93fbb",
+   "title": "Hepsiburada: 400 TL'ye varan bonus",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "bonus",
+    "tiers": [
+     {
+      "min_amount": 4000,
+      "max_amount": null,
+      "amount": 300
+     }
+    ],
+    "max_total": 400,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "hepsiburada"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus-business",
+     "garanti-bonus-genc",
+     "garanti-money-bonus",
+     "garanti-flexi",
+     "garanti-bonus"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "garantipay",
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-15",
+   "sources": [
+    {
+     "id": "hepsiburada-eticaret-bonus-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/hepsiburada-eticaret-bonus-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "f024af",
+   "title": "Altınyıldız Classics: %10 indirim",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 10000,
+      "max_amount": null,
+      "percent": 10
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "altinyildiz-classics"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus",
+     "garanti-money-bonus",
+     "garanti-bonus-genc",
+     "garanti-flexi",
+     "garanti-bonus-amex",
+     "garanti-amex",
+     "garanti-shop-fly",
+     "garanti-miles-smiles",
+     "garanti-fenerbahce-bonus",
+     "garanti-paracard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-15",
+   "sources": [
+    {
+     "id": "altinyildiz-classics-indirim-kampanyalari",
+     "url": "https://www.bonus.com.tr/kampanyalar/altinyildiz-classics-indirim-kampanyalari",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "24c1fb",
+   "title": "Lee, Wrangler, Dockers: %10 indirim",
+   "bank": "Garanti BBVA",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 5000,
+      "max_amount": null,
+      "percent": 10
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "lee",
+     "wrangler",
+     "dockers"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "garanti-bonus",
+     "garanti-money-bonus",
+     "garanti-bonus-genc",
+     "garanti-flexi",
+     "garanti-bonus-amex",
+     "garanti-amex",
+     "garanti-shop-fly",
+     "garanti-miles-smiles",
+     "garanti-fenerbahce-bonus",
+     "garanti-paracard"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "BonusFlaş",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-10",
+   "sources": [
+    {
+     "id": "leewranglerdockers-giyim-indirim-kampanyasi",
+     "url": "https://www.bonus.com.tr/kampanyalar/leewranglerdockers-giyim-indirim-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
   },
   {
    "id": "a242dc",
@@ -19842,7 +26224,7 @@
     {
      "id": "mobilin-akbanklisi-tod-1-aylik-super-lig-paketi",
      "url": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-tod-1-aylik-super-lig-paketi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -19903,7 +26285,7 @@
     {
      "id": "mobilin-akbanklisi-ile-tod-1-aylik-eglence-paketi",
      "url": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-ile-tod-1-aylik-eglence-paketi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -19966,7 +26348,7 @@
     {
      "id": "mobilin-akbanklisi-ile-getirde-indirim",
      "url": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-ile-getirde-indirim",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -20028,7 +26410,7 @@
     {
      "id": "english-home-kampanyasi",
      "url": "https://www.akbank.com/kampanyalar/english-home-kampanyasi",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -20090,7 +26472,7 @@
     {
      "id": "portakalbahcem-indirimi-akbank-mobilde",
      "url": "https://www.akbank.com/kampanyalar/portakalbahcem-indirimi-akbank-mobilde",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -20153,7 +26535,7 @@
     {
      "id": "emekli-market",
      "url": "https://www.teb.com.tr/sizin-icin/emekli-market",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -20216,7 +26598,7 @@
     {
      "id": "emekli-kart-saglik",
      "url": "https://www.teb.com.tr/sizin-icin/emekli-kart-saglik",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -20278,7 +26660,7 @@
     {
      "id": "ooautos",
      "url": "https://www.teb.com.tr/sizin-icin/ooautos",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -20350,6 +26732,70 @@
    }
   },
   {
+   "id": "c83ee2",
+   "title": "Auto King: %20 indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 20
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "auto-king-servis-merkezleri"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "cepteteb"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": null,
+    "code": "CEPTETEB Mobil'den alınır",
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2027-06-30",
+   "sources": [
+    {
+     "id": "autoking-y20",
+     "url": "https://www.teb.com.tr/sizin-icin/autoking-y20",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
    "id": "159bc6",
    "title": "Osevio: %15 indirim",
    "bank": "TEB",
@@ -20402,7 +26848,7 @@
     {
      "id": "osevio",
      "url": "https://www.teb.com.tr/sizin-icin/osevio",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -20410,6 +26856,70 @@
     "status": "ready",
     "issues": []
    }
+  },
+  {
+   "id": "6699d0",
+   "title": "Kiralarsın: %10 indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 10
+     }
+    ],
+    "max_total": null,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "kiralarsin"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "cepteteb"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": null,
+    "code": "CEPTETEB Mobil'den alınır",
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2027-07-06",
+   "sources": [
+    {
+     "id": "kiralarsin",
+     "url": "https://www.teb.com.tr/sizin-icin/kiralarsin",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
   },
   {
    "id": "dddd32",
@@ -20464,7 +26974,7 @@
     {
      "id": "emirates-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/emirates-indirim",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -20526,7 +27036,7 @@
     {
      "id": "muhiku",
      "url": "https://www.teb.com.tr/sizin-icin/muhiku",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -20534,6 +27044,70 @@
     "status": "ready",
     "issues": []
    }
+  },
+  {
+   "id": "bb4879",
+   "title": "Pelcare: %20 indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 2000,
+      "max_amount": null,
+      "percent": 20
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "pelcare"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "cepteteb"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": null,
+    "code": "CEPTETEB Mobil'den alınır",
+    "paid_for": null
+   },
+   "starts_on": "2026-03-06",
+   "ends_on": "2027-03-01",
+   "sources": [
+    {
+     "id": "pelcare-indirim",
+     "url": "https://www.teb.com.tr/sizin-icin/pelcare-indirim",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
   },
   {
    "id": "4ec4cf",
@@ -20599,7 +27173,7 @@
     {
      "id": "ikea-aile-9",
      "url": "https://www.teb.com.tr/sizin-icin/ikea-aile-9",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [
@@ -20663,7 +27237,7 @@
     {
      "id": "istanbul-modern-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/istanbul-modern-indirim",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -20856,7 +27430,7 @@
     {
      "id": "neolokal",
      "url": "https://www.teb.com.tr/sizin-icin/neolokal",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [
@@ -20922,7 +27496,7 @@
     {
      "id": "kontuar-pera",
      "url": "https://www.teb.com.tr/sizin-icin/kontuar-pera",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [
@@ -20988,7 +27562,7 @@
     {
      "id": "foxy-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/foxy-indirim",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [
@@ -21051,7 +27625,7 @@
     {
      "id": "harcama-sozu-5000",
      "url": "https://www.teb.com.tr/sizin-icin/harcama-sozu-5000",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [
@@ -21117,7 +27691,7 @@
     {
      "id": "akasya-otopark-kod",
      "url": "https://www.teb.com.tr/sizin-icin/akasya-otopark-kod",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -21126,6 +27700,1725 @@
     "issues": []
    },
    "added_on": "2026-12-31"
+  },
+  {
+   "id": "968cf1",
+   "title": "Market: 1.000 TL'ye varan indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 2000,
+      "max_amount": null,
+      "amount": 100
+     }
+    ],
+    "max_total": 1000,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": true,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "market"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-banka-karti"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": [
+     "MARKETINDIRIM",
+     "4616"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "debit-market-kampanyasi",
+     "url": "https://www.teb.com.tr/sizin-icin/debit-market-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "c3c6d0",
+   "title": "Market: 2.000 TL'ye varan indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 3000,
+      "max_amount": null,
+      "amount": 200
+     }
+    ],
+    "max_total": 2000,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": true,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "market"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-bonus",
+     "teb-infinite",
+     "teb-signature",
+     "teb-she"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": [
+     "ALISVERIS2",
+     "4616"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "market-indirim",
+     "url": "https://www.teb.com.tr/sizin-icin/market-indirim",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "dcaf95",
+   "title": "Elektronik: 2.000 TL'ye varan indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 5000,
+      "max_amount": null,
+      "amount": 500
+     }
+    ],
+    "max_total": 2000,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": true,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "elektronik"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-bonus",
+     "teb-infinite",
+     "teb-signature",
+     "teb-she"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": [
+     "ELEKTRONIK",
+     "4616"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "elektronik-2000",
+     "url": "https://www.teb.com.tr/sizin-icin/elektronik-2000",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "7a8725",
+   "title": "Akaryakıt: 500 TL indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 1500,
+      "max_amount": null,
+      "amount": 500
+     }
+    ],
+    "max_total": 500,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 4,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "akaryakit"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-banka-karti"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": [
+     "AKARYAKITINDIRIM",
+     "4616"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "akaryakit-iade",
+     "url": "https://www.teb.com.tr/sizin-icin/akaryakit-iade",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "069834",
+   "title": "Giyim: 5.000 TL'ye varan indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 5000,
+      "max_amount": null,
+      "amount": 500
+     }
+    ],
+    "max_total": 5000,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": true,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "giyim"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-bonus",
+     "teb-infinite",
+     "teb-signature",
+     "teb-she"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": [
+     "GIYIM1",
+     "4616"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "giyim-indirim",
+     "url": "https://www.teb.com.tr/sizin-icin/giyim-indirim",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "8a25a2",
+   "title": "Elektronik, Beyaz eşya: 800 TL'ye varan indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 5000,
+      "max_amount": null,
+      "amount": 400
+     }
+    ],
+    "max_total": 800,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "elektronik",
+     "beyaz-esya"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-banka-karti"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": [
+     "ESYAINDIRIM",
+     "4616"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "elektronik-iade",
+     "url": "https://www.teb.com.tr/sizin-icin/elektronik-iade",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "d778e9",
+   "title": "Restoran: 1.000 TL'ye varan indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 1500,
+      "max_amount": null,
+      "amount": 100
+     }
+    ],
+    "max_total": 1000,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": true,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "restoran"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-bonus",
+     "teb-infinite",
+     "teb-signature",
+     "teb-she"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": [
+     "RESTORAN",
+     "4616"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "1000tl-restoran",
+     "url": "https://www.teb.com.tr/sizin-icin/1000tl-restoran",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "9283d7",
+   "title": "Akaryakıt: 600 TL'ye varan indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 2000,
+      "max_amount": null,
+      "amount": 200
+     }
+    ],
+    "max_total": 600,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "akaryakit"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-bonus",
+     "teb-infinite",
+     "teb-signature",
+     "teb-she"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": [
+     "AKARYAKIT2027",
+     "4616"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "akaryakit-600",
+     "url": "https://www.teb.com.tr/sizin-icin/akaryakit-600",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "d64661",
+   "title": "Mobil temassız ödeme: 1.000 TL'ye varan indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 1500,
+      "max_amount": null,
+      "amount": 50
+     }
+    ],
+    "max_total": 1000,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [],
+    "all_merchants": true,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-bonus",
+     "teb-infinite",
+     "teb-signature",
+     "teb-she"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "mobile_contactless",
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": [
+     "INDIRIMNFC",
+     "4616"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "nfc-1000-indirim",
+     "url": "https://www.teb.com.tr/sizin-icin/nfc-1000-indirim",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "cdaeec",
+   "title": "Yapı marketi, Beyaz eşya, Mobilya, dekorasyon: 2.000 TL'ye varan indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 20000,
+      "max_amount": null,
+      "amount": 600
+     },
+     {
+      "min_amount": 50000,
+      "max_amount": null,
+      "amount": 1200
+     },
+     {
+      "min_amount": 100000,
+      "max_amount": null,
+      "amount": 2000
+     }
+    ],
+    "max_total": 2000,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": true,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "yapi-market",
+     "beyaz-esya",
+     "ev"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-bonus",
+     "teb-infinite",
+     "teb-signature",
+     "teb-she"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": [
+     "ESYA2026",
+     "4616"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "esya-2000",
+     "url": "https://www.teb.com.tr/sizin-icin/esya-2000",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "fde683",
+   "title": "Uçak bileti, Seyahat, konaklama: 1.000 TL'ye varan indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 25000,
+      "max_amount": null,
+      "amount": 500
+     }
+    ],
+    "max_total": 1000,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "ucak",
+     "seyahat"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-bonus",
+     "teb-infinite",
+     "teb-signature",
+     "teb-she"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": [
+     "SEYAHATKAMPANYA",
+     "4616"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "seyahat-indirim",
+     "url": "https://www.teb.com.tr/sizin-icin/seyahat-indirim",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "0aba4a",
+   "title": "Yurt dışında kartla ödeme: 500 TL indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 7000,
+      "max_amount": null,
+      "amount": 500
+     }
+    ],
+    "max_total": 500,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "yurt-disi"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-bonus",
+     "teb-infinite",
+     "teb-signature",
+     "teb-she"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": [
+     "YURTDISI500",
+     "4616"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "yurtdisi-500",
+     "url": "https://www.teb.com.tr/sizin-icin/yurtdisi-500",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "e6b9fb",
+   "title": "Lastik, bakım, yedek parça: 600 TL'ye varan indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 10000,
+      "max_amount": null,
+      "amount": 300
+     },
+     {
+      "min_amount": 50000,
+      "max_amount": null,
+      "amount": 600
+     }
+    ],
+    "max_total": 600,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": true,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "otomotiv"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-bonus",
+     "teb-infinite",
+     "teb-signature",
+     "teb-she"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": [
+     "OTOINDIRIM",
+     "4616"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "otomotiv-600",
+     "url": "https://www.teb.com.tr/sizin-icin/otomotiv-600",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "94e478",
+   "title": "Dijital üyelik: %25 indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 25
+     }
+    ],
+    "max_total": 300,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "dijital"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-bonus",
+     "teb-infinite",
+     "teb-signature",
+     "teb-she"
+    ],
+    "networks": [
+     "visa"
+    ],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": [
+     "DIGITAL2",
+     "4616"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "dijital-platform-indirim",
+     "url": "https://www.teb.com.tr/sizin-icin/dijital-platform-indirim",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Yalnızca 750 TL'ye kadar olan ödemelerde."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "fbad1b",
+   "title": "Toplu taşıma: %25 indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 100,
+      "max_amount": null,
+      "percent": 25
+     }
+    ],
+    "max_total": 150,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "ulasim"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-bonus",
+     "teb-infinite",
+     "teb-signature",
+     "teb-she"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": [
+     "ULASIM",
+     "4616"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "ulasim-150-indirim",
+     "url": "https://www.teb.com.tr/sizin-icin/ulasim-150-indirim",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "04d333",
+   "title": "Hastane, eczane: 3 taksit",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 1000,
+      "max_amount": null,
+      "installments": 3
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "saglik"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-bonus",
+     "teb-infinite",
+     "teb-signature",
+     "teb-she"
+    ],
+    "networks": [
+     "troy"
+    ],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": [
+     "TROYHASTANE",
+     "4616"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "troy-saglik3",
+     "url": "https://www.teb.com.tr/sizin-icin/troy-saglik3",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "94c258",
+   "title": "İstanbulkart yüklemesi: 300 TL'ye varan indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 500,
+      "max_amount": null,
+      "amount": 100
+     }
+    ],
+    "max_total": 300,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "istanbulkart"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-bonus",
+     "teb-infinite",
+     "teb-signature",
+     "teb-she"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-03-31",
+   "sources": [
+    {
+     "id": "istanbulkart-300",
+     "url": "https://www.teb.com.tr/sizin-icin/istanbulkart-300",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Ayda en fazla 100 TL; yükleme CEPTETEB Mobil'den yapılır."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "c44a4c",
+   "title": "Giyim, Kozmetik: 600 TL'ye varan indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 2500,
+      "max_amount": null,
+      "amount": 150
+     }
+    ],
+    "max_total": 600,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "giyim",
+     "kozmetik"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-banka-karti"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": [
+     "MODAINDIRIM",
+     "4616"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "giyim-kampanyasi",
+     "url": "https://www.teb.com.tr/sizin-icin/giyim-kampanyasi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "aef337",
+   "title": "Akasya AVM'de ücretsiz otopark",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "perk",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "akasya"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-infinite",
+     "teb-signature"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": null,
+    "sms": null,
+    "code": "CEPTETEB Mobil'den alınır",
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "akasya-otopark-bilgi",
+     "url": "https://www.teb.com.tr/sizin-icin/akasya-otopark-bilgi",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "097fdc",
+   "title": "Restoran: 625 TL'ye varan indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 1500,
+      "max_amount": null,
+      "amount": 125
+     }
+    ],
+    "max_total": 625,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "restoran"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-banka-karti"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": [
+     "INDIRIMRESTORAN",
+     "4616"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "restoran-harcama-kampanya",
+     "url": "https://www.teb.com.tr/sizin-icin/restoran-harcama-kampanya",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "60e08f",
+   "title": "Toplu taşıma: %25 indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 25
+     }
+    ],
+    "max_total": 150,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "ulasim"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-banka-karti"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": [
+     "INDIRIMULASIM1",
+     "4616"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "ulasim-iade",
+     "url": "https://www.teb.com.tr/sizin-icin/ulasim-iade",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "709c51",
+   "title": "İnternet alışverişi: 500 TL'ye varan indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 3000,
+      "max_amount": null,
+      "amount": 250
+     }
+    ],
+    "max_total": 500,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [],
+    "all_merchants": true,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-banka-karti"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "debit-iade-e-ticaret",
+     "url": "https://www.teb.com.tr/sizin-icin/debit-iade-e-ticaret",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "d36a96",
+   "title": "Karekodla ödeme: 500 TL'ye varan indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 1500,
+      "max_amount": null,
+      "amount": 50
+     }
+    ],
+    "max_total": 500,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [],
+    "all_merchants": true,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-banka-karti"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": "teb_qr",
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "debit-karekod",
+     "url": "https://www.teb.com.tr/sizin-icin/debit-karekod",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "9c5f85",
+   "title": "Uçak bileti, Seyahat, konaklama: 1.000 TL'ye varan indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 10000,
+      "max_amount": null,
+      "amount": 500
+     }
+    ],
+    "max_total": 1000,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "ucak",
+     "seyahat"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-banka-karti"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": [
+     "INDIRIMSEYAHAT",
+     "4616"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "debit-seyahat",
+     "url": "https://www.teb.com.tr/sizin-icin/debit-seyahat",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "38203f",
+   "title": "Yurt dışında kartla ödeme: 750 TL indirim",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "statement_credit",
+    "tiers": [
+     {
+      "min_amount": 6000,
+      "max_amount": null,
+      "amount": 750
+     }
+    ],
+    "max_total": 750,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "yurt-disi"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-banka-karti"
+    ],
+    "networks": [
+     "visa"
+    ],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": "CEPTETEB Mobil",
+    "sms": [
+     "DEBITVISA",
+     "4616"
+    ],
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "visa-iade",
+     "url": "https://www.teb.com.tr/sizin-icin/visa-iade",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
   },
   {
    "id": "739bda",
@@ -21192,7 +29485,7 @@
     {
      "id": "18-aralik-2026-–-20-ocak-2027-tarihleri-arasinda-worldcard-ile-ozdilek-magazalarindan-ve-marketlerin",
      "url": "https://www.worldcard.com.tr/kampanyalar/18-aralik-2026-–-20-ocak-2027-tarihleri-arasinda-worldcard-ile-ozdilek-magazalarindan-ve-marketlerin",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -21255,7 +29548,7 @@
     {
      "id": "world-platinum-ile-restoranda-10-indirim",
      "url": "https://www.worldcard.com.tr/kampanyalar/world-platinum-ile-restoranda-10-indirim",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [
@@ -21330,7 +29623,7 @@
     {
      "id": "ikeada-pesin-fiyatina-6-taksit-firsati-2026",
      "url": "https://www.worldcard.com.tr/kampanyalar/ikeada-pesin-fiyatina-6-taksit-firsati-2026",
-     "seen_at": "2026-12-31"
+     "seen_at": "2027-01-01"
     }
    ],
    "notes": [],
@@ -23109,6 +31402,18 @@
   {
    "title": "Sırada Afili Meslek Gruplarına Özel Araç ve Ekipman Alımlarında %100'e Varan Finansman Fırsatı Var!",
    "url": "https://www.denizbank.com/kampanya/afililere-ozel-kampanyalar/sirada-afili-meslek-gruplarina-ozel-arac-ve-ekipman-alimlarinda-100e-varan-finansman-firsati-var"
+  },
+  {
+   "title": "MTV Ödemelerinize 4 Taksit Fırsatı!",
+   "url": "https://www.teb.com.tr/sizin-icin/mtv-taksit-kampanyasi"
+  },
+  {
+   "title": "Ödemen Güvende Hoş Geldin Kampanyası",
+   "url": "https://www.akbank.com/kampanyalar/odemen-guvende-kampanyasi"
+  },
+  {
+   "title": "Enterprıse'da Hyundaı Tucson Otomatik 2.490 TL'den kiralama!",
+   "url": "https://www.bonus.com.tr/kampanyalar/enterprise-hyundai-bayon-kampanyalari"
   }
  ]
 }

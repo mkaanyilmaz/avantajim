@@ -5,6 +5,16 @@
   "category": "market"
  },
  {
+  "id": "a101-kapida",
+  "name": "A101 Kapıda",
+  "category": "market"
+ },
+ {
+  "id": "a101-pati",
+  "name": "A101 Pati",
+  "category": "market"
+ },
+ {
   "id": "adore-mobilya",
   "name": "Adore Mobilya",
   "category": "ev"
@@ -45,6 +55,11 @@
   "category": "optik"
  },
  {
+  "id": "auto-king-servis-merkezleri",
+  "name": "Auto King",
+  "category": "otomotiv"
+ },
+ {
   "id": "avansas",
   "name": "Avansas",
   "category": "kitap-kirtasiye"
@@ -73,6 +88,11 @@
   "id": "barcin-spor",
   "name": "Barçın Spor",
   "category": "spor"
+ },
+ {
+  "id": "bath-body-works",
+  "name": "Bath & Body Works",
+  "category": "kozmetik"
  },
  {
   "id": "batis-dukkan",
@@ -190,6 +210,11 @@
   "category": "bebek"
  },
  {
+  "id": "coffy",
+  "name": "Coffy",
+  "category": "restoran"
+ },
+ {
   "id": "colins",
   "name": "Colin's",
   "category": "giyim"
@@ -255,14 +280,29 @@
   "category": "restoran"
  },
  {
+  "id": "divanev",
+  "name": "Divanev",
+  "category": "beyaz-esya"
+ },
+ {
   "id": "divarese",
   "name": "Divarese",
+  "category": "giyim"
+ },
+ {
+  "id": "dockers",
+  "name": "Dockers",
   "category": "giyim"
  },
  {
   "id": "dogtas",
   "name": "Doğtaş",
   "category": "ev"
+ },
+ {
+  "id": "domino-s",
+  "name": "Domino's",
+  "category": "restoran"
  },
  {
   "id": "dyson",
@@ -273,6 +313,11 @@
   "id": "emirates",
   "name": "Emirates",
   "category": "ucak"
+ },
+ {
+  "id": "emsan",
+  "name": "Emsan",
+  "category": "ev"
  },
  {
   "id": "english-home",
@@ -298,6 +343,11 @@
   "id": "enuygun-ucak",
   "name": "ENUYGUN uçak bileti",
   "category": "ucak"
+ },
+ {
+  "id": "enza-home",
+  "name": "Enza Home",
+  "category": "ev"
  },
  {
   "id": "epic-games",
@@ -360,6 +410,11 @@
   "category": "dijital"
  },
  {
+  "id": "geforce-now",
+  "name": "GeForce NOW",
+  "category": "dijital"
+ },
+ {
   "id": "gemini",
   "name": "Gemini",
   "category": "dijital"
@@ -373,6 +428,11 @@
   "id": "getirbuyuk",
   "name": "GetirBüyük",
   "category": "market"
+ },
+ {
+  "id": "getiryemek",
+  "name": "GetirYemek",
+  "category": "restoran"
  },
  {
   "id": "getmobil",
@@ -500,6 +560,16 @@
   "category": "eglence"
  },
  {
+  "id": "istanbulkart",
+  "name": "İstanbulkart yüklemesi",
+  "category": "ulasim"
+ },
+ {
+  "id": "itunes",
+  "name": "iTunes",
+  "category": "dijital"
+ },
+ {
   "id": "jolly-tur",
   "name": "Jolly",
   "category": "seyahat"
@@ -556,8 +626,13 @@
  },
  {
   "id": "kip",
-  "name": "KİP",
+  "name": "Kip",
   "category": "giyim"
+ },
+ {
+  "id": "kiralarsin",
+  "name": "Kiralarsın",
+  "category": "elektronik"
  },
  {
   "id": "kitapyurdu",
@@ -618,6 +693,11 @@
   "id": "lazzoni",
   "name": "Lazzoni",
   "category": "ev"
+ },
+ {
+  "id": "lee",
+  "name": "Lee",
+  "category": "giyim"
  },
  {
   "id": "lee-wrangler",
@@ -682,6 +762,11 @@
  {
   "id": "migros",
   "name": "Migros",
+  "category": "market"
+ },
+ {
+  "id": "migros-hemen",
+  "name": "Migros Hemen",
   "category": "market"
  },
  {
@@ -790,9 +875,19 @@
   "category": "otomotiv"
  },
  {
+  "id": "open-english",
+  "name": "Open English",
+  "category": "egitim"
+ },
+ {
   "id": "osevio-com",
   "name": "Osevio",
   "category": "cicek"
+ },
+ {
+  "id": "ovolt",
+  "name": "Ovolt",
+  "category": "elektrikli-sarj"
  },
  {
   "id": "oxxo",
@@ -820,9 +915,24 @@
   "category": "seyahat"
  },
  {
+  "id": "parkorman",
+  "name": "Bonus Parkorman",
+  "category": "eglence"
+ },
+ {
+  "id": "payfour",
+  "name": "Payfour",
+  "category": "market"
+ },
+ {
   "id": "pazarama",
   "name": "Pazarama",
   "category": "e-ticaret"
+ },
+ {
+  "id": "pelcare",
+  "name": "Pelcare",
+  "category": "kozmetik"
  },
  {
   "id": "pelit",
@@ -868,6 +978,11 @@
   "id": "pttavm",
   "name": "PttAVM",
   "category": "e-ticaret"
+ },
+ {
+  "id": "puffy",
+  "name": "Puffy",
+  "category": "ev"
  },
  {
   "id": "puma",
@@ -933,6 +1048,11 @@
   "id": "schafer",
   "name": "Schafer",
   "category": "ev"
+ },
+ {
+  "id": "shell",
+  "name": "Shell",
+  "category": "akaryakit"
  },
  {
   "id": "siveno",
@@ -1070,6 +1190,11 @@
   "category": "ulasim"
  },
  {
+  "id": "uber-eats-trendyol-go",
+  "name": "Uber Eats Trendyol Go",
+  "category": "restoran"
+ },
+ {
   "id": "us-polo-assn",
   "name": "U.S. Polo Assn.",
   "category": "giyim"
@@ -1098,6 +1223,11 @@
   "id": "vestel",
   "name": "Vestel",
   "category": "beyaz-esya"
+ },
+ {
+  "id": "victorias-secret",
+  "name": "Victoria's Secret",
+  "category": "giyim"
  },
  {
   "id": "viessmann",
@@ -1135,6 +1265,11 @@
   "category": "egitim"
  },
  {
+  "id": "wrangler",
+  "name": "Wrangler",
+  "category": "giyim"
+ },
+ {
   "id": "yali-spor",
   "name": "Yalı Spor",
   "category": "spor"
@@ -1147,6 +1282,11 @@
  {
   "id": "yatas",
   "name": "Yataş",
+  "category": "ev"
+ },
+ {
+  "id": "yatas-bedding",
+  "name": "Yataş Bedding",
   "category": "ev"
  },
  {
