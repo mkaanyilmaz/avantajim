@@ -626,7 +626,7 @@
  },
  {
   "id": "kip",
-  "name": "Kip",
+  "name": "KİP",
   "category": "giyim"
  },
  {
@@ -1050,9 +1050,9 @@
   "category": "ev"
  },
  {
-  "id": "shell",
-  "name": "Shell",
-  "category": "akaryakit"
+  "id": "shell-recharge",
+  "name": "Shell Recharge",
+  "category": "elektrikli-sarj"
  },
  {
   "id": "siveno",

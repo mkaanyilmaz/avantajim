@@ -129,6 +129,8 @@ def garanti(b, url, c):
         notes.append("Yalnızca Bonus Platinum kartlarda geçerli.")
 
     own = re.sub(r"^Bonus Çarşı\s*", "", p["brand"]).strip()
+    if own == "Shell" and "Shell Recharge" in title:  # elektrikli araç şarjı; akaryakıt alana önerilmesin
+        own, sector = "Shell Recharge", "elektrikli-sarj"
     if own and not re.fullmatch(r"(?:Bonus|Garanti|Visa|Mastercard|American Express|TROY)(?: .*)?|", own, re.I):
         where["merchants"] = [b.merchant(x, sector) for x in SPLIT.get(own, [own])]
     else:
@@ -162,7 +164,7 @@ def garanti(b, url, c):
         if "Bonus üye iş yer" in win:
             notes.append("Bonus üye iş yerlerinde geçerli.")
 
-    m = re.search(r"([A-ZÇĞİÖŞÜ0-9]{3,20})[\"”]?\s+yazıp\s+(3340)", p["join"] + " " + p["other"])
+    m = re.search(r"([A-ZÇĞİÖŞÜ0-9]{2,20})[\"”]?\s+(?:yazıp|yazılarak)\s+(3340)", p["join"] + " " + p["other"])
     joins = re.search(r"hemen katıl", p["join"], re.I)
     fee = re.search(rf"(\d+(?:,\d+)?) TL[^.]*katılım ücret|katılım ücreti[^.]*?(\d+(?:,\d+)?) TL", text)
     if re.search(r"(?:sanal kart\w*[^.]{0,40})dahil değil", p["cards"]):
@@ -212,23 +214,30 @@ def garanti(b, url, c):
     if kind == "bonus" and is_store_bonus(title, own):
         kind = "store_bonus"
     pay = None if extra else "garantipay" if re.search(r"ödeme\w* GarantiPay ile|GarantiPay ile öde|GarantiPay'le", title + " " + lead) or "GarantiPay kullanılmadan" in p["other"] else \
-        "mobile_contactless_or_qr" if re.search(r"^Mobil Temassız|^QR|Mobil Temassız & QR|Mobil veya QR ile", title) else None
+        "mobile_contactless_or_qr" if re.search(r"^Mobil Temassız|^QR|Mobil Temassız & QR|Mobil veya QR ile|mobil temassız veya QR ile ödeme", title) else None
     if pay == "mobile_contactless_or_qr":
         common["channels"] = STORE_ONLY
     top = num(total[1]) if total else None
     one = not top and not cumulative and "amount" in tiers[-1] and not re.search(r"\bher\b", lead)
-    if one or cumulative and not top and "amount" in tiers[-1]:
+    if not top and not cumulative and "amount" in tiers[-1]:  # "her ay yapacağınız ilk alışverişe 150 TL": sınır yalnızca koşullarda yazar
+        limit = re.search(rf"en fazla {NUM}\s*TL(?: bonus)? kazan", p["other"])
+        if limit and (num(limit[1]) == tiers[-1]["amount"] or not extra):
+            top = num(limit[1])
+            one = top == tiers[-1]["amount"]
+    if one and not top or cumulative and not top and "amount" in tiers[-1]:
         top = tiers[-1]["amount"]
     if extra and top:  # "toplamda 1.500 TL" ana kazancı kapsıyorsa toplam odur, kapsamıyorsa iki sınır toplanır
         cap = extra["max_total"] or extra["amount"]
         top = cap if cap >= top else top + cap
+        limits = [num(x) for x in re.findall(rf"en fazla {NUM}\s*TL(?: bonus)? kazan", p["other"])]  # ek kazanç birden çok alışverişte alınabiliyorsa
+        top = max([top, *limits])
     if fee:
         notes.append(f"Bazı kartlarda {fee[1] or fee[2]} TL katılım ücreti alınır.")
     if own and top == tiers[-1].get("amount"):  # "her gün 75 TL, en fazla 750 TL" gibi sınır yalnızca koşullarda yazabilir
         limit = re.search(rf"en fazla {NUM}\s*TL(?: bonus)? kazan", p["other"])
         if limit and num(limit[1]) > top:
             top, one = num(limit[1]), False
-    times = re.search(r"ayrı günlerde[^.]*?(\d) defa", lead)
+    times = re.search(r"ayrı günlerde[^.]*?(\d) defa", lead) or re.search(r"ve üzeri (\d)\. \w*\s?(?:sipariş|harcama|alışveriş|işlem)", lead)
     made = record(url, c, kind, tiers, purchases=int(times[1]) if times else 1, total=top, uses=1 if one else None, extra=extra, cumulative=cumulative, pay=pay, notes=notes, **where, **common)
     if extra:
         made["derived"] = [top, extra["amount"]] if extra.pop("derived", False) else [top]  # kaynakta tek sayı olarak geçmeyebilir
@@ -246,7 +255,7 @@ GARANTI_SECTORS = [(r"yapı market", "yapi-market"), (r"(?<!yapı )market", "mar
 def is_store_bonus(title, own):
     """'600 TL Boyner bonus': yalnızca o mağazada harcanan bonus."""
     m = re.search(r"\d TL(?:['’]ye varan)? (?!Bonus\b)([^\d]{2,40}?) bonus", title)
-    return bool(m and own and lower(m[1]).split()[0][:3] in lower(own))
+    return bool(m and own and lower(m[1]).split()[0][:3].replace("ı", "i") in lower(own).replace("ı", "i"))
 
 
 def garanti_extra(win, tiers):
@@ -256,7 +265,7 @@ def garanti_extra(win, tiers):
     method = {"g": "garantipay", "m": "mobile_contactless_or_qr", "b": "bonusflas"}
     if m:
         return {"payment_method": method[lower(m[1])[0]], "amount": num(m[2] or m[3]), "max_total": num(m[4]) if m[4] else None}
-    m = re.search(rf"GarantiPay ile yap\w+ (?:ödeme|alışveriş|işlem|harcama)\w*[^.]*?{NUM}\s*TL", win)
+    m = re.search(rf"GarantiPay ile yap\w+ (?:ödeme|alışveriş|işlem|harcama)\w*[^.]*?{NUM}\s*TL", win) or re.search(rf"GarantiPay ile tamamlayanlara {NUM}\s*TL", win)
     if m and len(tiers) == 1 and "amount" in tiers[0] and num(m[1]) > tiers[0]["amount"]:
         return {"payment_method": "garantipay", "amount": num(m[1]) - tiers[0]["amount"], "max_total": None, "derived": True}
     return None
@@ -265,6 +274,10 @@ def garanti_extra(win, tiers):
 def garanti_channels(win, other):
     site = re.search(r"www\.|\.com|mobil uygulama|internet sitesi|sanal mağaza", win)
     shop = re.search(r"mağaza", win)
+    if "sadece fiziki olarak yapılan" in other:
+        return STORE_ONLY
+    if re.search(r"fiziki (?:\w+ )?mağaza[^.]*geçerli değil|siparişlerinde teslimat tarihi", other):
+        return WEB
     if re.search(r"[Oo]nline (?:alışveriş|mağaza|işlem)\w*[^.]{0,60}(?:dahil|geçerli) değil", win + other):
         return STORE_ONLY
     if re.search(r"mağaza\w* ve (?:www\.|\w+\.com)|\.com\S* ve [^.]{0,30}mağaza|online ve|fiziki mağaza", win + " " + other):
@@ -484,7 +497,7 @@ def teb_code(b, url, c, title, text):
     span = re.search(rf"{NUM} TL\s*[-–]\s*{NUM} TL arası", text)
     low = re.search(rf"{NUM} TL ve üzeri", text)
     tiers = [tier(num(span[1]) if span else num(low[1]) if low else 0, f"{pct[1]}%")] if pct else tl[:1]
-    return [record(url, c, "discount", tiers, merchants=[b.merchant(name, None)], max_cart=num(span[2]) if span else None, uses=1 if "tek kullanımlık" in text else None, **TEB_CODE)]
+    return [record(url, c, "discount", tiers, merchants=[b.merchant(name, None)], max_cart=num(span[2]) if span else None, uses=1 if re.search("tek kullanımlık|kampanyadan yalnızca 1 kere", text) else None, **TEB_CODE)]
 
 
 TROY = dict(networks=["troy"])

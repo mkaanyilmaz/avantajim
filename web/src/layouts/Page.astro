@@ -37,6 +37,11 @@ const unread = data.unread as { title: string; url: string }[];
         dispatchEvent(new Event('install-ready'));
       });
     </script>
+    <script is:inline>
+      // Yeni yıl süsü 15 Aralık ile 15 Ocak arasında görünür; aralık lib/newyear.ts ile aynı.
+      var day = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Istanbul' }).slice(5);
+      if (day >= '12-15' || day <= '01-15') document.documentElement.classList.add('new-year');
+    </script>
     <link rel="manifest" href={`${base}manifest.webmanifest`} />
     <link rel="apple-touch-icon" href={`${base}icons/apple-touch-icon.png`} />
     <meta name="apple-mobile-web-app-title" content="Avantajım" />

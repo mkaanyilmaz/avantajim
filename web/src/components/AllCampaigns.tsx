@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { browse, categoriesOf, EVERYWHERE, groupOf, GROUPS, headline, isOwn, type Filter, type Group, type Picked } from '../lib/browse';
-import { campaigns, CATEGORY_NAMES, EMPTY, isNew, KIND_LABEL, membershipsOf, tl, todayInIstanbul, updated, type PlaceOption, type Saved } from '../lib/data';
+import { browse, caption, categoriesOf, EVERYWHERE, groupOf, GROUPS, headline, isOwn, type Filter, type Group, type Picked } from '../lib/browse';
+import { campaigns, CATEGORY_NAMES, EMPTY, isNew, membershipsOf, todayInIstanbul, updated, type PlaceOption, type Saved } from '../lib/data';
 import { isEligible, matchingCards, type Campaign, type Offer } from '../lib/engine';
 import { storeById } from '../lib/quick';
 import { loadWallet } from '../lib/wallet';
@@ -20,11 +20,6 @@ const CATEGORIES: Option[] = [...new Set(campaigns.flatMap(categoriesOf))]
   .map((id) => ({ id, name: id === EVERYWHERE ? 'Tüm alışverişler' : CATEGORY_NAMES[id] ?? id })).sort(byName);
 const KINDS: Option[] = [{ id: 'para', name: 'İndirim, bonus, puan' }, { id: 'taksit', name: 'Taksit' }, { id: 'ayricalik', name: 'Ayrıcalık' }];
 const NO_FILTER: Filter = { text: '', banks: null, categories: null, kinds: null };
-
-const caption = (c: Campaign) => {
-  const from = c.benefit.tiers[0].min_amount;
-  return [KIND_LABEL[c.benefit.kind], from > 1 && `${tl(from)} ve üzeri`].filter(Boolean).join(', ');
-};
 
 function Picker({ label, options, value, onChange }: { label: string; options: Option[]; value: Picked; onChange: (v: Picked) => void }) {
   const isOn = (id: string) => !value || value.includes(id);

@@ -6,6 +6,7 @@ import {
 import { findOffers, type Channel, type Offer } from '../lib/engine';
 import { countStore } from '../lib/quick';
 import { loadWallet, saveWallet } from '../lib/wallet';
+import NewYear from './NewYear';
 import { BestOffer, OfferRow } from './OfferView';
 import PlacePicker from './PlacePicker';
 import QuickStores from './QuickStores';
@@ -153,6 +154,7 @@ export default function App() {
             <p>Kartlarını işaretle, mağazayı ve tutarı yaz. En çok kazandıran kampanya burada çıkar.</p>
             <button type="button" onClick={tryExample}>Örnek: Boyner'de 7.500 TL</button>
             <QuickStores label="Ya da bir markanın bütün kampanyalarına bak" />
+            {loaded && <NewYear wallet={wallet} />}
           </div>
         )}
 

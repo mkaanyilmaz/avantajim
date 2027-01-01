@@ -1,4 +1,4 @@
-import { merchants, normalize, tl } from './data';
+import { KIND_LABEL, merchants, normalize, tl } from './data';
 import { matchPlace, type Campaign, type Place } from './engine';
 
 export type Kind = 'para' | 'taksit' | 'ayricalik';
@@ -51,6 +51,12 @@ export function browse(campaigns: Campaign[], f: Filter, today: string): Campaig
     .filter((c) => { const t = words.length ? searchText(c) : ''; return words.every((w) => t.includes(w)); })
     .sort((a, b) => (store ? storeOrder(a, store) - storeOrder(b, store) : 0) || (a.ends_on ?? '9').localeCompare(b.ends_on ?? '9') || a.title.localeCompare(b.title, 'tr'));
 }
+
+/** Satırın alt yazısı: "Bonus, 5.000 TL ve üzeri" */
+export const caption = (c: Campaign) => {
+  const from = c.benefit.tiers[0].min_amount;
+  return [KIND_LABEL[c.benefit.kind], from > 1 && `${tl(from)} ve üzeri`].filter(Boolean).join(', ');
+};
 
 /** Satır başındaki kısa kazanç: "%10", "1.500 TL", "6 taksit" */
 export function headline(c: Campaign): string {

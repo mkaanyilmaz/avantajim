@@ -285,3 +285,13 @@ input[type='checkbox'], input[type='radio'] { width: 20px; height: 20px; margin:
 .install .plain { background: var(--paper); color: var(--ink); }
 body:has(.install) { padding-bottom: 190px; }
 body:has(input:not([type='checkbox'], [type='radio']):focus) .install { display: none; }
+
+/* Yeni yıl: üst şeridin altına asılı küçük fiyat etiketleri. Sayfayı aşağı itmez, başlığın üstündeki boşlukta durur. */
+.new-year .top { position: relative; }
+.new-year .top::after {
+  content: ''; position: absolute; top: 100%; left: 0; right: 0; height: 18px; pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='144' height='20'%3E%3Cpath d='M0 0Q36 10 72 0Q108 10 144 0' fill='none' stroke='%23151515'/%3E%3Cpath d='M15 6l4-2 4 2v9h-8z' fill='%23c4161c'/%3E%3Cpath d='M49 6l4-2 4 2v9h-8z' fill='%231b6b47'/%3E%3Cpath d='M87 6l4-2 4 2v9h-8z' fill='%23ffd60a' stroke='%23151515'/%3E%3Cpath d='M121 6l4-2 4 2v9h-8z' fill='%231b6b47'/%3E%3C/svg%3E") 0 0 repeat-x;
+}
+.picks { margin-top: 32px; }
+.picks h2 { font: 800 1.5rem/1.1 var(--display); }
+.picks .hint { margin: 4px 0 12px; font-size: 0.9375rem; }

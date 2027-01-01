@@ -52,6 +52,44 @@ class Garanti(unittest.TestCase):
         r = self.one("Puma'da 500 TL bonus!", "Puma'da tek seferde 5.000 TL ve üzeri alışverişe 500 TL bonus verilecektir.", other="Kampanyaya sadece kampanya kapsamında iletişim kurulan müşterilerimiz dahildir.")
         self.assertEqual(r["review"]["status"], "needs_review")
 
+    def test_garantipay_reward_written_as_total(self):
+        r = self.one("Puma'da 400 TL'ye varan bonus!", "Puma'da tek seferde yapılacak 4.000 TL ve üzeri alışverişinize 300 TL bonus verilecektir. Kampanyaya katılarak ödemesini GarantiPay ile tamamlayanlara 400 TL bonus verilecektir.",
+                     other="Bir müşteri kampanyadan en fazla 400 TL bonus kazanabilir.")
+        b = r["benefit"]
+        self.assertEqual((r["payment_method"], b["tiers"][0]["amount"], b["extra"]["amount"], b["max_total"]), (None, 300, 100, 400))
+
+    def test_second_order_is_required(self):
+        b = self.one("Puma'da 300 TL bonus!", "Puma'da tek seferde ve farklı günlerde yapacağınız 1.250 TL ve üzeri 2. alışverişinize 300 TL bonus kazanabilirsiniz.")["benefit"]
+        self.assertEqual((b["purchases_required"], b["tiers"][0]["amount"]), (2, 300))
+
+    def test_limit_with_extra_is_read_from_conditions(self):
+        r = self.one("Puma'da 1.000 TL, BonusFlaş ile 1.100 TL bonus!", "Puma'da tek seferde 10.000 TL ve üzeri her alışverişe 500 TL, toplamda 1.000 TL bonus kazanabilirsiniz. BonusFlaş üzerinden yapılacak ödemelerde ekstra 50 TL bonus kazanabilirsiniz.",
+                     other="Bir müşteri en fazla 1.100 TL bonus kazanabilir. GIDABONUS yazılarak 3340'a SMS gönderilir.")
+        self.assertEqual((r["benefit"]["max_total"], r["participation"]["sms"]), (1100, ["GIDABONUS", "3340"]))
+
+    def test_phone_payment_in_stores_is_required(self):
+        r = self.one("Puma mağazalarında mobil temassız veya QR ile ödemenize 500 TL'ye varan bonus!", "Puma alışverişlerinizde Mobil Temassız veya QR Ödeme ile tek seferde yapılacak ilk 3.000 TL ve üzeri alışverişinize 200 TL, ikinci 3.000 TL ve üzeri alışverişinize 300 TL bonus, toplamda 500 TL bonus verilecektir.")
+        self.assertEqual((r["payment_method"], r["scope"]["channels"]), ("mobile_contactless_or_qr", ["store"]))
+
+    def test_channels_written_only_in_conditions(self):
+        win = "Puma'da tek seferde 5.000 TL ve üzeri alışverişe 500 TL bonus verilecektir."
+        for other, channels in (("Puma fiziki mağazalardan yapacağınız alışverişlerde geçerli değildir.", ["online"]), ("www.puma.com siparişlerinde teslimat tarihi en geç 31 Ocak olmalı.", ["online"]),
+                                ("Kampanyaya sadece fiziki olarak yapılan işlemler dahildir.", ["store"])):
+            self.assertEqual(self.one("Puma'da 500 TL bonus!", win, other=other)["scope"]["channels"], channels)
+
+    def test_store_bonus_with_dotless_i(self):
+        r = self.one("Pıerre Cardın'de 8.000 TL ve üzeri alışverişe 800 TL Pıerre Cardın bonus!", "Pierre Cardin'de tek seferde 8.000 TL ve üzeri alışverişlerde 800 TL Pierre Cardin bonus kazanımı olacaktır.", brand="Giyim / Marka: Pierre Cardin")
+        self.assertEqual(r["benefit"]["kind"], "store_bonus")
+
+    def test_shell_recharge_is_not_the_fuel_station(self):
+        r = self.one("Shell Recharge'da 600 TL ve üzeri alışverişe %50 bonus!", "Shell Recharge mobil uygulamasında tek seferde gerçekleştirilen, 600 TL ve üzeri harcamaya %50 bonus verilecektir.", brand="Akaryakıt / Marka: Shell",
+                     other="Bir müşteri en fazla 500 TL bonus kazanabilir.")
+        self.assertEqual(r["scope"]["merchants"], ["shell-recharge"])
+
+    def test_installment_range_is_a_tier(self):
+        b = self.one("Puma'da peşin fiyatına 8 aya varan taksit!", "Puma'dan tek seferde yapılacak 4.999 TL - 49.998 TL arasındaki işlemlerde peşin fiyatına 6 aya varan taksit, 49.999 TL ve üzeri işlemlerde peşin fiyatına 8 aya varan taksit imkanı sunulacaktır.")["benefit"]
+        self.assertEqual([(t["min_amount"], t["installments"]) for t in b["tiers"]], [(4999, 6), (49999, 8)])
+
     def test_unknown_text_is_reported(self):
         made, report = garanti("Puma'da sürpriz!", "Puma mağazalarında sizi fırsatlar bekliyor.")
         self.assertEqual((made, len(report["unread"])), ([], 1))

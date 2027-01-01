@@ -186,6 +186,10 @@ def installment_tiers(title, text):
         n = COUNT.search(lead, m.end(), m.end() + 110)
         if n:
             tiers.append({"min_amount": num(m[1] or m[2]), "max_amount": None, "installments": int(n[1])})
+    for m in re.finditer(rf"{NUM} TL\s*[-–]\s*{NUM} TL arası", lead):
+        n = COUNT.search(lead[m.end():m.end() + 110].split(". ")[0])
+        if n:
+            tiers.append({"min_amount": num(m[1]), "max_amount": None, "installments": int(n[1])})
     counts = [int(m[1]) for m in COUNT.finditer(title)] or [int(m[1]) for m in COUNT.finditer(lead)]
     top = max(counts, default=None)
     if not top or top > 18:
