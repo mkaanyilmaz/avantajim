@@ -2,7 +2,7 @@ import { cardName, membershipName, METHOD_LABEL } from './data';
 import type { Campaign, Offer } from './engine';
 
 const POINTS: Record<string, string> = {
-  Halkbank: 'ParafPara', 'Kuveyt Türk': 'Altın Puan', 'Yapı Kredi': 'Worldpuan', GetirFinans: 'GetirPara', 'Hepsiburada Premium': 'Hepsipara',
+  Halkbank: 'ParafPara', 'Kuveyt Türk': 'Altın Puan', 'Yapı Kredi': 'Worldpuan', GetirFinans: 'GetirPara', 'İş Bankası': 'MaxiPuan', 'Ziraat Bankası': 'Jest Lira', QNB: 'ParaPuan', Hopi: 'Paracık', Chippin: 'ChipPuan', 'Hepsiburada Premium': 'Hepsipara',
 };
 
 /** Kazancın adı: "ParafPara", "anında indirim" */

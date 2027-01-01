@@ -42,8 +42,8 @@ export const ALLIANZ_LEVELS = [
 ];
 
 /** Tarayıcıda saklanan seçimler */
-export interface Saved { cards: OwnedCard[]; akbank: string; allianz: string; avansas: boolean; mobildeniz: boolean; cepteteb: boolean; trendyolPlus: boolean; hepsiburadaPremium: boolean; ayinEnparalisi: boolean }
-export const EMPTY: Saved = { cards: [], akbank: 'none', allianz: 'none', avansas: false, mobildeniz: false, cepteteb: false, trendyolPlus: false, hepsiburadaPremium: false, ayinEnparalisi: false };
+export interface Saved { cards: OwnedCard[]; akbank: string; allianz: string; avansas: boolean; mobildeniz: boolean; cepteteb: boolean; trendyolPlus: boolean; hepsiburadaPremium: boolean; ayinEnparalisi: boolean; hopi: boolean; chippin: boolean }
+export const EMPTY: Saved = { cards: [], akbank: 'none', allianz: 'none', avansas: false, mobildeniz: false, cepteteb: false, trendyolPlus: false, hepsiburadaPremium: false, ayinEnparalisi: false, hopi: false, chippin: false };
 
 export const membershipsOf = (w: Saved): string[] => [
   ...(AKBANK_LEVELS.find((l) => l.id === w.akbank)?.memberships ?? []),
@@ -54,6 +54,8 @@ export const membershipsOf = (w: Saved): string[] => [
   ...(w.trendyolPlus ? ['trendyol-plus'] : []),
   ...(w.hepsiburadaPremium ? ['hepsiburada-premium'] : []),
   ...(w.ayinEnparalisi ? ['ayin-enparalisi'] : []),
+  ...(w.hopi ? ['hopi'] : []),
+  ...(w.chippin ? ['chippin'] : []),
 ];
 export const membershipName = (id: string) => membershipFile.find((m) => m.id === id)?.name ?? id;
 

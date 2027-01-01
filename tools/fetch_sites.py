@@ -1,4 +1,4 @@
-"""Eklenti gerektirmeyen bankaları (Garanti, Akbank, Axess, TEB, Yapı Kredi World, Enpara, GetirFinans) doğrudan okur.
+"""Eklenti gerektirmeyen bankaları (Garanti, Akbank, Axess, TEB, Yapı Kredi World, Enpara, GetirFinans, Maximum, Bankkart, QNB, Hopi, Chippin, Paycell) doğrudan okur.
 
 Sonucu eklentiyle aynı biçimde data/browser/scans/ klasörüne yazar; import_browser_scan.py oradan içeri alır.
 robots.txt'ye uyar, aynı siteye 2 saniyede en çok bir istek atar, site reddederse o sitede durur.
@@ -35,6 +35,18 @@ AXESS_CATEGORIES = ("akaryakit--otomotiv|biten-kampanyalar|chip-para-kampanyalar
                     "ev--mobilya--beyaz-esya|genel-kampanyalar|gida--market--restoran|giyim--kozmetik--aksesuar|indirim-kampanyalari|juzdana-ozel|market-firsatlari|"
                     "nakit-ihtiyaclar|ogrenci-karti|online-alisveris--eglence|sigorta--saglik--egitim|taksit-kampanyalari|troy-kampanyalari|turizm--seyahat|"
                     "yilbasi-kampanyalari|yurt-disi-kampanyalari|zubizu-kampanyalari")
+BANKKART_CATEGORIES = ("akaryakit", "beyaz-esya-ve-ev-aletleri", "diger-kampanyalar", "e-ticaret", "egitim-kitap-ve-kirtasiye", "elektronik-ve-telekomunikasyon", "genel-kampanyalar",
+                       "giyim-ve-aksesuar", "hobi-ve-oyuncak", "kuyum-optik-ve-saat", "market-ve-gida", "mobilya-ve-dekorasyon", "turizm-ve-seyahat", "yapi-sektoru-ve-iklimlendirme")
+
+
+def chippin_pages(html):
+    """Liste sayfasındaki gömülü veriden (adres, başlık, metin); metnin başına mağaza, sektör ve son gün yazılır."""
+    m = re.search(r'id="__NEXT_DATA__"[^>]*>(.*?)</script>', html, re.S)
+    rows = json.loads(m[1])["props"]["pageProps"]["campaigns"] if m else []
+    return [(f"https://www.chippin.com/kampanyalar#{c['id']}", c["webName"].strip(),
+             f"Mağaza: {c['firmName'].strip()}.\nSektör: {c['firmCategoryName'] or 'yok'}.\nSon gün: {c['campaignEndDate'][:10]}.\n{to_text(c['webDescription'].replace(chr(10), '<br>'))}") for c in rows]
+
+
 # links: listedeki kampanya adresleri. Metnin sınırları: başlık start'tan (varsa after'dan sonraki ilk), metin body'den ya da başlıktan başlar, end'de biter.
 SITES = {
     "garanti": {"root": "https://www.bonus.com.tr", "lists": ["/kampanyalar"], "links": r'<a itemprop="url" href="(/kampanyalar/[^"/]+)"',
@@ -53,6 +65,19 @@ SITES = {
     # Liste sayfası biten yüzlerce kampanyayı da son günleriyle birlikte gömülü veride taşır: yalnızca süresi sürenler alınır.
     "getirfinans": {"root": "https://www.getirfinans.com", "lists": ["/kampanyalar/"], "base": "/kampanyalar/", "slash": True,
                     "links": r'\\"slug\\":\\"([^"\\]+)\\",\\"title\\":\\".*?\\",\\"last_date\\":(?:\\"(\d{4}-\d\d-\d\d)|null)', "start": "<h1", "end": r"hemen çok iyi faizli|<footer"},
+    # Biten kampanyanın sayfası açık kalır: "Kampanya Bulunamadı" yazar, eski ayların metni altta durur. Yeni ay aynı adreste açılır.
+    "maximum": {"root": "https://www.maximum.com.tr", "lists": ["/kampanyalar"], "links": r'"url":\s*"https://www\.maximum\.com\.tr(/kampanyalar/(?!bireysel")[^"/?#]+(?<!-kampanyalari))"',
+                "start": "<h1", "end": r"Geçmiş Kampanyalarımız|<footer"},
+    # Ana liste yalnızca öne çıkanları gösterir; hepsi kategori sayfalarındadır.
+    "bankkart": {"root": "https://www.bankkart.com.tr", "lists": ["/kampanyalar", *(f"/kampanyalar/{k}" for k in BANKKART_CATEGORIES)],
+                 "links": r'href="(/kampanyalar/(?!kurumsal-kart|sigorta-ve)[^"/?#<]+/[^"/?#<]+)"', "start": "<body", "title": r"<title>\s*(.*?)\s*\|", "body": "Kampanya Dönemi", "end": r"<footer"},
+    "qnb": {"root": "https://www.qnbcard.com.tr", "lists": ["/kampanyalar"], "links": r'href="(/kampanyalar/[^"/?#{]+-\d+)"', "start": "<h1", "end": r"<footer"},
+    # Site haritası tam listeyi verir. Kampanyanın adı yalnızca sayfa başlığındadır.
+    "hopi": {"root": "https://www.hopi.com.tr", "lists": ["/sitemap.xml"], "links": r"<loc>https://(?:www\.)?hopi\.com\.tr(/kampanya/[^<?#]+)</loc>", "archive": True,
+             "start": "<body", "title": r"<title>\s*(.*?)\s*(?:- Hopi)?\s*</title>", "body": "SON KATILIM", "end": r"Sana daha iyi bir deneyim|<footer"},
+    # Ayrı kampanya sayfası yok: bütün metinler liste sayfasına gömülüdür.
+    "chippin": {"root": "https://www.chippin.com", "lists": ["/kampanyalar"], "embedded": chippin_pages},
+    "paycell": {"root": "https://www.paycell.com.tr", "lists": ["/kampanyalar"], "links": r'href="(/kampanyalar/[^"/?#]+)"', "start": "<h1", "end": r"İlginizi Çekebilecek|<footer"},
 }
 
 
@@ -104,7 +129,9 @@ def read_campaign(site, html):
     m = re.search(site["end"], html[at:])
     part = html[at:html.rfind("<", 0, at + m.start() + 1)] if m else html[at:]
     head = re.search(r"<(h[12])\b.*?</\1>", part, re.S)
-    heading = " ".join(to_text(head[0]).split("\n")).rstrip(".") if head else ""
+    if site.get("title"):
+        head = re.search(site["title"], html, re.S)
+    heading = " ".join(to_text(head[1 if site.get("title") else 0]).split("\n")).rstrip(".") if head else ""
     begin = part.rfind("<", 0, part.find(site["body"])) if site.get("body", "\0") in part else head.end() if head else 0
     return heading, to_text(part[begin:])
 
@@ -132,11 +159,19 @@ def to_read(links, known, now, archive=False):
                 old.append(url)
             continue
         month_turned = (read.year, read.month) != (now.year, now.month)
-        if month_turned or (end and end < today and now - read > FRESH):
+        waiting = "Kampanya Bulunamadı" in c.get("text", "")  # Maximum: yeni dönem aynı adreste açılır
+        if waiting and now - read > FRESH:
+            ended.append(url)
+        elif month_turned or (end and end < today and now - read > FRESH):
             ended.append(url)
         elif now - read > REREAD:
             old.append(url)
     return new + ended + old
+
+
+def refused(html):
+    """Kısa engel sayfası mı? robots.txt'nin yasakladığı "*Captcha*" gibi adresler engel sayılmaz."""
+    return len(html) < 5000 and bool(BLOCK.search(re.sub(r"(?im)^\s*disallow:.*$", "", html)))
 
 
 class Site:
@@ -155,7 +190,7 @@ class Site:
             time.sleep(wait)
             out, html = fetch(url)
         self.last = time.monotonic()
-        if out["status"] in (401, 403, 429) or (len(html) < 5000 and BLOCK.search(html)):
+        if out["status"] in (401, 403, 429) or refused(html):
             raise Stop(f"site erişimi reddetti (HTTP {out['status']})")
         return out, html
 
@@ -179,10 +214,16 @@ class Site:
                 out, html = self.get(self.site["root"] + path)
                 if out["status"] != 200:
                     raise Stop(f"liste açılamadı ({out['status'] or out['error']})")
+                if self.site.get("embedded"):
+                    at = datetime.now(timezone.utc).isoformat()
+                    pages += [{"url": u, "read_at": at, "title": t, "heading": t, "text": f"{t}\n{x}"} for u, t, x in self.site["embedded"](html)]
+                    self.links += [p["url"] for p in pages]
+                    count = len(pages)
+                    continue
                 self.links += [u for u in links_of(self.site, html) if u not in self.links]
             if not self.links:
                 raise Stop("listede kampanya bulunamadı; sayfa yapısı değişmiş olabilir")
-            queue = to_read(self.links, self.known, datetime.now(timezone.utc), self.site.get("archive", False))
+            queue = [] if self.site.get("embedded") else to_read(self.links, self.known, datetime.now(timezone.utc), self.site.get("archive", False))
             print(f"{self.name}: listede {len(self.links)} kampanya, {len(queue)} sayfa okunacak", flush=True)
             for url in queue:
                 if not self.robots.can_fetch(AGENT, url):

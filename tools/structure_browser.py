@@ -31,9 +31,11 @@ PILOT = ROOT / "data/pilot"
 OUT = ROOT / "data/site"
 BANK = {"paraf": "Halkbank", "kuveytturk": "Kuveyt Türk", "denizbank": "DenizBank", "allianz": "Allianz 365",
         "garanti": "Garanti BBVA", "akbank": "Akbank", "axess": "Akbank", "teb": "TEB", "world": "Yapı Kredi", "enpara": "Enpara", "getirfinans": "GetirFinans",
+        "maximum": "İş Bankası", "bankkart": "Ziraat Bankası", "qnb": "QNB", "paycell": "Paycell", "hopi": "Hopi", "chippin": "Chippin",
         "trendyol": "Trendyol Plus", "hepsiburada": "Hepsiburada Premium"}
 HOSTS = {"paraf.com.tr": "paraf", "kuveytturk.com.tr": "kuveytturk", "denizbank.com": "denizbank", "allianz.com.tr": "allianz",
          "bonus.com.tr": "garanti", "akbank.com": "akbank", "axess.com.tr": "axess", "teb.com.tr": "teb", "worldcard.com.tr": "world", "enpara.com": "enpara", "getirfinans.com": "getirfinans",
+         "maximum.com.tr": "maximum", "bankkart.com.tr": "bankkart", "qnbcard.com.tr": "qnb", "paycell.com.tr": "paycell", "hopi.com.tr": "hopi", "chippin.com": "chippin",
          "trendyol.com": "trendyol", "hepsiburada.com": "hepsiburada"}
 
 CARDS = {
@@ -62,7 +64,7 @@ ALIAS = {
     "marks-and-spancer": "marks-spencer", "turk-hava-yollari": "thy", "monster": "monster-notebook",
     "gurgencler-apple": "gurgencler", "casper-com-tr": "casper", "touristica-com-tr": "touristica", "incehesap-com": "incehesap",
     "paraflytravel-com": "paraflytravel", "sosyopix-com": "sosyopix", "kahhve-com": "kahhve", "vitaminler-com": "vitaminler", "ozelbeslenme-com": "ozelbeslenme",
-    "colin-s": "colins", "hizli-cicek": "hizli-cicek", "metatechtr": "metatech", "yapikredi-yayinlari": "yky", "saat-saat": "saat-saat",
+    "colin-s": "colins", "etstur": "ets-tur", "biletcom": "bilet", "troy-apple-magazalari-ve-troyestore": "troy-apple", "mendo": "mendo-s", "altinyildizclassics": "altinyildiz-classics", "saatvesaat": "saat-saat", "petihtiyac-com": "petihtiyac", "windycar": "windy-car", "hizli-cicek": "hizli-cicek", "metatechtr": "metatech", "yapikredi-yayinlari": "yky", "saat-saat": "saat-saat",
     "konfor": "konfor-mobilya", "u-s-polo-assn": "us-polo-assn", "gree-klima": "gree", "dogtas-grubu": "dogtas", "lastikcim-com": "lastikcim", "platinum-kartlar-ile-remi": "remi",
     "ds-damat": "ds-damat", "d-s-damat": "ds-damat", "hepsiburada-com": "hepsiburada", "n11-com": "n11", "getir-yemek": "getiryemek", "samsung-com": "samsung", "budget-ta": "budget",
 }
@@ -680,8 +682,8 @@ CATEGORY = {"market": "Market", "restoran": "Restoran", "giyim": "Giyim", "optik
             "elektronik": "elektronik", "ucak": "Uçak bileti", "seyahat": "Seyahat, konaklama", "arac-kiralama": "araç kiralama", "otomotiv": "Lastik, bakım, yedek parça",
             "yurt-disi": "Yurt dışı harcama", "dijital": "Dijital üyelik", "saglik": "Hastane, eczane", "ulasim": "Toplu taşıma",
             "egitim": "Okul ödemesi", "eglence": "Sinema, eğlence"}
-UNIT = {"bonus": {"Garanti BBVA": "bonus"}, "store_bonus": {"Garanti BBVA": "mağaza bonusu", "Yapı Kredi": "mağaza puanı", "Hepsiburada Premium": "Positive Puan"}, "chip_para": {"Akbank": "chip-para"},
-        "statement_credit": {}, "points": {"TEB": "puan", "Halkbank": "ParafPara", "Kuveyt Türk": "Altın Puan", "Yapı Kredi": "Worldpuan", "GetirFinans": "GetirPara", "Hepsiburada Premium": "Hepsipara"}}
+UNIT = {"bonus": {"Garanti BBVA": "bonus"}, "store_bonus": {"İş Bankası": "mağaza puanı", "Ziraat Bankası": "mağaza puanı", "QNB": "mağaza puanı", "Garanti BBVA": "mağaza bonusu", "Yapı Kredi": "mağaza puanı", "Hepsiburada Premium": "Positive Puan", "Chippin": "mağaza ChipPuanı"}, "chip_para": {"Akbank": "chip-para"},
+        "statement_credit": {}, "points": {"TEB": "puan", "Halkbank": "ParafPara", "Kuveyt Türk": "Altın Puan", "Yapı Kredi": "Worldpuan", "GetirFinans": "GetirPara", "İş Bankası": "MaxiPuan", "Ziraat Bankası": "Jest Lira", "QNB": "ParaPuan", "Hopi": "Paracık", "Chippin": "ChipPuan", "Hepsiburada Premium": "Hepsipara"}}
 
 
 def make_title(r, merchants):
@@ -696,7 +698,7 @@ def make_title(r, merchants):
         return f"{where}: {top['installments']} {'aya varan ' if len(b['tiers']) > 1 else ''}taksit"
     unit = UNIT.get(b["kind"], {}).get(r["bank"], "indirim")
     if "percent" in top:
-        return f"{where}: %{top['percent']} {unit}"
+        return f"{where}: %{str(top['percent']).replace('.', ',')} {unit}"
     money = f"{max(top['amount'], b['max_total'] or 0):,}".replace(",", ".")
     varan = "'ye varan" if len(b["tiers"]) > 1 or (b["max_total"] or 0) > top["amount"] else ""
     return f"{where}: {money} TL{varan} {unit}"
@@ -795,12 +797,13 @@ def never_opened(store, previous):
 def dated(records, alive, today):
     """Siteye ilk girdiği günü (added_on) taşır; yayında süren kaydı olmayan kampanya bugün girmiş sayılır.
 
-    Günü bilinmeyen eski kayıtlarda alan boş kalır. Süresi bitip aynı adreste yenilenen kampanya yeniden yeni olur.
+    Günü bilinmeyen eski kayıtlarda ve siteye ilk kez eklenen kurumlarda (kampanyaları aslında yeni değildir) alan boş kalır. Süresi bitip aynı adreste yenilenen kampanya yeniden yeni olur.
     """
     known = {s["url"]: r.get("added_on") for r in alive for s in r["sources"]}
+    banks = {r["bank"] for r in alive}
     for r in records:
         urls = [s["url"] for s in r["sources"] if s["url"] in known]
-        day = known[urls[0]] if urls else today
+        day = known[urls[0]] if urls else today if r["bank"] in banks or not banks else None
         yield {**r, "added_on": day} if day else r
 
 
@@ -896,15 +899,20 @@ def main():
 
 import rules_banks  # noqa: E402  (bu dosyadaki yardımcıları kullanır)
 
+import rules_apps  # noqa: E402
+import rules_cards  # noqa: E402
 import rules_enpara  # noqa: E402
 import rules_getirfinans  # noqa: E402
+import rules_hopi  # noqa: E402
 import rules_plus  # noqa: E402
 import rules_world  # noqa: E402
 
 MEMBERSHIPS.update(rules_banks.MEMBERSHIPS)
 MEMBERSHIPS.update(rules_plus.MEMBERSHIPS)
+MEMBERSHIPS.update(rules_apps.MEMBERSHIPS)
+MEMBERSHIPS.update(rules_hopi.MEMBERSHIPS)
 MEMBERSHIPS.update(rules_enpara.MEMBERSHIPS)
-for rules in (rules_banks, rules_world, rules_enpara, rules_getirfinans, rules_plus):
+for rules in (rules_banks, rules_world, rules_enpara, rules_getirfinans, rules_cards, rules_hopi, rules_apps, rules_plus):
     CARDS.update(rules.CARDS)
     KNOWN.update(rules.KNOWN)
     SKIP.update(rules.SKIP)

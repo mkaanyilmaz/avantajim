@@ -177,9 +177,9 @@ export function findOffers(campaigns: Campaign[], q: Query): Results {
     } else if (offer.gap > 0) {
       if (owned && !isInstallment && offer.gap <= q.amount / 2) r.nearMiss.push(offer);
     } else if (!owned) {
-      // Her yerde, her ay geçen kart özelliği (Encard Genç, GetirFinans %1) sende yoksa her aramada önerilmesin.
-      const everywhereMonthly = c.scope.all_merchants && c.benefit.period === 'month';
-      if (!isInstallment && !everywhereMonthly) r.notOwned.push(offer);
+      // Her yerde geçen kart özelliği (Encard Genç, GetirFinans %1, Paycell Sticker %20) sende yoksa her aramada önerilmesin.
+      const cardFeature = c.scope.all_merchants && (c.benefit.period === 'month' || (c.benefit.tiers[0].percent !== undefined && !c.benefit.tiers[0].min_amount));
+      if (!isInstallment && !cardFeature) r.notOwned.push(offer);
     } else if (isInstallment) r.installments.push(offer);
     else if (offer.value <= 0) continue;
     else if (c.benefit.first_purchase_excluded || c.benefit.purchases_required > 1) r.later.push(offer);

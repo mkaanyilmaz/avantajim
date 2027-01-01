@@ -133,6 +133,10 @@ describe('tarayıcıyla toplanan kampanyalar', () => {
     const every: Campaign = { ...c, benefit: { ...c.benefit, purchases_required: 1 } };
     expect(findOffers([every], query('a101', 1000, [])).notOwned).toEqual([]);
     expect(findOffers([every], query('a101', 1000, [card('enpara-encard-genc')])).now[0].value).toBe(100);
+    const sticker: Campaign = { ...every, benefit: { ...every.benefit, period: 'campaign' } };
+    expect(findOffers([sticker], query('a101', 1000, [])).notOwned).toEqual([]);
+    const floor: Campaign = { ...sticker, benefit: { ...sticker.benefit, tiers: [{ ...sticker.benefit.tiers[0], min_amount: 500 }] } };
+    expect(findOffers([floor], query('a101', 1000, [])).notOwned).toHaveLength(1);
   });
   it('Mastercard kampanyası TROY logolu kartı kabul etmez', () => {
     const at = (troy: boolean) => titled(findOffers(campaigns, query('lc-waikiki', 3000, [card('paraf', troy)])).now);

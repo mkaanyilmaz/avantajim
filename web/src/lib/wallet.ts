@@ -17,6 +17,8 @@ export function loadWallet(): Saved {
       trendyolPlus: !!raw.trendyolPlus,
       hepsiburadaPremium: !!raw.hepsiburadaPremium,
       ayinEnparalisi: !!raw.ayinEnparalisi,
+      hopi: !!raw.hopi,
+      chippin: !!raw.chippin,
     };
   } catch {
     return EMPTY;

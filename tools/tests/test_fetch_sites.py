@@ -5,7 +5,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from fetch_sites import SITES, Site, Stop, due, links_of, read_campaign, to_read  # noqa: E402
+from fetch_sites import SITES, Site, Stop, due, chippin_pages, links_of, read_campaign, refused, to_read  # noqa: E402
 
 
 def known(read, end):
@@ -27,6 +27,19 @@ class Fetch(unittest.TestCase):
     def test_archive_does_not_reread_ended_pages_daily(self):
         k = {"a": known("2026-12-28T10:00:00+00:00", "2026-11-30"), "b": known("2026-12-20T10:00:00+00:00", "2026-11-30")}
         self.assertEqual(to_read(["a", "b"], k, self.now, archive=True), ["b"])
+
+    def test_page_waiting_for_next_month_is_read_daily(self):
+        k = {"a": {**known("2026-12-28T10:00:00+00:00", None), "text": "Kampanya Bulunamadı."}, "b": {**known("2026-12-28T10:00:00+00:00", None), "text": "Kampanya"}}
+        self.assertEqual(to_read(["a", "b"], k, self.now), ["a"])
+
+    def test_captcha_path_in_robots_is_not_a_block(self):
+        self.assertFalse(refused("User-agent: *\nDisallow: *Captcha*\n"))
+        self.assertTrue(refused("<title>Captcha</title>"))
+
+    def test_campaigns_embedded_in_list_page(self):
+        row = '{"id":"A1","webName":"Başlık ","firmName":"Puma ","firmCategoryName":"Giyim","campaignEndDate":"2027-01-30T23:59:00","webDescription":"Bir\\nİki"}'
+        html = f'<script id="__NEXT_DATA__" type="application/json">{{"props":{{"pageProps":{{"campaigns":[{row}]}}}}}}</script>'
+        self.assertEqual(chippin_pages(html), [("https://www.chippin.com/kampanyalar#A1", "Başlık", "Mağaza: Puma.\nSektör: Giyim.\nSon gün: 2027-01-30.\nBir.\nİki.")])
 
     def test_site_is_visited_once_a_day(self):
         self.assertTrue(due({}, "teb", self.now))

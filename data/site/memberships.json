@@ -60,6 +60,14 @@
   "name": "Hepsiburada Premium üyesi"
  },
  {
+  "id": "chippin",
+  "name": "Chippin üyesi"
+ },
+ {
+  "id": "hopi",
+  "name": "Hopi üyesi"
+ },
+ {
   "id": "ayin-enparalisi",
   "name": "Ayın Enparalısı"
  }

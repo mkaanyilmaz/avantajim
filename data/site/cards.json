@@ -303,5 +303,145 @@
   "id": "getirfinans-kredi",
   "bank": "GetirFinans",
   "name": "GetirFinans Kredi Kartı"
+ },
+ {
+  "id": "im-maximum",
+  "bank": "İş Bankası",
+  "name": "Maximum Kart"
+ },
+ {
+  "id": "im-maximiles",
+  "bank": "İş Bankası",
+  "name": "Maximiles, Maximiles Black"
+ },
+ {
+  "id": "im-privia",
+  "bank": "İş Bankası",
+  "name": "Privia"
+ },
+ {
+  "id": "im-genc",
+  "bank": "İş Bankası",
+  "name": "Maximum Genç"
+ },
+ {
+  "id": "im-pati",
+  "bank": "İş Bankası",
+  "name": "Maximum Pati Kart"
+ },
+ {
+  "id": "im-universiteli",
+  "bank": "İş Bankası",
+  "name": "İş'te Üniversiteli"
+ },
+ {
+  "id": "im-aidatsiz",
+  "bank": "İş Bankası",
+  "name": "Maximum Aidatsız Kart"
+ },
+ {
+  "id": "im-bankamatik",
+  "bank": "İş Bankası",
+  "name": "Bankamatik Kartı (banka kartı)"
+ },
+ {
+  "id": "im-maxipara",
+  "bank": "İş Bankası",
+  "name": "MaxiPara Kart"
+ },
+ {
+  "id": "im-ticari",
+  "bank": "İş Bankası",
+  "name": "İş Bankası ticari kredi kartı"
+ },
+ {
+  "id": "bk-jest",
+  "bank": "Ziraat Bankası",
+  "name": "Bankkart, Bankkart Jest"
+ },
+ {
+  "id": "bk-genc",
+  "bank": "Ziraat Bankası",
+  "name": "Bankkart Genç"
+ },
+ {
+  "id": "bk-prestij",
+  "bank": "Ziraat Bankası",
+  "name": "Bankkart Prestij, Prestij Plus"
+ },
+ {
+  "id": "bk-ucretsiz",
+  "bank": "Ziraat Bankası",
+  "name": "Bankkart Ücretsiz"
+ },
+ {
+  "id": "bk-basak",
+  "bank": "Ziraat Bankası",
+  "name": "Bankkart Başak"
+ },
+ {
+  "id": "bk-ticari",
+  "bank": "Ziraat Bankası",
+  "name": "Bankkart Business, Ticari"
+ },
+ {
+  "id": "bk-banka",
+  "bank": "Ziraat Bankası",
+  "name": "Bankkart (banka kartı özelliği)"
+ },
+ {
+  "id": "qnb-kredi",
+  "bank": "QNB",
+  "name": "QNB Kredi Kartı"
+ },
+ {
+  "id": "qnb-xtra",
+  "bank": "QNB",
+  "name": "QNB Xtra, First, Private"
+ },
+ {
+  "id": "qnb-trendyol",
+  "bank": "QNB",
+  "name": "QNB Trendyol"
+ },
+ {
+  "id": "qnb-taraftar",
+  "bank": "QNB",
+  "name": "Fenerbahçe QNB, QNB Trabzonspor"
+ },
+ {
+  "id": "qnb-meslek",
+  "bank": "QNB",
+  "name": "QNB Emekli, Hemşire, Doctors"
+ },
+ {
+  "id": "qnb-miles",
+  "bank": "QNB",
+  "name": "QNB Miles&Smiles"
+ },
+ {
+  "id": "qnb-ticari",
+  "bank": "QNB",
+  "name": "QNB ticari kredi kartı"
+ },
+ {
+  "id": "qnb-banka",
+  "bank": "QNB",
+  "name": "QNB banka kartı"
+ },
+ {
+  "id": "paycell-kart",
+  "bank": "Paycell",
+  "name": "Paycell Kart"
+ },
+ {
+  "id": "paycell-sticker",
+  "bank": "Paycell",
+  "name": "Paycell Sticker Kart"
+ },
+ {
+  "id": "paycell-okulyo",
+  "bank": "Paycell",
+  "name": "Paycell Okulyo Kart"
  }
 ]

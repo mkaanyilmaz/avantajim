@@ -34,7 +34,7 @@ export default function WalletPanel({ value, onChange }: Props) {
       </select>
     </label>
   );
-  const flag = (key: 'avansas' | 'mobildeniz' | 'cepteteb' | 'trendyolPlus' | 'hepsiburadaPremium' | 'ayinEnparalisi', label: string) => (
+  const flag = (key: 'avansas' | 'mobildeniz' | 'cepteteb' | 'trendyolPlus' | 'hepsiburadaPremium' | 'ayinEnparalisi' | 'hopi' | 'chippin', label: string) => (
     <div className="card-row">
       <label>
         <input type="checkbox" checked={value[key]} onChange={() => onChange({ ...value, [key]: !value[key] })} />
@@ -42,13 +42,15 @@ export default function WalletPanel({ value, onChange }: Props) {
       </label>
     </div>
   );
-  const members = [value.akbank !== 'none', value.allianz !== 'none', value.avansas, value.mobildeniz, value.cepteteb, value.trendyolPlus, value.hepsiburadaPremium, value.ayinEnparalisi].filter(Boolean).length;
+  const members = [value.akbank !== 'none', value.allianz !== 'none', value.avansas, value.mobildeniz, value.cepteteb, value.trendyolPlus, value.hepsiburadaPremium, value.ayinEnparalisi, value.hopi, value.chippin].filter(Boolean).length;
 
   return (
     <div className="wallet-body">
       <Group name="Üyelikler" count={members} startOpen>
         {level('allianz', 'Allianz 365 seviyen', ALLIANZ_LEVELS)}
         {level('akbank', 'Akbank Mobil, Mobilin Akbanklısı seviyen', AKBANK_LEVELS)}
+        {flag('hopi', 'Hopi')}
+        {flag('chippin', 'Chippin')}
         {flag('trendyolPlus', 'Trendyol Plus')}
         {flag('hepsiburadaPremium', 'Hepsiburada Premium')}
         {flag('mobildeniz', 'MobilDeniz (DenizBank müşterisi)')}

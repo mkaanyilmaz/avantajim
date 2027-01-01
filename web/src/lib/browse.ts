@@ -63,6 +63,6 @@ export function headline(c: Campaign): string {
   const top = c.benefit.tiers[c.benefit.tiers.length - 1];
   if (c.benefit.kind === 'perk') return 'Ayrıcalık';
   if (top.installments) return `${top.installments} taksit`;
-  if (top.percent) return `%${top.percent}`;
+  if (top.percent) return `%${top.percent.toLocaleString('tr-TR')}`;
   return tl(Math.max(top.amount ?? 0, c.benefit.max_total ?? 0));
 }
