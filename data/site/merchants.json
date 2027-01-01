@@ -5,39 +5,9 @@
   "category": "market"
  },
  {
-  "id": "abdullah-kigili",
-  "name": "Abdullah Kiğılı",
-  "category": "giyim"
- },
- {
-  "id": "adidas",
-  "name": "Adidas",
-  "category": "giyim"
- },
- {
-  "id": "adl",
-  "name": "adL",
-  "category": "giyim"
- },
- {
   "id": "adore-mobilya",
   "name": "Adore Mobilya",
   "category": "ev"
- },
- {
-  "id": "adore-oyuncak",
-  "name": "Adore Oyuncak",
-  "category": "oyuncak"
- },
- {
-  "id": "adv",
-  "name": "ADV",
-  "category": "giyim"
- },
- {
-  "id": "ajet",
-  "name": "AJet",
-  "category": "ucak"
  },
  {
   "id": "akasya",
@@ -50,29 +20,14 @@
   "category": "beyaz-esya"
  },
  {
-  "id": "alfa-romeo-yetkili-servisi",
-  "name": "Alfa Romeo yetkili servisi",
-  "category": "otomotiv"
- },
- {
   "id": "alfemo",
   "name": "Alfemo",
   "category": "ev"
  },
  {
-  "id": "alldayesim",
-  "name": "AllDayEsim",
-  "category": "dijital"
- },
- {
   "id": "almila-mobilya",
   "name": "Almila Mobilya",
   "category": "ev"
- },
- {
-  "id": "almira",
-  "name": "Almira Hotel",
-  "category": "seyahat"
  },
  {
   "id": "altinyildiz-classics",
@@ -85,44 +40,14 @@
   "category": "e-ticaret"
  },
  {
-  "id": "amazon-prime",
-  "name": "Amazon Prime",
-  "category": "dijital"
- },
- {
-  "id": "app-store",
-  "name": "App Store",
-  "category": "dijital"
- },
- {
-  "id": "arbor-ristorante-italiano",
-  "name": "Arbor Ristorante Italiano",
-  "category": "restoran"
- },
- {
-  "id": "arcelik",
-  "name": "Arçelik",
-  "category": "beyaz-esya"
- },
- {
   "id": "atasun-optik",
   "name": "Atasun Optik",
   "category": "optik"
  },
  {
-  "id": "auto-king-servis-merkezleri",
-  "name": "Auto King",
-  "category": "otomotiv"
- },
- {
   "id": "avansas",
   "name": "Avansas",
   "category": "kitap-kirtasiye"
- },
- {
-  "id": "avis",
-  "name": "AVIS",
-  "category": "arac-kiralama"
  },
  {
   "id": "avva",
@@ -135,11 +60,6 @@
   "category": "akaryakit"
  },
  {
-  "id": "ayyildiz",
-  "name": "Ayyıldız",
-  "category": "giyim"
- },
- {
   "id": "babymall",
   "name": "BabyMall",
   "category": "bebek"
@@ -150,24 +70,9 @@
   "category": "ev"
  },
  {
-  "id": "bambu-cicek",
-  "name": "Bambu Çiçek",
-  "category": "cicek"
- },
- {
-  "id": "barbour",
-  "name": "Barbour",
-  "category": "giyim"
- },
- {
   "id": "barcin-spor",
   "name": "Barçın Spor",
   "category": "spor"
- },
- {
-  "id": "bath-body-works",
-  "name": "Bath & Body Works",
-  "category": "kozmetik"
  },
  {
   "id": "batis-dukkan",
@@ -190,11 +95,6 @@
   "category": "restoran"
  },
  {
-  "id": "beko",
-  "name": "Beko",
-  "category": "beyaz-esya"
- },
- {
   "id": "beyaz-firin",
   "name": "Beyaz Fırın",
   "category": "restoran"
@@ -203,11 +103,6 @@
   "id": "beymen",
   "name": "Beymen",
   "category": "giyim"
- },
- {
-  "id": "beymen-beauty-store",
-  "name": "Beymen Beauty Store",
-  "category": "kozmetik"
  },
  {
   "id": "beymen-business",
@@ -225,18 +120,8 @@
   "category": "restoran"
  },
  {
-  "id": "bilet-com",
-  "name": "bilet.com",
-  "category": "seyahat"
- },
- {
   "id": "biletinial-kids",
   "name": "biletinial çocuk etkinlikleri",
-  "category": "eglence"
- },
- {
-  "id": "biletix",
-  "name": "Biletix",
   "category": "eglence"
  },
  {
@@ -245,19 +130,9 @@
   "category": "ulasim"
  },
  {
-  "id": "bitaksi",
-  "name": "BiTaksi",
-  "category": "ulasim"
- },
- {
   "id": "bonaliva",
   "name": "Bonaliva",
   "category": "bebek"
- },
- {
-  "id": "bonveno",
-  "name": "Bonveno",
-  "category": "market"
  },
  {
   "id": "boyner",
@@ -290,19 +165,9 @@
   "category": "giyim"
  },
  {
-  "id": "caffe-nero",
-  "name": "Caffè Nero",
-  "category": "restoran"
- },
- {
   "id": "carrefoursa",
   "name": "CarrefourSA",
   "category": "market"
- },
- {
-  "id": "carter-s",
-  "name": "Carter's",
-  "category": "bebek"
  },
  {
   "id": "casper",
@@ -315,39 +180,14 @@
   "category": "dijital"
  },
  {
-  "id": "chippin",
-  "name": "Chippin",
-  "category": "e-ticaret"
- },
- {
   "id": "ciceksepeti",
   "name": "Çiçeksepeti",
   "category": "cicek"
  },
  {
-  "id": "cift-geyik-karaca",
-  "name": "Çift Geyik Karaca",
-  "category": "ev"
- },
- {
-  "id": "citroen-yetkili-servisi",
-  "name": "Citroen yetkili servisi",
-  "category": "otomotiv"
- },
- {
   "id": "civil",
   "name": "Civil",
   "category": "bebek"
- },
- {
-  "id": "claude",
-  "name": "Claude",
-  "category": "dijital"
- },
- {
-  "id": "coffy",
-  "name": "Coffy",
-  "category": "restoran"
  },
  {
   "id": "colins",
@@ -363,11 +203,6 @@
   "id": "communite",
   "name": "COMMUNITÉ",
   "category": "giyim"
- },
- {
-  "id": "continental",
-  "name": "Continental",
-  "category": "otomotiv"
  },
  {
   "id": "converse",
@@ -390,29 +225,9 @@
   "category": "beyaz-esya"
  },
  {
-  "id": "dagi",
-  "name": "Dagi",
-  "category": "giyim"
- },
- {
   "id": "daikin",
   "name": "Daikin",
   "category": "beyaz-esya"
- },
- {
-  "id": "dailydrive-rent-a-car",
-  "name": "Dailydrive Rent a Car",
-  "category": "arac-kiralama"
- },
- {
-  "id": "damat-tween",
-  "name": "Damat Tween",
-  "category": "giyim"
- },
- {
-  "id": "decathlon",
-  "name": "Decathlon",
-  "category": "spor"
  },
  {
   "id": "defacto",
@@ -440,28 +255,8 @@
   "category": "restoran"
  },
  {
-  "id": "digiturk",
-  "name": "Digiturk",
-  "category": "dijital"
- },
- {
-  "id": "divanev",
-  "name": "Divanev",
-  "category": "beyaz-esya"
- },
- {
-  "id": "divanpastaneleri",
-  "name": "Divan Pastaneleri",
-  "category": "gida"
- },
- {
   "id": "divarese",
   "name": "Divarese",
-  "category": "giyim"
- },
- {
-  "id": "dockers",
-  "name": "Dockers",
   "category": "giyim"
  },
  {
@@ -470,64 +265,14 @@
   "category": "ev"
  },
  {
-  "id": "dogus-d-ekspertiz",
-  "name": "Doğuş D Ekspertiz",
-  "category": "otomotiv"
- },
- {
-  "id": "domino-s",
-  "name": "Domino's",
-  "category": "restoran"
- },
- {
-  "id": "dr",
-  "name": "D&R",
-  "category": "kitap-kirtasiye"
- },
- {
-  "id": "ds-damat",
-  "name": "D'S Damat",
-  "category": "giyim"
- },
- {
-  "id": "durumle",
-  "name": "Dürümle",
-  "category": "restoran"
- },
- {
   "id": "dyson",
   "name": "Dyson",
   "category": "elektronik"
  },
  {
-  "id": "e-hamal",
-  "name": "e-Hamal",
-  "category": "diger"
- },
- {
-  "id": "east-marine",
-  "name": "East Marine",
-  "category": "diger"
- },
- {
-  "id": "efor",
-  "name": "Efor",
-  "category": "giyim"
- },
- {
-  "id": "ejder-turizm",
-  "name": "Ejder Turizm",
-  "category": "seyahat"
- },
- {
   "id": "emirates",
   "name": "Emirates",
   "category": "ucak"
- },
- {
-  "id": "emsan",
-  "name": "Emsan",
-  "category": "ev"
  },
  {
   "id": "english-home",
@@ -550,29 +295,14 @@
   "category": "seyahat"
  },
  {
-  "id": "enuygun-otobus",
-  "name": "ENUYGUN otobüs bileti",
-  "category": "seyahat"
- },
- {
   "id": "enuygun-ucak",
   "name": "ENUYGUN uçak bileti",
   "category": "ucak"
  },
  {
-  "id": "enza-home",
-  "name": "Enza Home",
-  "category": "ev"
- },
- {
   "id": "epic-games",
   "name": "Epic Games",
   "category": "dijital"
- },
- {
-  "id": "espressolab",
-  "name": "Espressolab",
-  "category": "restoran"
  },
  {
   "id": "europcar",
@@ -605,49 +335,9 @@
   "category": "giyim"
  },
  {
-  "id": "fasya",
-  "name": "Fasya",
-  "category": "dijital"
- },
- {
-  "id": "fenerbahce-muze-ve-stat-turu",
-  "name": "Fenerbahçe müze ve stat turu",
-  "category": "eglence"
- },
- {
-  "id": "fenerbahce-sk-serkan-acar-resort-sports-topuk-yaylasi",
-  "name": "Fenerbahçe SK Serkan Acar Resort & Sports Topuk Yaylası",
-  "category": "spor"
- },
- {
-  "id": "fenerium",
-  "name": "Fenerium",
-  "category": "spor"
- },
- {
-  "id": "fiat-yetkili-servisi",
-  "name": "Fiat yetkili servisi",
-  "category": "otomotiv"
- },
- {
-  "id": "flo",
-  "name": "FLO",
-  "category": "giyim"
- },
- {
   "id": "foxy-nisantasi",
   "name": "Foxy Nişantaşı",
   "category": "restoran"
- },
- {
-  "id": "galataport",
-  "name": "Galataport otoparkı",
-  "category": "otopark"
- },
- {
-  "id": "galataport-dolmus",
-  "name": "Galataport deniz dolmuşu",
-  "category": "ulasim"
  },
  {
   "id": "gant",
@@ -670,11 +360,6 @@
   "category": "dijital"
  },
  {
-  "id": "geforce-now",
-  "name": "GeForce NOW",
-  "category": "dijital"
- },
- {
   "id": "gemini",
   "name": "Gemini",
   "category": "dijital"
@@ -690,21 +375,6 @@
   "category": "market"
  },
  {
-  "id": "getircarsi",
-  "name": "GetirÇarşı",
-  "category": "market"
- },
- {
-  "id": "getirsu",
-  "name": "GetirSu",
-  "category": "market"
- },
- {
-  "id": "getiryemek",
-  "name": "GetirYemek",
-  "category": "restoran"
- },
- {
   "id": "getmobil",
   "name": "Getmobil",
   "category": "elektronik"
@@ -713,11 +383,6 @@
   "id": "goodyear",
   "name": "Goodyear",
   "category": "otomotiv"
- },
- {
-  "id": "gratis",
-  "name": "Gratis",
-  "category": "kozmetik"
  },
  {
   "id": "gree",
@@ -740,11 +405,6 @@
   "category": "elektronik"
  },
  {
-  "id": "gusto",
-  "name": "Gusto",
-  "category": "giyim"
- },
- {
   "id": "gymy-kids",
   "name": "Gymy Kids",
   "category": "egitim"
@@ -755,23 +415,8 @@
   "category": "seyahat"
  },
  {
-  "id": "happy-center",
-  "name": "Happy Center",
-  "category": "market"
- },
- {
-  "id": "hatemoglu",
-  "name": "Hatemoğlu",
-  "category": "giyim"
- },
- {
   "id": "heartbeat",
   "name": "HeartBeat",
-  "category": "giyim"
- },
- {
-  "id": "hemington",
-  "name": "Hemington",
   "category": "giyim"
  },
  {
@@ -780,24 +425,9 @@
   "category": "e-ticaret"
  },
  {
-  "id": "hipicon",
-  "name": "Hipicon",
-  "category": "e-ticaret"
- },
- {
   "id": "hizli-cicek",
   "name": "Hızlı Çiçek",
   "category": "cicek"
- },
- {
-  "id": "hop",
-  "name": "Hop",
-  "category": "ulasim"
- },
- {
-  "id": "hotel-anatolia",
-  "name": "Hotel Anatolia",
-  "category": "seyahat"
  },
  {
   "id": "house-of-superstep",
@@ -822,11 +452,6 @@
  {
   "id": "imza",
   "name": "İmza",
-  "category": "giyim"
- },
- {
-  "id": "in-street",
-  "name": "IN Street",
   "category": "giyim"
  },
  {
@@ -875,36 +500,6 @@
   "category": "eglence"
  },
  {
-  "id": "istanbulkart",
-  "name": "İstanbulkart yüklemesi",
-  "category": "ulasim"
- },
- {
-  "id": "itopya",
-  "name": "ITOPYA",
-  "category": "elektronik"
- },
- {
-  "id": "itunes",
-  "name": "iTunes",
-  "category": "dijital"
- },
- {
-  "id": "jeep-yetkili-servisi",
-  "name": "Jeep yetkili servisi",
-  "category": "otomotiv"
- },
- {
-  "id": "jimmy-key",
-  "name": "Jimmy Key",
-  "category": "giyim"
- },
- {
-  "id": "jo-malone-london",
-  "name": "Jo Malone London",
-  "category": "kozmetik"
- },
- {
   "id": "jolly-tur",
   "name": "Jolly",
   "category": "seyahat"
@@ -920,34 +515,14 @@
   "category": "restoran"
  },
  {
-  "id": "kagan-parfumeri",
-  "name": "Kağan Parfümeri",
-  "category": "kozmetik"
- },
- {
   "id": "kahhve",
   "name": "Kahhve.com",
   "category": "gida"
  },
  {
-  "id": "kahve-dunyasi",
-  "name": "Kahve Dünyası",
-  "category": "restoran"
- },
- {
-  "id": "kahve-zincirleri-masterpass",
-  "name": "Kahve zincirleri (Masterpass)",
-  "category": "restoran"
- },
- {
   "id": "kale-seramik",
   "name": "Kale",
   "category": "yapi-market"
- },
- {
-  "id": "kanyon",
-  "name": "Kanyon",
-  "category": "diger"
  },
  {
   "id": "karaca",
@@ -980,29 +555,14 @@
   "category": "giyim"
  },
  {
-  "id": "kim-market",
-  "name": "Kim Market",
-  "category": "market"
- },
- {
   "id": "kip",
-  "name": "Kip",
+  "name": "KİP",
   "category": "giyim"
- },
- {
-  "id": "kiralarsin",
-  "name": "Kiralarsın",
-  "category": "elektronik"
  },
  {
   "id": "kitapyurdu",
   "name": "Kitapyurdu",
   "category": "kitap-kirtasiye"
- },
- {
-  "id": "knitss",
-  "name": "Knitss",
-  "category": "giyim"
  },
  {
   "id": "koctas",
@@ -1025,14 +585,14 @@
   "category": "spor"
  },
  {
-  "id": "kosovali-saat",
-  "name": "Kosovalı Saat",
-  "category": "saat-taki"
- },
- {
   "id": "kuba-motor",
   "name": "Kuba Motor",
   "category": "otomotiv"
+ },
+ {
+  "id": "kumtel",
+  "name": "Kumtel",
+  "category": "elektronik"
  },
  {
   "id": "lacoste",
@@ -1055,29 +615,9 @@
   "category": "otomotiv"
  },
  {
-  "id": "lazika",
-  "name": "Lazika",
-  "category": "gida"
- },
- {
   "id": "lazzoni",
   "name": "Lazzoni",
   "category": "ev"
- },
- {
-  "id": "lc-waikiki",
-  "name": "LC Waikiki",
-  "category": "giyim"
- },
- {
-  "id": "lcw-cafe",
-  "name": "LCW Cafe",
-  "category": "restoran"
- },
- {
-  "id": "lee",
-  "name": "Lee",
-  "category": "giyim"
  },
  {
   "id": "lee-wrangler",
@@ -1088,16 +628,6 @@
   "id": "lokanta-mini",
   "name": "Lokanta Mini",
   "category": "restoran"
- },
- {
-  "id": "lululemon",
-  "name": "lululemon",
-  "category": "spor"
- },
- {
-  "id": "machka",
-  "name": "Machka",
-  "category": "giyim"
  },
  {
   "id": "macrocenter",
@@ -1120,11 +650,6 @@
   "category": "restoran"
  },
  {
-  "id": "mango",
-  "name": "Mango",
-  "category": "giyim"
- },
- {
   "id": "marks-spencer",
   "name": "Marks & Spencer",
   "category": "giyim"
@@ -1140,34 +665,9 @@
   "category": "giyim"
  },
  {
-  "id": "mediamarkt",
-  "name": "MediaMarkt",
-  "category": "elektronik"
- },
- {
   "id": "meditopia",
   "name": "Meditopia",
   "category": "dijital"
- },
- {
-  "id": "melissa",
-  "name": "Melissa",
-  "category": "giyim"
- },
- {
-  "id": "metatech",
-  "name": "MetatechTR",
-  "category": "elektronik"
- },
- {
-  "id": "metro",
-  "name": "Metro",
-  "category": "market"
- },
- {
-  "id": "michelin",
-  "name": "Michelin",
-  "category": "otomotiv"
  },
  {
   "id": "microsoft-store-xbox",
@@ -1182,11 +682,6 @@
  {
   "id": "migros",
   "name": "Migros",
-  "category": "market"
- },
- {
-  "id": "migros-hemen",
-  "name": "Migros Hemen",
   "category": "market"
  },
  {
@@ -1208,11 +703,6 @@
   "id": "mucit-panda",
   "name": "Mucit Panda",
   "category": "oyuncak"
- },
- {
-  "id": "mudo",
-  "name": "Mudo",
-  "category": "giyim"
  },
  {
   "id": "muhiku",
@@ -1260,11 +750,6 @@
   "category": "giyim"
  },
  {
-  "id": "nextplus",
-  "name": "NextPlus",
-  "category": "saglik"
- },
- {
   "id": "nezih",
   "name": "Nezih",
   "category": "kitap-kirtasiye"
@@ -1275,34 +760,14 @@
   "category": "spor"
  },
  {
-  "id": "nine-west",
-  "name": "Nine West",
-  "category": "giyim"
- },
- {
   "id": "nocturne",
   "name": "Nocturne",
   "category": "giyim"
  },
  {
-  "id": "north-sails",
-  "name": "North Sails",
-  "category": "giyim"
- },
- {
-  "id": "nota-cicek",
-  "name": "Nota Çiçek",
-  "category": "cicek"
- },
- {
   "id": "novakid",
   "name": "Novakid",
   "category": "egitim"
- },
- {
-  "id": "nuspa",
-  "name": "NUSPA",
-  "category": "kuafor"
  },
  {
   "id": "occasion",
@@ -1325,39 +790,9 @@
   "category": "otomotiv"
  },
  {
-  "id": "opel-yetkili-servisi",
-  "name": "Opel yetkili servisi",
-  "category": "otomotiv"
- },
- {
-  "id": "open-english",
-  "name": "Open English",
-  "category": "egitim"
- },
- {
-  "id": "opet",
-  "name": "Opet",
-  "category": "akaryakit"
- },
- {
-  "id": "opmar-optik",
-  "name": "Opmar Optik",
-  "category": "optik"
- },
- {
   "id": "osevio-com",
   "name": "Osevio",
   "category": "cicek"
- },
- {
-  "id": "othello",
-  "name": "Othello",
-  "category": "ev"
- },
- {
-  "id": "ovolt",
-  "name": "Ovolt",
-  "category": "elektrikli-sarj"
  },
  {
   "id": "oxxo",
@@ -1368,16 +803,6 @@
   "id": "ozdilekteyim",
   "name": "Özdilekteyim",
   "category": "market"
- },
- {
-  "id": "ozelbeslenme",
-  "name": "ÖzelBeslenme",
-  "category": "gida"
- },
- {
-  "id": "pamukkale",
-  "name": "Pamukkale Turizm",
-  "category": "seyahat"
  },
  {
   "id": "panco",
@@ -1395,29 +820,9 @@
   "category": "seyahat"
  },
  {
-  "id": "parkorman",
-  "name": "Bonus Parkorman",
-  "category": "eglence"
- },
- {
-  "id": "parvus-kalamis",
-  "name": "Parvus Kalamış",
-  "category": "restoran"
- },
- {
   "id": "pazarama",
   "name": "Pazarama",
   "category": "e-ticaret"
- },
- {
-  "id": "pegasus",
-  "name": "Pegasus",
-  "category": "ucak"
- },
- {
-  "id": "pelcare",
-  "name": "Pelcare",
-  "category": "kozmetik"
  },
  {
   "id": "pelit",
@@ -1425,19 +830,9 @@
   "category": "restoran"
  },
  {
-  "id": "penelope",
-  "name": "Penelope",
-  "category": "ev"
- },
- {
   "id": "penelope-ve-othello",
   "name": "Penelope ve Othello",
   "category": "ev"
- },
- {
-  "id": "penti",
-  "name": "Penti",
-  "category": "giyim"
  },
  {
   "id": "petlebi",
@@ -1450,11 +845,6 @@
   "category": "akaryakit"
  },
  {
-  "id": "peugeot-yetkili-servisi",
-  "name": "Peugeot yetkili servisi",
-  "category": "otomotiv"
- },
- {
   "id": "pierre-cardin",
   "name": "Pierre Cardin",
   "category": "giyim"
@@ -1462,11 +852,6 @@
  {
   "id": "playstation-store",
   "name": "PlayStation Store",
-  "category": "dijital"
- },
- {
-  "id": "pocket-esim",
-  "name": "Pocket eSIM",
   "category": "dijital"
  },
  {
@@ -1483,11 +868,6 @@
   "id": "pttavm",
   "name": "PttAVM",
   "category": "e-ticaret"
- },
- {
-  "id": "puffy",
-  "name": "Puffy",
-  "category": "ev"
  },
  {
   "id": "puma",
@@ -1520,11 +900,6 @@
   "category": "arac-kiralama"
  },
  {
-  "id": "resim-heykel-muzesi",
-  "name": "İstanbul Resim ve Heykel Müzesi",
-  "category": "eglence"
- },
- {
   "id": "reztoran",
   "name": "Reztoran",
   "category": "restoran"
@@ -1545,11 +920,6 @@
   "category": "restoran"
  },
  {
-  "id": "samsonite",
-  "name": "Samsonite",
-  "category": "giyim"
- },
- {
   "id": "samsung",
   "name": "Samsung",
   "category": "elektronik"
@@ -1565,26 +935,6 @@
   "category": "ev"
  },
  {
-  "id": "setur",
-  "name": "Setur",
-  "category": "seyahat"
- },
- {
-  "id": "setur-duty-free",
-  "name": "Setur Duty Free",
-  "category": "seyahat"
- },
- {
-  "id": "shell",
-  "name": "Shell",
-  "category": "akaryakit"
- },
- {
-  "id": "shell-recharge",
-  "name": "Shell Recharge",
-  "category": "elektrikli-sarj"
- },
- {
   "id": "siveno",
   "name": "Siveno",
   "category": "kozmetik"
@@ -1595,39 +945,14 @@
   "category": "arac-kiralama"
  },
  {
-  "id": "sneaks-up",
-  "name": "Sneaks Up",
-  "category": "giyim"
- },
- {
-  "id": "so-chic",
-  "name": "SO CHIC",
-  "category": "giyim"
- },
- {
   "id": "soiree",
   "name": "Soiree",
   "category": "restoran"
  },
  {
-  "id": "sok",
-  "name": "Şok",
-  "category": "market"
- },
- {
-  "id": "sosyopix",
-  "name": "Sosyopix",
-  "category": "hediye"
- },
- {
   "id": "spotify",
   "name": "Spotify",
   "category": "dijital"
- },
- {
-  "id": "spx",
-  "name": "SPX",
-  "category": "giyim"
  },
  {
   "id": "starbucks",
@@ -1655,11 +980,6 @@
   "category": "restoran"
  },
  {
-  "id": "sunexpress",
-  "name": "SunExpress",
-  "category": "ucak"
- },
- {
   "id": "superstep",
   "name": "SuperStep",
   "category": "giyim"
@@ -1670,29 +990,14 @@
   "category": "dijital"
  },
  {
-  "id": "taft-coffee",
-  "name": "TAFT Coffee",
-  "category": "gida"
- },
- {
   "id": "takanik",
   "name": "Takanik",
   "category": "restoran"
  },
  {
-  "id": "tatilbudur",
-  "name": "TatilBudur",
-  "category": "seyahat"
- },
- {
   "id": "tavaci-recep-usta",
   "name": "Tavacı Recep Usta",
   "category": "restoran"
- },
- {
-  "id": "tavport",
-  "name": "TAVPORT havalimanı transferi",
-  "category": "seyahat"
  },
  {
   "id": "taze-cicek",
@@ -1705,24 +1010,9 @@
   "category": "market"
  },
  {
-  "id": "tchibo",
-  "name": "Tchibo",
-  "category": "ev"
- },
- {
   "id": "ted-baker",
   "name": "Ted Baker",
   "category": "giyim"
- },
- {
-  "id": "tefal",
-  "name": "Tefal",
-  "category": "ev"
- },
- {
-  "id": "tegv",
-  "name": "TEGV Dükkan",
-  "category": "oyuncak"
  },
  {
   "id": "teknosa",
@@ -1735,29 +1025,9 @@
   "category": "giyim"
  },
  {
-  "id": "teruar-urla",
-  "name": "Teruar Urla",
-  "category": "restoran"
- },
- {
-  "id": "thy",
-  "name": "Türk Hava Yolları",
-  "category": "ucak"
- },
- {
-  "id": "tiktak",
-  "name": "TikTak",
-  "category": "arac-kiralama"
- },
- {
   "id": "tod",
   "name": "TOD",
   "category": "dijital"
- },
- {
-  "id": "topuk-yaylasi",
-  "name": "Topuk Yaylası",
-  "category": "seyahat"
  },
  {
   "id": "totalenergies",
@@ -1775,6 +1045,11 @@
   "category": "e-ticaret"
  },
  {
+  "id": "trendyol-luxe",
+  "name": "Trendyol Luxe",
+  "category": "e-ticaret"
+ },
+ {
   "id": "troy-apple",
   "name": "Troy Apple",
   "category": "elektronik"
@@ -1782,11 +1057,6 @@
  {
   "id": "turkcell",
   "name": "Turkcell",
-  "category": "elektronik"
- },
- {
-  "id": "turkcell-pasaj",
-  "name": "Turkcell Pasaj",
   "category": "elektronik"
  },
  {
@@ -1800,24 +1070,9 @@
   "category": "ulasim"
  },
  {
-  "id": "uber-eats-trendyol-go",
-  "name": "Uber Eats Trendyol Go",
-  "category": "restoran"
- },
- {
-  "id": "under-armour",
-  "name": "Under Armour",
-  "category": "spor"
- },
- {
   "id": "us-polo-assn",
   "name": "U.S. Polo Assn.",
   "category": "giyim"
- },
- {
-  "id": "usla",
-  "name": "USLA",
-  "category": "egitim"
  },
  {
   "id": "usta-donerci",
@@ -1828,11 +1083,6 @@
   "id": "vaillant",
   "name": "Vaillant",
   "category": "beyaz-esya"
- },
- {
-  "id": "vakko",
-  "name": "Vakko",
-  "category": "giyim"
  },
  {
   "id": "vakkorama",
@@ -1850,19 +1100,9 @@
   "category": "beyaz-esya"
  },
  {
-  "id": "victorias-secret",
-  "name": "Victoria's Secret",
-  "category": "giyim"
- },
- {
   "id": "viessmann",
   "name": "Viessmann",
   "category": "beyaz-esya"
- },
- {
-  "id": "vilinze-home",
-  "name": "Vilinze Home",
-  "category": "ev"
  },
  {
   "id": "villa-bosphorus",
@@ -1880,29 +1120,9 @@
   "category": "ev"
  },
  {
-  "id": "w-collection",
-  "name": "W Collection",
-  "category": "giyim"
- },
- {
-  "id": "wat-mobilite",
-  "name": "WAT Mobilite",
-  "category": "elektrikli-sarj"
- },
- {
   "id": "weltew",
   "name": "Weltew",
   "category": "ev"
- },
- {
-  "id": "windy-car",
-  "name": "WindyCar",
-  "category": "arac-kiralama"
- },
- {
-  "id": "windycar",
-  "name": "WindyCar",
-  "category": "arac-kiralama"
  },
  {
   "id": "wome-deluxe-hotel",
@@ -1915,24 +1135,9 @@
   "category": "egitim"
  },
  {
-  "id": "world-cinezone",
-  "name": "World Cinezone sinemaları",
-  "category": "eglence"
- },
- {
-  "id": "wrangler",
-  "name": "Wrangler",
-  "category": "giyim"
- },
- {
   "id": "yali-spor",
   "name": "Yalı Spor",
   "category": "spor"
- },
- {
-  "id": "yapi-kredi-yayinlari",
-  "name": "Yapı Kredi Yayınları",
-  "category": "kitap-kirtasiye"
  },
  {
   "id": "yargici",
@@ -1942,11 +1147,6 @@
  {
   "id": "yatas",
   "name": "Yataş",
-  "category": "ev"
- },
- {
-  "id": "yatas-bedding",
-  "name": "Yataş Bedding",
   "category": "ev"
  },
  {
@@ -1963,16 +1163,6 @@
   "id": "yky",
   "name": "Yapı Kredi Yayınları",
   "category": "kitap-kirtasiye"
- },
- {
-  "id": "yolcu360",
-  "name": "Yolcu360",
-  "category": "arac-kiralama"
- },
- {
-  "id": "yolcu360-yurt-disi",
-  "name": "Yolcu360 (yurt dışı kiralama)",
-  "category": "arac-kiralama"
  },
  {
   "id": "youtube-premium",

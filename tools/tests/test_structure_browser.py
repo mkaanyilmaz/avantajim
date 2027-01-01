@@ -14,7 +14,7 @@ def item(title, text, source="paraf"):
 
 
 def run(url, title, text, source="paraf"):
-    return structure({url: item(title, text, source)}, {"tazedirekt": ("Tazedirekt", "market")}, "2026-12-29")
+    return structure({url: item(title, text, source)}, {"tazedirekt": ("Tazedirekt", "market"), "petlebi": ("Petlebi", "evcil-hayvan")}, "2026-12-29")
 
 
 class Structure(unittest.TestCase):
@@ -47,6 +47,54 @@ class Structure(unittest.TestCase):
                          [[(90000, 5000), (120000, 10000)], [(0, 6), (90000, 9), (120000, 12)]])
         self.assertEqual([r["eligibility"]["networks"] for r in made], [["troy"], ["troy"]])
         self.assertEqual(made[0]["benefit"]["kind"], "statement_credit")
+
+    def tiers(self, r):
+        return [(t["min_amount"], t.get("amount") or t["installments"]) for t in r["benefit"]["tiers"]]
+
+    def test_paraf_headline_maximum_is_not_a_tier(self):
+        made, _, report = run(PARAF + "mobilya-ve-dekorasyon/e.html", "Mobilya ve Dekorasyon Alışverişlerinize 7.000 TL’ye Varan ParafPara",
+                              "Tek seferde yapılacak 75.000 TL ve üzeri harcamaya 7.000 TL’ye varan ParafPara 1-31 Ocak 2027 tarihlerinde yurt içi mobilya ve dekorasyon sektörlerinde tek seferde yapılacak"
+                              " 75.000 TL ile 199.999 TL arasındaki ilk harcamaya 4.000 TL, 200.000 TL ve üzerindeki ilk harcamaya 7.000 TL ParafPara verilecektir." + END)
+        self.assertEqual(report["unread"], [])
+        self.assertEqual(self.tiers(made[0]), [(75000, 4000), (200000, 7000)])
+
+    def test_paraf_reward_on_fourth_purchase(self):
+        made, *_ = run(PARAF + "akaryakit/f.html", "Farklı günlerde yapılacak dördüncü akaryakıt harcamasına 450 TL ParafPara",
+                       "Kampanya 1 Ocak - 15 Şubat 2027 tarihleri arasında geçerlidir. Yurt içinde farklı günlerde ve tek seferde yapılacak 1.750 TL ve üzeri dördüncü akaryakıt harcamasına 450 TL ParafPara verilecektir." + END)
+        self.assertEqual((self.tiers(made[0]), made[0]["benefit"]["purchases_required"]), ([(1750, 450)], 4))
+
+    def test_paraf_first_cumulative_tier_without_ulasan(self):
+        made, *_ = run(PARAF + "giyim-kozmetik-ve-aksesuar/g.html", "Toplam alışverişinize 1.750 TL'ye varan ParafPara",
+                       "Kampanya 1-31 Ocak 2027 tarihleri arasında geçerlidir. Yurt içinde giyim ve kozmetik sektörlerinde toplamda yapacağınız 10.000 TL alışverişinize 600 TL,"
+                       " 15.000 TL’ye ulaşan alışverişinize 1.000 TL, 30.000 TL’ye ulaşan alışverişinize 1.750 TL ParafPara verilecektir." + END)
+        self.assertEqual(self.tiers(made[0]), [(10000, 600), (15000, 1000), (30000, 1750)])
+
+    def test_paraf_qr_extra_after_an_amount_and_home_textiles(self):
+        made, *_ = run(PARAF + "market/h.html", "Tek seferde yapılacak 2.500 TL ve üzeri market harcamanıza toplam 1.500 TL ParafPara",
+                       "Kampanya 1-31 Ocak 2027 tarihleri arasında geçerlidir. Yurt içinde gıda marketi ve bakkalda tek seferde yapılacak 2.500 TL ve üzeri her market harcamasına 150 TL, toplam 1.500 TL ParafPara verilecektir."
+                       " Üstelik mobil/QR ödemelerinize özel 2.500 TL ve üzeri her işleme ekstra 50 TL, toplamda 2.000 TL ParafPara verilecektir." + END)
+        self.assertEqual((made[0]["benefit"]["max_total"], made[0]["benefit"]["extra"]["amount"]), (1500, 50))
+        made, *_ = run(PARAF + "mobilya-ve-dekorasyon/i.html", "Tek seferde yapılacak 3.500 TL ve üzeri ev tekstili ve züccaciye harcamanıza toplam 400 TL ParafPara",
+                       "Kampanya 1-31 Ocak 2027 tarihleri arasında geçerlidir. Yurt içinde tek seferde yapacağınız 3.500 TL ve üzeri her ev tekstili ve züccaciye harcamanıza 200 TL, toplam 400 TL,"
+                       " üstelik mobil/QR ile ödemelerinize özel her işleme ekstra 50 TL,toplam 500 TL ParafPara verilecektir." + END)
+        self.assertEqual((made[0]["title"], made[0]["scope"]["categories"], made[0]["benefit"]["max_total"]), ("Ev tekstili, züccaciye: 400 TL'ye varan ParafPara", ["ev"], 400))
+
+    def test_online_only_when_shops_are_excluded(self):
+        made, *_ = run(PARAF + "e-ticaret/j.html", "Trendyol’da 900 TL'ye varan ParafPara",
+                       "1 – 15 Ocak 2027 tarihleri arasında Trendyol’da tek seferde yapılacak her 3.000 TL ve üzeri harcamaya 300 TL, toplamda 900 TL ParafPara verilecektir."
+                       " Fiziki mağazalardan, fiziki POS'lardan ve ödeme kuruluşları aracılığıyla yapılan işlemler kampanyaya dahil olmayıp, seçili internet siteleri dahildir." + END)
+        self.assertEqual(made[0]["scope"]["channels"], ["online"])
+
+    def test_kuveytturk_installments_up_to_an_amount(self):
+        made, *_ = run("https://saglamkart.kuveytturk.com.tr/kampanyalar/monsterdan-2000-tl-indirim-2748", "Monster Notebook’ta 6 Aya Varan Taksit İmkanı",
+                       "Kuveyt Türk Bireysel kredi kartları ile Monster Notebook alışverişlerinizde 31 Ocak 2027’ye kadar: 60.000 TL’ye kadar olan alışverişlerinizde vade farksız 3 taksit,"
+                       " 60.000 TL ve üzeri alışverişlerinizde ise vade farksız 6 aya varan taksit fırsatı sizi bekliyor.", "kuveytturk")
+        self.assertEqual((self.tiers(made[0]), made[0]["ends_on"]), ([(0, 3), (60000, 6)], "2027-01-31"))
+
+    def test_denizbank_petlebi_reads_amounts_and_code(self):
+        made, *_ = run("https://www.denizbank.com/kampanya/diger-kampanyalar/sevimli-dostlarimiz-icin-sepette-bir-surprizimiz-var", "Sevimli Dostlarımız İçin Sepette Bir Sürprizimiz Var!",
+                       "Kampanya 01.01.2027-31.03.2027 tarihleri arasında geçerlidir. petlebi.com web sitesinden denizbank300 kodu ile yapılacak 2.500 TL ve üzeri alışverişlerde sepette 300 TL indirim uygulanacaktır.", "denizbank")
+        self.assertEqual((self.tiers(made[0]), made[0]["participation"]["code"]), ([(2500, 300)], "denizbank300"))
 
     def test_unreadable_middle_tier_is_rejected(self):
         """Bankanın yazım hatası yüzünden kaybolan kademe sessizce atlanmaz."""

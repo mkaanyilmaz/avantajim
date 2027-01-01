@@ -112,10 +112,11 @@ PARAF_CATEGORY = {
 SECTORS = [  # metindeki sektör adı -> sitedeki sektörler
     (r"gıda market", "market"), (r"restoran", "restoran"), (r"giyim", "giyim"), (r"\boptik", "optik"), (r"\bsaat (?:alışveriş|harcama)|\bsaat\b(?= sekt)", "saat-taki"),
     (r"kozmetik", "kozmetik"), (r"kuaför", "kuafor"), (r"kitap", "kitap-kirtasiye"), (r"oyuncak", "oyuncak"), (r"akaryakıt", "akaryakit"),
-    (r"elektrikli araç şarj", "elektrikli-sarj"), (r"veteriner|pet shop", "evcil-hayvan"), (r"mobilya|dekorasyon", "ev"), (r"yapı market", "yapi-market"),
+    (r"elektrikli araç şarj", "elektrikli-sarj"), (r"veteriner|pet shop", "evcil-hayvan"), (r"mobilya|dekorasyon|ev tekstil|züccaciye", "ev"), (r"yapı market", "yapi-market"),
     (r"beyaz eşya", "beyaz-esya"), (r"elektronik|bilgisayar", "elektronik"), (r"hava yol", "ucak"), (r"seyahat|konaklama", "seyahat"),
     (r"araç kiralama", "arac-kiralama"), (r"otomotiv", "otomotiv"),
 ]
+ORDINAL = {"ikinci": 2, "üçüncü": 3, "dördüncü": 4, "beşinci": 5}
 # Alışverişte ödeme seçimini etkilemeyenler: (başlıkta veya adreste geçen kalıp, gerekçe)
 SKIP = {
     "paraf": [(r"fatura|talimat", "fatura talimatı"), (r"vergi|sigorta|bağış|aidat|site yönetim", "vergi, sigorta, aidat"), (r"okul|kolej|üniversite|eğitim öde", "okul ödemesi"),
@@ -129,7 +130,7 @@ SKIP = {
 
 NUM = r"(\d{1,3}(?:\.\d{3})+|\d+)"
 RANGE = re.compile(rf"{NUM}\s*(?:TL)?\s*(?:ile|ila|ve|[-–—])\s*{NUM}\s*(?:TL)?['’]?\w*\s*aras", re.I)
-FROM = re.compile(rf"{NUM}\s*(?:TL|₺)?['’]?\w*\s*(?:ve|veya)?\s*(?:üzer|üst|ulaşan)|{NUM}\s*TL harcama(?=n?ı?z?a?)", re.I)
+FROM = re.compile(rf"{NUM}\s*(?:TL|₺)?['’]?\w*\s*(?:ve|veya)?\s*(?:üzer|üst|ulaşan)|{NUM}\s*TL (?:harcama|alışverişinize)", re.I)
 MONEY = re.compile(rf"{NUM}\s*(?:TL|₺)", re.I)
 COUNT = re.compile(r"(\d{1,2})\s*(?:'y?[ea]\s*varan\s*|aya?\s*(?:varan\s*)?)?(?:vade farksız\s*)?taksit", re.I)
 num = lambda s: int(s.replace(".", ""))
@@ -168,6 +169,9 @@ def money_tiers(s):
     for i, (_, end, lo, hi) in enumerate(marks):
         stop = marks[i + 1][0] if i + 1 < len(marks) else len(s)
         m = MONEY.search(s, end, stop)
+        # "75.000 TL ve üzeri harcamaya 7.000 TL'ye varan": aynı alt limit ileride yeniden geçiyorsa bu kademe değil, başlıktır.
+        if m and re.match(r"['’]?\w* varan", s[m.end():]) and any(x[2] == lo for x in marks[i + 1:]):
+            continue
         if m and lo not in seen:
             seen.add(lo)
             tiers.append({"min_amount": lo, "max_amount": hi, "amount": num(m[1])})
@@ -284,7 +288,7 @@ def coupon(text):
 
 def channels_of(text):
     lead = " ".join(sentences(text)[:6])
-    if re.search(r"fiziki (?:mağazalar|POS)\w*[^.]*dahil değil", text, re.I):
+    if re.search(r"fiziki (?:mağazalar|POS)\w*[^.]*dahil (?:değil|olmayıp)", text, re.I):
         return WEB
     if re.search(r"sanal POS\w*[^.]*dahil değil|web sitesinden yapılacak işlemler kampanyaya dahil değil", text, re.I):
         return STORE_ONLY
@@ -354,6 +358,10 @@ def paraf(b, url, c):
         if travel:
             notes.append("Yalnızca yurt dışı seyahat, uçak ve araç kiralama siteleri.")
 
+    if re.search("ev tekstili", lead, re.I) and not re.search("mobilya", lead, re.I) and where.get("categories") == ["ev"]:
+        where["label"] = "Ev tekstili, züccaciye"
+        notes.append("Yalnızca ev tekstili ve züccaciye mağazaları.")
+
     # Taksit: kazanç cümlesinde puan ya da indirim yoksa
     if re.search("taksit", title, re.I) and not re.search(r"parafpara|indirim", title, re.I):
         tiers = installment_tiers(title, text)
@@ -376,7 +384,7 @@ def paraf(b, url, c):
         raise Unread("kazanç kuralı okunamadı")
 
     extra = None
-    m = re.search(rf"mobil/QR[^.]*?ekstra {NUM} TL,?\s*toplam(?:da)?\s*{NUM}", text, re.I)
+    m = re.search(rf"mobil/QR(?:[^.]|\.(?=\d))*?ekstra {NUM} TL,?\s*toplam(?:da)?\s*{NUM}", text, re.I)
     plain = re.split(r"[Üü]stelik mobil/QR", lead)[0]
     if m:
         extra = {"payment_method": "mobile_contactless_or_qr", "amount": num(m[1]), "max_total": None}
@@ -386,8 +394,8 @@ def paraf(b, url, c):
     cumulative = bool(re.search(r"toplamda yap|toplamda harca", plain))
     if re.search(r"taksitli alışverişe", plain) and "tek çekim" not in plain:
         notes.append("Yalnızca taksitli ödemede geçerli.")
-    third = 3 if "üçüncü" in plain else 1
-    return [record(url, c, kind, tiers, total=num(total[1]) if total else None, extra=extra, cumulative=cumulative, purchases=third, notes=notes, **where, **common)]
+    nth = re.search(rf"({'|'.join(ORDINAL)}) (?:\w+ ){{0,3}}(?:harcama|alışveriş)", plain)
+    return [record(url, c, kind, tiers, total=num(total[1]) if total else None, extra=extra, cumulative=cumulative, purchases=ORDINAL[nth[1]] if nth else 1, notes=notes, **where, **common)]
 
 
 # --- Kuveyt Türk ------------------------------------------------------------------------------------------------------
@@ -405,9 +413,10 @@ def kt_cards(text):
 
 def kt_steps(text):
     """'A TL'ye kadar 6, A TL ile B TL arasında 9, B TL ve üzerinde 12 taksit' yazımı; yoksa boş döner."""
-    m = re.search(rf"{NUM} TL'ye kadar vade farksız \d+ taksit[^!]*", text)
+    upto = rf"{NUM} TL'ye kadar (?:olan \w+ )?vade"
+    m = re.search(rf"{upto} farksız \d+ taksit[^!]*", text)
     s = m[0] if m else ""
-    marks = [(m.start(), 0) for m in re.finditer(rf"{NUM} TL'ye kadar vade", s)] + [(m.end(), num(m[1])) for m in RANGE.finditer(s)]
+    marks = [(m.end(), 0) for m in re.finditer(upto, s)] + [(m.end(), num(m[1])) for m in RANGE.finditer(s)]
     marks += [(m.end(), num(m[1] or m[2])) for m in FROM.finditer(s)]
     tiers = [{"min_amount": lo, "max_amount": None, "installments": int(n[1])} for at, lo in sorted(marks) for n in [COUNT.search(s, at, at + 60)] if n]
     return tiers if len(tiers) == len(marks) else []
@@ -531,6 +540,14 @@ def noted(rule, *notes, issue=None):
     return build
 
 
+def petlebi(b, url, c):
+    """Tutar, alt limit ve kod her dönem değişiyor; üçü de koşul cümlesinden okunur."""
+    m = re.search(rf"(\w+) kodu ile yapılacak {NUM} TL ve üzeri alışverişlerde sepette {NUM} TL indirim", content(c))
+    if not m:
+        raise Unread("kupon kuralı okunamadı")
+    return [record(url, c, "discount", [tier(num(m[2]), num(m[3]))], merchants=[b.merchant("petlebi", None)], cards=["deniz-bireysel"], channels=WEB, code=m[1])]
+
+
 GOLD, PLATINUM, SILVER = "allianz-365-gold", "allianz-365-platinum", "allianz-365-silver"
 AZ = dict(CODE, members=A365)
 MASTERPASS = dict(cards=PARAF_BASE, networks=["mastercard"], channels=WEB, code="Masterpass uygulamasından alınır")
@@ -569,7 +586,6 @@ SPECIAL = {"paraf": {
     "ikeada-taksit": noted(paraf, "6 taksit için IKEA Aile Kart gerekir."),
 }, "kuveytturk": {
     "akaryakitta-900": make("discount", [tier(2000, 300)], categories=["akaryakit"], cards=["kt-saglam-nakit"], total=900, purchases=3, channels=STORE_ONLY, join="Kuveyt Türk Mobil"),
-    "monsterdan-2000": make("installment", [tier(0, installments=6), tier(90000, installments=9), tier(120000, installments=12)], "monster-notebook", cards=KT_ALL),
     "kuveyt-turklulere-windy": make("discount", [tier(0, "30%")], "windy-car", cards=KT_ALL, code="KT2026", channels=WEB, issues=["Banka sayfasında hem %30 hem %35 yazıyor; düşük olan alındı."]),
     "rentgo-ile-40": make("discount", [tier(0, "40%")], "rentgo", cards=["kt-saglam", "kt-saglam-kampus", "kt-saglam-genc", "kt-ozel"], notes=["Banka sayfasındaki bağlantıdan kiralanır."]),
     "saglam-kart-tatilde": make("installment", [tier(0, installments=9)], "halalbooking", cards=["kt-saglam"], channels=WEB, notes=["Yurt dışı tatilde taksit yapılamaz, KKTC'de en fazla 3 taksit."]),
@@ -584,7 +600,7 @@ SPECIAL = {"paraf": {
     "ofixten": make("discount", [tier(2500, 500)], "ofix", cards=["deniz-isletme"], uses=1, code="Mastercard'ın Ofix sayfasından alınır", notes=["Seçili kategorilerde geçerli."]),
     "totalenergies-istasyonlarinda": make("discount", [tier(0, "4%")], "totalenergies", cards=["deniz-isletme"], channels=STORE_ONLY, code="MasterKOBİ üzerinden alınır", notes=["Yakıtmatik kaydı gerekir."]),
     "enterprise-arac": make("discount", [tier(0, "35%")], "enterprise", cards=["deniz-afili"], channels=WEB, notes=["En fazla 27 günlük kiralamada geçerli."]),
-    "sevimli-dostlarimiz": make("discount", [tier(2000, 200)], "petlebi", cards=["deniz-bireysel"], channels=WEB, code="denizbank200"),
+    "sevimli-dostlarimiz": petlebi,
     "hop-ile": perk("Hop: ilk 2 sürüşte toplam 20 dakika indirim", "hop", members=["mobildeniz"], join="MobilDeniz", code="MobilDeniz'den alınır"),
 }, "allianz": {
     "migros-ve-macrocenter": both(*(make("discount", [tier(0, a)], "migros", "macrocenter", "tazedirekt", key=m, members=[m], uses=1, notes=["Hediye kodu. Sanal markette tutarın en fazla %80'ini karşılar; tekel ve altın hariç."],
@@ -639,6 +655,8 @@ def problems(r, text):
         out += [f"{n} kaynak metinde yok" for n in numbers if not seen(n, text)]
         text = None
     values = [t.get("amount") or t.get("installments") or t.get("percent") or 0 for t in b["tiers"]]
+    if b["kind"] != "perk" and len(set(values)) < len(values):
+        out.append("iki kademenin kazancı aynı")
     if values != sorted(values):
         out.append("kademe büyüdükçe kazanç azalıyor")
     sms = r["participation"]["sms"]
