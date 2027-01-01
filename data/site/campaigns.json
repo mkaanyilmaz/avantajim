@@ -18559,7 +18559,7 @@
   },
   {
    "id": "784e3d",
-   "title": "KİP: 5 taksit",
+   "title": "Kip: 5 taksit",
    "bank": "Garanti BBVA",
    "benefit": {
     "kind": "installment",
@@ -22705,7 +22705,7 @@
   },
   {
    "id": "84286d",
-   "title": "KİP: 650 TL mağaza bonusu",
+   "title": "Kip: 650 TL mağaza bonusu",
    "bank": "Garanti BBVA",
    "benefit": {
     "kind": "store_bonus",
@@ -26567,69 +26567,6 @@
    "added_on": "2027-01-01"
   },
   {
-   "id": "5cc238",
-   "title": "Hastane, eczane: 4 taksit",
-   "bank": "TEB",
-   "benefit": {
-    "kind": "installment",
-    "tiers": [
-     {
-      "min_amount": 1000,
-      "max_amount": null,
-      "installments": 4
-     }
-    ],
-    "max_total": null,
-    "max_uses": null,
-    "period": "campaign",
-    "first_purchase_excluded": false,
-    "purchases_required": 1,
-    "cumulative": false,
-    "max_cart_amount": null,
-    "extra": null
-   },
-   "scope": {
-    "merchants": [],
-    "categories": [
-     "saglik"
-    ],
-    "all_merchants": false,
-    "channels": [
-     "store",
-     "online"
-    ]
-   },
-   "eligibility": {
-    "any_card": [
-     "teb-emekli"
-    ],
-    "networks": [],
-    "any_membership": []
-   },
-   "payment_method": null,
-   "participation": {
-    "required": false,
-    "channel": null,
-    "sms": null,
-    "code": null,
-    "paid_for": null
-   },
-   "starts_on": "2026-12-01",
-   "ends_on": "2027-02-28",
-   "sources": [
-    {
-     "id": "emekli-kart-saglik",
-     "url": "https://www.teb.com.tr/sizin-icin/emekli-kart-saglik",
-     "seen_at": "2027-01-01"
-    }
-   ],
-   "notes": [],
-   "review": {
-    "status": "ready",
-    "issues": []
-   }
-  },
-  {
    "id": "414a94",
    "title": "Market: %10 indirim",
    "bank": "TEB",
@@ -26683,6 +26620,69 @@
     {
      "id": "emekli-market",
      "url": "https://www.teb.com.tr/sizin-icin/emekli-market",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "5cc238",
+   "title": "Hastane, eczane: 4 taksit",
+   "bank": "TEB",
+   "benefit": {
+    "kind": "installment",
+    "tiers": [
+     {
+      "min_amount": 1000,
+      "max_amount": null,
+      "installments": 4
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [],
+    "categories": [
+     "saglik"
+    ],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "teb-emekli"
+    ],
+    "networks": [],
+    "any_membership": []
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-12-01",
+   "ends_on": "2027-02-28",
+   "sources": [
+    {
+     "id": "emekli-kart-saglik",
+     "url": "https://www.teb.com.tr/sizin-icin/emekli-kart-saglik",
      "seen_at": "2027-01-01"
     }
    ],
@@ -30059,73 +30059,6 @@
    }
   },
   {
-   "id": "328154",
-   "title": "Trendyol Plus üyeliği: ücreti iade",
-   "bank": "Enpara",
-   "benefit": {
-    "kind": "perk",
-    "tiers": [
-     {
-      "min_amount": 0,
-      "max_amount": null
-     }
-    ],
-    "max_total": null,
-    "max_uses": null,
-    "period": "month",
-    "first_purchase_excluded": false,
-    "purchases_required": 1,
-    "cumulative": false,
-    "max_cart_amount": null,
-    "extra": null
-   },
-   "scope": {
-    "merchants": [
-     "trendyol"
-    ],
-    "categories": [],
-    "all_merchants": false,
-    "channels": [
-     "online"
-    ]
-   },
-   "eligibility": {
-    "any_card": [
-     "enpara-kredi"
-    ],
-    "networks": [],
-    "any_membership": [
-     "ayin-enparalisi"
-    ]
-   },
-   "payment_method": null,
-   "participation": {
-    "required": false,
-    "channel": null,
-    "sms": null,
-    "code": null,
-    "paid_for": null
-   },
-   "starts_on": "2026-10-01",
-   "ends_on": "2027-01-31",
-   "sources": [
-    {
-     "id": "trendyol-plus-uyelik-ucretiniz-bizden",
-     "url": "https://www.enpara.com/kampanyalar/trendyol-plus-uyelik-ucretiniz-bizden",
-     "seen_at": "2027-01-01"
-    }
-   ],
-   "notes": [
-    "Yalnızca üyelik ücretini alışverişten ayrı ödersen.",
-    "Yalnızca harcadığın ayın sonunda Ayın Enparalısı isen.",
-    "İade bir sonraki ayın 7. gününde hesabına yatar."
-   ],
-   "review": {
-    "status": "ready",
-    "issues": []
-   }
-  },
-  {
    "id": "415a05",
    "title": "Spotify, YouTube Öğrenci paketi: ücreti ve 500 TL iade",
    "bank": "Enpara",
@@ -30185,6 +30118,73 @@
    "notes": [
     "Yalnızca 2003 ve sonrası doğumlu, bankada öğrenci görünen müşterilere.",
     "Yalnızca o ay kartla en az 7.500 TL harcarsan.",
+    "İade bir sonraki ayın 7. gününde hesabına yatar."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   }
+  },
+  {
+   "id": "328154",
+   "title": "Trendyol Plus üyeliği: ücreti iade",
+   "bank": "Enpara",
+   "benefit": {
+    "kind": "perk",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "month",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "trendyol"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [
+     "enpara-kredi"
+    ],
+    "networks": [],
+    "any_membership": [
+     "ayin-enparalisi"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2026-10-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "trendyol-plus-uyelik-ucretiniz-bizden",
+     "url": "https://www.enpara.com/kampanyalar/trendyol-plus-uyelik-ucretiniz-bizden",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Yalnızca üyelik ücretini alışverişten ayrı ödersen.",
+    "Yalnızca harcadığın ayın sonunda Ayın Enparalısı isen.",
     "İade bir sonraki ayın 7. gününde hesabına yatar."
    ],
    "review": {
@@ -36382,7 +36382,7 @@
   },
   {
    "id": "f40bd8",
-   "title": "Troy Apple: 3 taksit",
+   "title": "Troy Apple mağazaları ve troyestore: 3 taksit",
    "bank": "Ziraat Bankası",
    "benefit": {
     "kind": "installment",
@@ -36981,7 +36981,7 @@
   },
   {
    "id": "5e523d",
-   "title": "KİP: 4 taksit",
+   "title": "Kip: 4 taksit",
    "bank": "Ziraat Bankası",
    "benefit": {
     "kind": "installment",
@@ -41198,91 +41198,6 @@
    }
   },
   {
-   "id": "6a043c",
-   "title": "Boyner: 2.000 TL'ye varan indirim",
-   "bank": "Hopi",
-   "benefit": {
-    "kind": "discount",
-    "tiers": [
-     {
-      "min_amount": 5000,
-      "max_amount": null,
-      "amount": 500
-     },
-     {
-      "min_amount": 7500,
-      "max_amount": null,
-      "amount": 750
-     },
-     {
-      "min_amount": 10000,
-      "max_amount": null,
-      "amount": 1000
-     },
-     {
-      "min_amount": 15000,
-      "max_amount": null,
-      "amount": 1500
-     },
-     {
-      "min_amount": 20000,
-      "max_amount": null,
-      "amount": 2000
-     }
-    ],
-    "max_total": null,
-    "max_uses": null,
-    "period": "campaign",
-    "first_purchase_excluded": false,
-    "purchases_required": 1,
-    "cumulative": false,
-    "max_cart_amount": null,
-    "extra": null
-   },
-   "scope": {
-    "merchants": [
-     "boyner"
-    ],
-    "categories": [],
-    "all_merchants": false,
-    "channels": [
-     "store"
-    ]
-   },
-   "eligibility": {
-    "any_card": [],
-    "networks": [],
-    "any_membership": [
-     "hopi"
-    ]
-   },
-   "payment_method": null,
-   "participation": {
-    "required": false,
-    "channel": null,
-    "sms": null,
-    "code": null,
-    "paid_for": null
-   },
-   "starts_on": null,
-   "ends_on": "2027-01-01",
-   "sources": [
-    {
-     "id": "1696111",
-     "url": "https://www.hopi.com.tr/kampanya/20-000-tl-ve-uzerine-2-000-tl-daha-az-ode/1696111",
-     "seen_at": "2027-01-01"
-    }
-   ],
-   "notes": [
-    "Yalnızca ödemede Hopi QR kodunu okutursan.",
-    "Hopi hesabında Hediye Paracık olmalı; indirim onunla açılır."
-   ],
-   "review": {
-    "status": "ready",
-    "issues": []
-   }
-  },
-  {
    "id": "b600ff",
    "title": "Petihtiyaç: %10 Paracık",
    "bank": "Hopi",
@@ -41539,72 +41454,6 @@
    ],
    "notes": [
     "Yalnızca ödemede Hopi QR kodunu okutursan.",
-    "Hopi hesabında Hediye Paracık olmalı; indirim onunla açılır."
-   ],
-   "review": {
-    "status": "ready",
-    "issues": []
-   }
-  },
-  {
-   "id": "6173de",
-   "title": "Boyner: 600 TL indirim",
-   "bank": "Hopi",
-   "benefit": {
-    "kind": "discount",
-    "tiers": [
-     {
-      "min_amount": 6000,
-      "max_amount": null,
-      "amount": 600
-     }
-    ],
-    "max_total": null,
-    "max_uses": 2,
-    "period": "campaign",
-    "first_purchase_excluded": false,
-    "purchases_required": 1,
-    "cumulative": false,
-    "max_cart_amount": null,
-    "extra": null
-   },
-   "scope": {
-    "merchants": [
-     "boyner"
-    ],
-    "categories": [],
-    "all_merchants": false,
-    "channels": [
-     "online"
-    ]
-   },
-   "eligibility": {
-    "any_card": [],
-    "networks": [],
-    "any_membership": [
-     "hopi"
-    ]
-   },
-   "payment_method": null,
-   "participation": {
-    "required": false,
-    "channel": null,
-    "sms": null,
-    "code": null,
-    "paid_for": null
-   },
-   "starts_on": null,
-   "ends_on": "2027-01-01",
-   "sources": [
-    {
-     "id": "1694059",
-     "url": "https://www.hopi.com.tr/kampanya/6-000-tl-ve-uzerine-600-tl-daha-az-ode/1694059",
-     "seen_at": "2027-01-01"
-    }
-   ],
-   "notes": [
-    "Yalnızca ödemede Hopi QR kodunu okutursan.",
-    "Yalnızca seçili ürün ve mağazalarda.",
     "Hopi hesabında Hediye Paracık olmalı; indirim onunla açılır."
    ],
    "review": {
@@ -43189,92 +43038,6 @@
    ],
    "notes": [
     "Yalnızca ödemede Hopi QR kodunu okutursan."
-   ],
-   "review": {
-    "status": "ready",
-    "issues": []
-   }
-  },
-  {
-   "id": "2bb4ad",
-   "title": "Boyner: 2.000 TL'ye varan indirim",
-   "bank": "Hopi",
-   "benefit": {
-    "kind": "discount",
-    "tiers": [
-     {
-      "min_amount": 5000,
-      "max_amount": null,
-      "amount": 500
-     },
-     {
-      "min_amount": 7500,
-      "max_amount": null,
-      "amount": 750
-     },
-     {
-      "min_amount": 10000,
-      "max_amount": null,
-      "amount": 1000
-     },
-     {
-      "min_amount": 15000,
-      "max_amount": null,
-      "amount": 1500
-     },
-     {
-      "min_amount": 20000,
-      "max_amount": null,
-      "amount": 2000
-     }
-    ],
-    "max_total": null,
-    "max_uses": 2,
-    "period": "campaign",
-    "first_purchase_excluded": false,
-    "purchases_required": 1,
-    "cumulative": false,
-    "max_cart_amount": null,
-    "extra": null
-   },
-   "scope": {
-    "merchants": [
-     "boyner"
-    ],
-    "categories": [],
-    "all_merchants": false,
-    "channels": [
-     "online"
-    ]
-   },
-   "eligibility": {
-    "any_card": [],
-    "networks": [],
-    "any_membership": [
-     "hopi"
-    ]
-   },
-   "payment_method": null,
-   "participation": {
-    "required": false,
-    "channel": null,
-    "sms": null,
-    "code": null,
-    "paid_for": null
-   },
-   "starts_on": null,
-   "ends_on": "2027-01-01",
-   "sources": [
-    {
-     "id": "1696098",
-     "url": "https://www.hopi.com.tr/kampanya/20-000-tl-ve-uzerine-2-000-tl-daha-az-ode/1696098",
-     "seen_at": "2027-01-01"
-    }
-   ],
-   "notes": [
-    "Yalnızca ödemede Hopi QR kodunu okutursan.",
-    "Yalnızca seçili ürün ve mağazalarda.",
-    "Hopi hesabında Hediye Paracık olmalı; indirim onunla açılır."
    ],
    "review": {
     "status": "ready",
@@ -47798,7 +47561,7 @@
   },
   {
    "id": "719c1d",
-   "title": "KİP: %2,5 Paracık",
+   "title": "Kip: %2,5 Paracık",
    "bank": "Hopi",
    "benefit": {
     "kind": "points",
@@ -54310,6 +54073,810 @@
    }
   },
   {
+   "id": "311785",
+   "title": "Aryıldız: 750 TL'ye varan indirim",
+   "bank": "Hopi",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 5000,
+      "max_amount": null,
+      "amount": 250
+     },
+     {
+      "min_amount": 10000,
+      "max_amount": null,
+      "amount": 500
+     },
+     {
+      "min_amount": 15000,
+      "max_amount": null,
+      "amount": 750
+     }
+    ],
+    "max_total": 750,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "aryildiz"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "hopi"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "1694133",
+     "url": "https://www.hopi.com.tr/kampanya/15-000-tl-ve-uzerine-750-tl-daha-az-ode/1694133",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Yalnızca ödemede Hopi QR kodunu okutursan.",
+    "Hopi hesabında Hediye Paracık olmalı; indirim onunla açılır."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "dbcc48",
+   "title": "Enterprise: %35 indirim",
+   "bank": "Hopi",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 35
+     }
+    ],
+    "max_total": null,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "enterprise"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "hopi"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2027-02-28",
+   "sources": [
+    {
+     "id": "1696168",
+     "url": "https://www.hopi.com.tr/kampanya/yolculuklarinda-35-daha-az-ode-5-paracik-kazan/1696168",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Yalnızca ödemede Hopi QR kodunu okutursan."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "131848",
+   "title": "Jolly: 1.500 TL Paracık",
+   "bank": "Hopi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 35000,
+      "max_amount": null,
+      "amount": 1500
+     }
+    ],
+    "max_total": null,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "jolly"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "hopi"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "1692073",
+     "url": "https://www.hopi.com.tr/kampanya/cruise-rezervasyonlarinda-1-500-paracik-kazan/1692073",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Yalnızca ödemede Hopi QR kodunu okutursan."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "c45fba",
+   "title": "Evidea: 600 TL'ye varan indirim",
+   "bank": "Hopi",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 3000,
+      "max_amount": null,
+      "amount": 300
+     },
+     {
+      "min_amount": 6000,
+      "max_amount": null,
+      "amount": 600
+     }
+    ],
+    "max_total": 600,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "evidea"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "hopi"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2027-03-31",
+   "sources": [
+    {
+     "id": "1694123",
+     "url": "https://www.hopi.com.tr/kampanya/6-000-tl-ve-uzerine-600-tl-daha-az-ode/1694123",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Yalnızca ödemede Hopi QR kodunu okutursan.",
+    "Hopi hesabında Hediye Paracık olmalı; indirim onunla açılır."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "0ebc95",
+   "title": "Jolly erken rezervasyon: 2.500 TL Paracık",
+   "bank": "Hopi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 50000,
+      "max_amount": null,
+      "amount": 2500
+     }
+    ],
+    "max_total": null,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "jolly"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "hopi"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "1692075",
+     "url": "https://www.hopi.com.tr/kampanya/erken-rezervasyonlarinda-2-500-paracik-kazan/1692075",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Yalnızca ödemede Hopi QR kodunu okutursan."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "8d5f08",
+   "title": "Jolly kayak otelleri: 2.750 TL Paracık",
+   "bank": "Hopi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 60000,
+      "max_amount": null,
+      "amount": 2750
+     }
+    ],
+    "max_total": null,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "jolly"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store",
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "hopi"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "1692076",
+     "url": "https://www.hopi.com.tr/kampanya/yurt-ici-rezervasyonlarinda-2-750-paracik-kazan/1692076",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Yalnızca ödemede Hopi QR kodunu okutursan."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "fe5962",
+   "title": "Evidea: 600 TL indirim",
+   "bank": "Hopi",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 6000,
+      "max_amount": null,
+      "amount": 600
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "evidea"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "hopi"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2027-03-31",
+   "sources": [
+    {
+     "id": "1694124",
+     "url": "https://www.hopi.com.tr/kampanya/6-000-tl-alisveriste-600-tl-daha-az-ode/1694124",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Yalnızca ödemede Hopi QR kodunu okutursan."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "cd8b37",
+   "title": "Nezih: %10 indirim",
+   "bank": "Hopi",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 2500,
+      "max_amount": null,
+      "percent": 10
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "nezih"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "store"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "hopi"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "1696192",
+     "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-10-daha-az-ode/1696192",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Yalnızca ödemede Hopi QR kodunu okutursan."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "e160d4",
+   "title": "Karcher: %20 indirim",
+   "bank": "Hopi",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 20
+     }
+    ],
+    "max_total": null,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "karcher"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "hopi"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": true,
+    "channel": null,
+    "sms": null,
+    "code": "Hopi uygulamasından alınır",
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "1696196",
+     "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-20-daha-az-ode/1696196",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "5d4655",
+   "title": "Nezih: %5 Paracık",
+   "bank": "Hopi",
+   "benefit": {
+    "kind": "points",
+    "tiers": [
+     {
+      "min_amount": 0,
+      "max_amount": null,
+      "percent": 5
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "nezih"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "hopi"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "1696197",
+     "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-5-paracik-kazan/1696197",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Yalnızca ödemede Hopi QR kodunu okutursan."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "0c56f7",
+   "title": "Evidea: 300 TL indirim",
+   "bank": "Hopi",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 3000,
+      "max_amount": null,
+      "amount": 300
+     }
+    ],
+    "max_total": null,
+    "max_uses": null,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "evidea"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "hopi"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2027-03-31",
+   "sources": [
+    {
+     "id": "1696185",
+     "url": "https://www.hopi.com.tr/kampanya/3-000-tl-alisveriste-300-tl-daha-az-ode/1696185",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Yalnızca ödemede Hopi QR kodunu okutursan."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
+   "id": "dc41c8",
+   "title": "Kristal Kutu: 1.000 TL'ye varan indirim",
+   "bank": "Hopi",
+   "benefit": {
+    "kind": "discount",
+    "tiers": [
+     {
+      "min_amount": 5000,
+      "max_amount": null,
+      "amount": 400
+     },
+     {
+      "min_amount": 10000,
+      "max_amount": null,
+      "amount": 1000
+     }
+    ],
+    "max_total": 1000,
+    "max_uses": 1,
+    "period": "campaign",
+    "first_purchase_excluded": false,
+    "purchases_required": 1,
+    "cumulative": false,
+    "max_cart_amount": null,
+    "extra": null
+   },
+   "scope": {
+    "merchants": [
+     "kristal-kutu"
+    ],
+    "categories": [],
+    "all_merchants": false,
+    "channels": [
+     "online"
+    ]
+   },
+   "eligibility": {
+    "any_card": [],
+    "networks": [],
+    "any_membership": [
+     "hopi"
+    ]
+   },
+   "payment_method": null,
+   "participation": {
+    "required": false,
+    "channel": null,
+    "sms": null,
+    "code": null,
+    "paid_for": null
+   },
+   "starts_on": null,
+   "ends_on": "2027-01-31",
+   "sources": [
+    {
+     "id": "1692062",
+     "url": "https://www.hopi.com.tr/kampanya/10-000-tl-ve-uzerine-1-000-tl-daha-az-ode/1692062",
+     "seen_at": "2027-01-01"
+    }
+   ],
+   "notes": [
+    "Yalnızca ödemede Hopi QR kodunu okutursan.",
+    "Hopi hesabında Hediye Paracık olmalı; indirim onunla açılır."
+   ],
+   "review": {
+    "status": "ready",
+    "issues": []
+   },
+   "added_on": "2027-01-01"
+  },
+  {
    "id": "9f4698",
    "title": "Arçelik: 3.000 TL'ye varan ChipPuan",
    "bank": "Chippin",
@@ -55823,6 +56390,14 @@
   {
    "title": "Enterprıse'da Hyundaı Tucson Otomatik 2.490 TL'den kiralama!",
    "url": "https://www.bonus.com.tr/kampanyalar/enterprise-hyundai-bayon-kampanyalari"
+  },
+  {
+   "title": "50.000 TL ve üzeri seçili Kıbrıs otel rezervasyonlarında 2.000 Paracık kazan",
+   "url": "https://www.hopi.com.tr/kampanya/kibris-otel-rezervasyonlarinda-2-000-paracik-kazan/1692074"
+  },
+  {
+   "title": "Flormar mağazalarında Hopi müşterilerine özel All I Want Kıvrım & Hacim Veren Maskara 399 TL!",
+   "url": "https://www.hopi.com.tr/kampanya/all-i-want-kivrim-hacim-veren-maskara-399-tl/1696150"
   }
  ]
 }

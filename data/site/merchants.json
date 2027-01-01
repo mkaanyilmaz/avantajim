@@ -110,6 +110,11 @@
   "category": "saat-taki"
  },
  {
+  "id": "aryildiz",
+  "name": "Aryıldız",
+  "category": "diger"
+ },
+ {
   "id": "assos-pirlanta",
   "name": "Assos Pırlanta",
   "category": "saat-taki"
@@ -920,6 +925,11 @@
   "category": "giyim"
  },
  {
+  "id": "jolly",
+  "name": "Jolly",
+  "category": "diger"
+ },
+ {
   "id": "jolly-tur",
   "name": "Jolly",
   "category": "seyahat"
@@ -953,6 +963,11 @@
   "id": "karargah-urla",
   "name": "Karargah Urla",
   "category": "restoran"
+ },
+ {
+  "id": "karcher",
+  "name": "Karcher",
+  "category": "diger"
  },
  {
   "id": "kavurmaci-efe-kemal",
@@ -991,7 +1006,7 @@
  },
  {
   "id": "kip",
-  "name": "KİP",
+  "name": "Kip",
   "category": "giyim"
  },
  {
@@ -1033,6 +1048,11 @@
   "id": "korayspor",
   "name": "Korayspor",
   "category": "spor"
+ },
+ {
+  "id": "kristal-kutu",
+  "name": "Kristal Kutu",
+  "category": "diger"
  },
  {
   "id": "kuba-motor",
@@ -1647,7 +1667,7 @@
  {
   "id": "schafer",
   "name": "Schafer",
-  "category": "ev"
+  "category": "beyaz-esya"
  },
  {
   "id": "setur",
@@ -1886,7 +1906,7 @@
  },
  {
   "id": "troy-apple",
-  "name": "Troy Apple",
+  "name": "Troy Apple mağazaları ve troyestore",
   "category": "elektronik"
  },
  {
