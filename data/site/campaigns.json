@@ -1,18 +1,18 @@
 {
- "as_of": "2027-01-01",
+ "as_of": "2027-01-02",
  "updated": {
   "paraf": "2027-01-01",
   "kuveytturk": "2027-01-01",
   "denizbank": "2027-01-01",
   "allianz": "2027-01-01",
-  "garanti": "2027-01-01",
-  "akbank": "2027-01-01",
+  "garanti": "2027-01-02",
+  "akbank": "2027-01-02",
   "axess": "2027-01-01",
-  "teb": "2027-01-01",
-  "world": "2027-01-01",
+  "teb": "2027-01-02",
+  "world": "2027-01-02",
   "enpara": "2027-01-01",
   "getirfinans": "2027-01-01",
-  "maximum": "2027-01-01",
+  "maximum": "2027-01-02",
   "bankkart": "2027-01-01",
   "qnb": "2027-01-01",
   "paycell": "2027-01-01",
@@ -6554,76 +6554,6 @@
     "status": "ready",
     "issues": []
    }
-  },
-  {
-   "id": "a3143d",
-   "title": "Restoran: 400 TL'ye varan ParafPara",
-   "bank": "Halkbank",
-   "benefit": {
-    "kind": "points",
-    "tiers": [
-     {
-      "min_amount": 1000,
-      "max_amount": null,
-      "amount": 200
-     }
-    ],
-    "max_total": 400,
-    "max_uses": null,
-    "period": "campaign",
-    "first_purchase_excluded": false,
-    "purchases_required": 1,
-    "cumulative": false,
-    "max_cart_amount": null,
-    "extra": null
-   },
-   "scope": {
-    "merchants": [],
-    "categories": [
-     "restoran"
-    ],
-    "all_merchants": false,
-    "channels": [
-     "store",
-     "online"
-    ]
-   },
-   "eligibility": {
-    "any_card": [
-     "paraf",
-     "paraf-premium",
-     "paraf-platinum",
-     "parafly",
-     "paraf-kadin",
-     "paraf-degerlimiz",
-     "paraf-dogal"
-    ],
-    "networks": [],
-    "any_membership": []
-   },
-   "payment_method": null,
-   "participation": {
-    "required": true,
-    "channel": "Paraf Mobil",
-    "sms": null,
-    "code": null,
-    "paid_for": null
-   },
-   "starts_on": "2026-12-31",
-   "ends_on": "2027-01-01",
-   "sources": [
-    {
-     "id": "yeni-yil-restoran-harcamalariniza-400tlye-varan-parafpara",
-     "url": "https://www.paraf.com.tr/tr/kampanyalar/kafe-ve-restoran/yeni-yil-restoran-harcamalariniza-400tlye-varan-parafpara.html",
-     "seen_at": "2027-01-01"
-    }
-   ],
-   "notes": [],
-   "review": {
-    "status": "ready",
-    "issues": []
-   },
-   "added_on": "2026-12-31"
   },
   {
    "id": "918dd1",
@@ -15946,7 +15876,7 @@
     {
      "id": "bonus-genc-indirim-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-indirim-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -16016,7 +15946,7 @@
     {
      "id": "turkcell-pasaj-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/turkcell-pasaj-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -16096,7 +16026,7 @@
     {
      "id": "amazon-eticaret-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/amazon-eticaret-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -16172,7 +16102,7 @@
     {
      "id": "hepsiburada-eticaret-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/hepsiburada-eticaret-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -16239,7 +16169,7 @@
     {
      "id": "beymen-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/beymen-giyim-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -16307,7 +16237,7 @@
     {
      "id": "pierrecardin-taksit-giyim-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/pierrecardin-taksit-giyim-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -16375,7 +16305,7 @@
     {
      "id": "uspoloassn-taksit-giyim-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/uspoloassn-taksit-giyim-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -16443,7 +16373,7 @@
     {
      "id": "cacharel-taksit-giyim-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/cacharel-taksit-giyim-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -16516,7 +16446,7 @@
     {
      "id": "lazzoni-mobilya-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/lazzoni-mobilya-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -16589,7 +16519,7 @@
     {
      "id": "sixt-arac-kiralama-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/sixt-arac-kiralama-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -16666,7 +16596,7 @@
     {
      "id": "trendyol-eticaret-taksit-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/trendyol-eticaret-taksit-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -16736,7 +16666,7 @@
     {
      "id": "ozdilek-magazalarinda-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/ozdilek-magazalarinda-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -16808,7 +16738,7 @@
     {
      "id": "n11-eticaret-taksit-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/n11-eticaret-taksit-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -16879,7 +16809,7 @@
     {
      "id": "demirdokum-isitma-sogutma-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/demirdokum-isitma-sogutma-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -16948,7 +16878,7 @@
     {
      "id": "vaillant-isitma-sogutma-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/vaillant-isitma-sogutma-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -17020,7 +16950,7 @@
     {
      "id": "evidea-taksit-firsati-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/evidea-taksit-firsati-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -17089,7 +17019,7 @@
     {
      "id": "migros-elektronik-taksit-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/migros-elektronik-taksit-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -17160,7 +17090,7 @@
     {
      "id": "europcar-com-indirim-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/europcar-com-indirim-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -17228,7 +17158,7 @@
     {
      "id": "carrefoursa-market-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/carrefoursa-market-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -17298,7 +17228,7 @@
     {
      "id": "a101-market-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/a101-market-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -17369,7 +17299,7 @@
     {
      "id": "jumbo-ev-tekstili-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/jumbo-ev-tekstili-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -17436,7 +17366,7 @@
     {
      "id": "ted-baker-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/ted-baker-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -17504,7 +17434,7 @@
     {
      "id": "communite-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/communite-giyim-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -17573,7 +17503,7 @@
     {
      "id": "daikin-isitma-sogutma-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/daikin-isitma-sogutma-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -17648,7 +17578,7 @@
     {
      "id": "pazarama-eticaret-taksit-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/pazarama-eticaret-taksit-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -17718,7 +17648,7 @@
     {
      "id": "qcar-mobilite-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/qcar-mobilite-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -17789,7 +17719,7 @@
     {
      "id": "alarko-carrier-taksit-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/alarko-carrier-taksit-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -17858,7 +17788,7 @@
     {
      "id": "burberry-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/burberry-giyim-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -17927,7 +17857,7 @@
     {
      "id": "converse-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/converse-giyim-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -17996,7 +17926,7 @@
     {
      "id": "fashfed-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/fashfed-giyim-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -18065,7 +17995,7 @@
     {
      "id": "gant-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/gant-giyim-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -18134,7 +18064,7 @@
     {
      "id": "heartbeat-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/heartbeat-giyim-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -18203,7 +18133,7 @@
     {
      "id": "house-of-superstep-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/house-of-superstep-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -18272,7 +18202,7 @@
     {
      "id": "intersport-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/intersport-giyim-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -18341,7 +18271,7 @@
     {
      "id": "lacoste-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/lacoste-giyim-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -18410,7 +18340,7 @@
     {
      "id": "nautica-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/nautica-giyim-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -18479,7 +18409,7 @@
     {
      "id": "occasion-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/occasion-giyim-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -18548,7 +18478,7 @@
     {
      "id": "superstep-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/superstep-giyim-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -18616,7 +18546,7 @@
     {
      "id": "kip-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/kip-giyim-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -18684,7 +18614,7 @@
     {
      "id": "ramsey-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/ramsey-giyim-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -18752,7 +18682,7 @@
     {
      "id": "avva-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/avva-giyim-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -18821,7 +18751,7 @@
     {
      "id": "derimod-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/derimod-giyim-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -18892,7 +18822,7 @@
     {
      "id": "divanev-mobilya-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/divanev-mobilya-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -18966,7 +18896,7 @@
     {
      "id": "puffy-mobilya-taksit-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/puffy-mobilya-taksit-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -19040,7 +18970,7 @@
     {
      "id": "enza-home-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/enza-home-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -19114,7 +19044,7 @@
     {
      "id": "yatas-bedding-taksit-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/yatas-bedding-taksit-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -19186,7 +19116,7 @@
     {
      "id": "baymak-isitma-sogutma-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/baymak-isitma-sogutma-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -19254,7 +19184,7 @@
     {
      "id": "puma-giyim-taksit-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/puma-giyim-taksit-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -19323,7 +19253,7 @@
     {
      "id": "barcin-spor-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/barcin-spor-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -19392,7 +19322,7 @@
     {
      "id": "kale-seramik-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/kale-seramik-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -19460,7 +19390,7 @@
     {
      "id": "yargici-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/yargici-giyim-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -19527,7 +19457,7 @@
     {
      "id": "brooks-brothers-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/brooks-brothers-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -19595,7 +19525,7 @@
     {
      "id": "altinyildiz-classics-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/altinyildiz-classics-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -19663,7 +19593,7 @@
     {
      "id": "beymen-business-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/beymen-business-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -19732,7 +19662,7 @@
     {
      "id": "boyner-giyim-taksit-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/boyner-giyim-taksit-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -19800,7 +19730,7 @@
     {
      "id": "lee-wrangler-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/lee-wrangler-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -19868,7 +19798,7 @@
     {
      "id": "teknosa-taksit-elektronik-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/teknosa-taksit-elektronik-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -19937,7 +19867,7 @@
     {
      "id": "bauhaus-yapi-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/bauhaus-yapi-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -20006,7 +19936,7 @@
     {
      "id": "jolly-turizm-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/jolly-turizm-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -20074,7 +20004,7 @@
     {
      "id": "defacto-taksit-giyim-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/defacto-taksit-giyim-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -20155,7 +20085,7 @@
     {
      "id": "ikea-aile-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/ikea-aile-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -20229,7 +20159,7 @@
     {
      "id": "bonus-market-alisveris-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-market-alisveris-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -20308,7 +20238,7 @@
     {
      "id": "bonus-giyim-canta-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-giyim-canta-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -20390,7 +20320,7 @@
     {
      "id": "bonus-eticaret-gp-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-eticaret-gp-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -20477,7 +20407,7 @@
     {
      "id": "bonus-beyaz-esya-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-beyaz-esya-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -20555,7 +20485,7 @@
     {
      "id": "bonus-market-alisveris-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-market-alisveris-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -20648,7 +20578,7 @@
     {
      "id": "bonus-mobilya-alisveris-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-mobilya-alisveris-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -20727,7 +20657,7 @@
     {
      "id": "bonus-otomotiv-lastik-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-otomotiv-lastik-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -20802,7 +20732,7 @@
     {
      "id": "bonus-restoran-bf-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-restoran-bf-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -20868,7 +20798,7 @@
     {
      "id": "bonus-duty-free-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-duty-free-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -20942,7 +20872,7 @@
     {
      "id": "bonus-yurt-disi-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-yurt-disi-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -21008,7 +20938,7 @@
     {
      "id": "bonus-alisveris-bf-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-alisveris-bf-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -21076,7 +21006,7 @@
     {
      "id": "bonus-alisveris-internet-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-alisveris-internet-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -21144,7 +21074,7 @@
     {
      "id": "bonus-platinum-restoran-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-platinum-restoran-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -21207,7 +21137,7 @@
     {
      "id": "bonus-platinum-eticaret-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-platinum-eticaret-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -21277,7 +21207,7 @@
     {
      "id": "bonus-parkorman-eglence-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-parkorman-eglence-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -21344,7 +21274,7 @@
     {
      "id": "bonus-veteriner-petshop-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-veteriner-petshop-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -21411,7 +21341,7 @@
     {
      "id": "bonus-genc-giyim-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-giyim-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -21478,7 +21408,7 @@
     {
      "id": "bonus-genc-steam-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-steam-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -21549,7 +21479,7 @@
     {
      "id": "bonus-genc-market-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-market-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -21618,7 +21548,7 @@
     {
      "id": "bonus-genc-kirtasiye-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-kirtasiye-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -21688,7 +21618,7 @@
     {
      "id": "bonus-genc-restoran-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-restoran-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -21759,7 +21689,7 @@
     {
      "id": "network-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/network-giyim-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -21828,7 +21758,7 @@
     {
      "id": "divarese-giyim-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/divarese-giyim-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -21898,7 +21828,7 @@
     {
      "id": "beymen-club-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/beymen-club-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -21969,7 +21899,7 @@
     {
      "id": "petrol-ofisi-bonus-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/petrol-ofisi-bonus-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -22042,7 +21972,7 @@
     {
      "id": "petrol-ofisi-qr-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/petrol-ofisi-qr-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -22132,7 +22062,7 @@
     {
      "id": "bonus-alisveris-eticaret-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-alisveris-eticaret-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -22199,7 +22129,7 @@
     {
      "id": "bathandbodyworks-kozmetik-bf-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/bathandbodyworks-kozmetik-bf-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -22287,7 +22217,7 @@
     {
      "id": "bonus-yapi-market-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-yapi-market-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -22356,7 +22286,7 @@
     {
      "id": "avva-bf-giyim-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/avva-bf-giyim-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -22424,7 +22354,7 @@
     {
      "id": "avva-gp-giyim-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/avva-gp-giyim-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -22491,7 +22421,7 @@
     {
      "id": "ubereats-trendyolgo-getiryemek-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/ubereats-trendyolgo-getiryemek-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -22557,7 +22487,7 @@
     {
      "id": "shell-recharge-bonus-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/shell-recharge-bonus-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -22625,7 +22555,7 @@
     {
      "id": "pierrecardin-com-tr-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/pierrecardin-com-tr-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -22693,7 +22623,7 @@
     {
      "id": "uspoloassn-gp-giyim-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/uspoloassn-gp-giyim-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -22762,7 +22692,7 @@
     {
      "id": "kip-giyim-bf-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/kip-giyim-bf-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -22831,7 +22761,7 @@
     {
      "id": "ramsey-bf-giyim-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/ramsey-bf-giyim-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -22901,7 +22831,7 @@
     {
      "id": "derimod-giyim-bf-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/derimod-giyim-bf-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -22969,7 +22899,7 @@
     {
      "id": "bonus-carsi-defacto-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-carsi-defacto-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -23039,7 +22969,7 @@
     {
      "id": "defacto-bonus-odeme-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/defacto-bonus-odeme-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -23107,7 +23037,7 @@
     {
      "id": "defacto-com-tr-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/defacto-com-tr-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -23177,7 +23107,7 @@
     {
      "id": "defacto-bf-giyim-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/defacto-bf-giyim-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -23252,7 +23182,7 @@
     {
      "id": "karaca-grup-bonus-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/karaca-grup-bonus-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -23320,7 +23250,7 @@
     {
      "id": "trendyol-go-bonus-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/trendyol-go-bonus-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -23383,7 +23313,7 @@
     {
      "id": "bonus-genc-defacto-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-defacto-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -23451,7 +23381,7 @@
     {
      "id": "bonus-genc-coffy-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-coffy-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -23533,7 +23463,7 @@
     {
      "id": "bonus-is-yeri-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-is-yeri-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -23602,7 +23532,7 @@
     {
      "id": "jolly-tur-bf-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/jolly-tur-bf-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -23669,7 +23599,7 @@
     {
      "id": "bonus-genc-dominos-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-dominos-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -23744,7 +23674,7 @@
     {
      "id": "ted-baker-indirim-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/ted-baker-indirim-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -23809,7 +23739,7 @@
     {
      "id": "bonus-mobil-odeme-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-mobil-odeme-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -23876,7 +23806,7 @@
     {
      "id": "bonus-open-english-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-open-english-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -23947,7 +23877,7 @@
     {
      "id": "bonus-genc-starbucks-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-starbucks-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -24013,7 +23943,7 @@
     {
      "id": "a101-ekstra-market-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/a101-ekstra-market-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -24081,7 +24011,7 @@
     {
      "id": "ovolt-akaryakit-bonus-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/ovolt-akaryakit-bonus-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -24145,7 +24075,7 @@
     {
      "id": "a101-kapida-bonus-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/a101-kapida-bonus-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -24209,7 +24139,7 @@
     {
      "id": "a101-pati-bonus-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/a101-pati-bonus-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -24281,7 +24211,7 @@
     {
      "id": "brooks-brothers-indirim-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/brooks-brothers-indirim-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -24352,7 +24282,7 @@
     {
      "id": "lee-wrangler-dockers-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/lee-wrangler-dockers-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -24426,7 +24356,7 @@
     {
      "id": "jumbo-ev-tekstili-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/jumbo-ev-tekstili-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -24495,7 +24425,7 @@
     {
      "id": "yargici-giyim-bf-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/yargici-giyim-bf-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -24573,7 +24503,7 @@
     {
      "id": "bonus-market-alisveris-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-market-alisveris-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -24644,7 +24574,7 @@
     {
      "id": "puma-giyim-bf-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/puma-giyim-bf-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -24714,7 +24644,7 @@
     {
      "id": "communite-giyim-bonus-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/communite-giyim-bonus-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -24783,7 +24713,7 @@
     {
      "id": "cacharel-bf-bonus-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/cacharel-bf-bonus-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -24852,7 +24782,7 @@
     {
      "id": "pierre-cardin-bf-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/pierre-cardin-bf-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -24923,7 +24853,7 @@
     {
      "id": "uspoloassn-bf-giyim-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/uspoloassn-bf-giyim-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -24991,7 +24921,7 @@
     {
      "id": "uspoloassn-giyim-alisveris-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/uspoloassn-giyim-alisveris-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -25059,7 +24989,7 @@
     {
      "id": "boyner-giyim-gp-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/boyner-giyim-gp-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -25130,7 +25060,7 @@
     {
      "id": "victorias-secret-bf-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/victorias-secret-bf-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -25199,7 +25129,7 @@
     {
      "id": "altinyildiz-classics-bf-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/altinyildiz-classics-bf-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -25267,7 +25197,7 @@
     {
      "id": "altinyildizclassics-com-giyim-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/altinyildizclassics-com-giyim-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -25333,7 +25263,7 @@
     {
      "id": "bonus-carsi-yatasbedding-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-carsi-yatasbedding-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -25410,7 +25340,7 @@
     {
      "id": "karaca-grup-taksit-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/karaca-grup-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -25479,7 +25409,7 @@
     {
      "id": "ted-baker-bonus-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/ted-baker-bonus-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -25548,7 +25478,7 @@
     {
      "id": "brooks-brothers-bf-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/brooks-brothers-bf-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -25620,7 +25550,7 @@
     {
      "id": "boyner-giyim-indirim-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/boyner-giyim-indirim-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -25681,7 +25611,7 @@
     {
      "id": "bonus-genc-odeme-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/bonus-genc-odeme-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -25748,7 +25678,7 @@
     {
      "id": "migros-hemen-gp-kampanya",
      "url": "https://www.bonus.com.tr/kampanyalar/migros-hemen-gp-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -25820,7 +25750,7 @@
     {
      "id": "payfour-market-bonus-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/payfour-market-bonus-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -25888,7 +25818,7 @@
     {
      "id": "carrefoursa-market-odeme-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/carrefoursa-market-odeme-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -25959,7 +25889,7 @@
     {
      "id": "carrefoursa-com-bonus-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/carrefoursa-com-bonus-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -26030,7 +25960,7 @@
     {
      "id": "hepsiburada-eticaret-bonus-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/hepsiburada-eticaret-bonus-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -26102,7 +26032,7 @@
     {
      "id": "altinyildiz-classics-indirim-kampanyalari",
      "url": "https://www.bonus.com.tr/kampanyalar/altinyildiz-classics-indirim-kampanyalari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -26176,7 +26106,7 @@
     {
      "id": "leewranglerdockers-giyim-indirim-kampanyasi",
      "url": "https://www.bonus.com.tr/kampanyalar/leewranglerdockers-giyim-indirim-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -26238,7 +26168,7 @@
     {
      "id": "mobilin-akbanklisi-tod-1-aylik-super-lig-paketi",
      "url": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-tod-1-aylik-super-lig-paketi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -26299,7 +26229,7 @@
     {
      "id": "mobilin-akbanklisi-ile-tod-1-aylik-eglence-paketi",
      "url": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-ile-tod-1-aylik-eglence-paketi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -26362,7 +26292,7 @@
     {
      "id": "mobilin-akbanklisi-ile-getirde-indirim",
      "url": "https://www.akbank.com/kampanyalar/mobilin-akbanklisi-ile-getirde-indirim",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -26424,7 +26354,7 @@
     {
      "id": "english-home-kampanyasi",
      "url": "https://www.akbank.com/kampanyalar/english-home-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -26486,7 +26416,7 @@
     {
      "id": "portakalbahcem-indirimi-akbank-mobilde",
      "url": "https://www.akbank.com/kampanyalar/portakalbahcem-indirimi-akbank-mobilde",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -26620,7 +26550,7 @@
     {
      "id": "emekli-market",
      "url": "https://www.teb.com.tr/sizin-icin/emekli-market",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -26683,7 +26613,7 @@
     {
      "id": "emekli-kart-saglik",
      "url": "https://www.teb.com.tr/sizin-icin/emekli-kart-saglik",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -26745,7 +26675,7 @@
     {
      "id": "ooautos",
      "url": "https://www.teb.com.tr/sizin-icin/ooautos",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -26870,7 +26800,7 @@
     {
      "id": "autoking-y20",
      "url": "https://www.teb.com.tr/sizin-icin/autoking-y20",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -26933,7 +26863,7 @@
     {
      "id": "osevio",
      "url": "https://www.teb.com.tr/sizin-icin/osevio",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -26996,7 +26926,7 @@
     {
      "id": "kiralarsin",
      "url": "https://www.teb.com.tr/sizin-icin/kiralarsin",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -27059,7 +26989,7 @@
     {
      "id": "emirates-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/emirates-indirim",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -27121,7 +27051,7 @@
     {
      "id": "muhiku",
      "url": "https://www.teb.com.tr/sizin-icin/muhiku",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -27184,7 +27114,7 @@
     {
      "id": "pelcare-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/pelcare-indirim",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -27258,7 +27188,7 @@
     {
      "id": "ikea-aile-9",
      "url": "https://www.teb.com.tr/sizin-icin/ikea-aile-9",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -27322,7 +27252,7 @@
     {
      "id": "istanbul-modern-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/istanbul-modern-indirim",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -27515,7 +27445,7 @@
     {
      "id": "neolokal",
      "url": "https://www.teb.com.tr/sizin-icin/neolokal",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -27581,7 +27511,7 @@
     {
      "id": "kontuar-pera",
      "url": "https://www.teb.com.tr/sizin-icin/kontuar-pera",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -27647,7 +27577,7 @@
     {
      "id": "foxy-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/foxy-indirim",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -27710,7 +27640,7 @@
     {
      "id": "harcama-sozu-5000",
      "url": "https://www.teb.com.tr/sizin-icin/harcama-sozu-5000",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -27776,7 +27706,7 @@
     {
      "id": "akasya-otopark-kod",
      "url": "https://www.teb.com.tr/sizin-icin/akasya-otopark-kod",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -27843,7 +27773,7 @@
     {
      "id": "debit-market-kampanyasi",
      "url": "https://www.teb.com.tr/sizin-icin/debit-market-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -27913,7 +27843,7 @@
     {
      "id": "market-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/market-indirim",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -27983,7 +27913,7 @@
     {
      "id": "elektronik-2000",
      "url": "https://www.teb.com.tr/sizin-icin/elektronik-2000",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -28049,7 +27979,7 @@
     {
      "id": "akaryakit-iade",
      "url": "https://www.teb.com.tr/sizin-icin/akaryakit-iade",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -28119,7 +28049,7 @@
     {
      "id": "giyim-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/giyim-indirim",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -28187,7 +28117,7 @@
     {
      "id": "elektronik-iade",
      "url": "https://www.teb.com.tr/sizin-icin/elektronik-iade",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -28257,7 +28187,7 @@
     {
      "id": "1000tl-restoran",
      "url": "https://www.teb.com.tr/sizin-icin/1000tl-restoran",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -28326,7 +28256,7 @@
     {
      "id": "akaryakit-600",
      "url": "https://www.teb.com.tr/sizin-icin/akaryakit-600",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -28393,7 +28323,7 @@
     {
      "id": "nfc-1000-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/nfc-1000-indirim",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -28475,7 +28405,7 @@
     {
      "id": "esya-2000",
      "url": "https://www.teb.com.tr/sizin-icin/esya-2000",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -28546,7 +28476,7 @@
     {
      "id": "seyahat-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/seyahat-indirim",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -28615,7 +28545,7 @@
     {
      "id": "yurtdisi-500",
      "url": "https://www.teb.com.tr/sizin-icin/yurtdisi-500",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -28690,7 +28620,7 @@
     {
      "id": "otomotiv-600",
      "url": "https://www.teb.com.tr/sizin-icin/otomotiv-600",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -28762,7 +28692,7 @@
     {
      "id": "dijital-platform-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/dijital-platform-indirim",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -28833,7 +28763,7 @@
     {
      "id": "ulasim-150-indirim",
      "url": "https://www.teb.com.tr/sizin-icin/ulasim-150-indirim",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -28905,7 +28835,7 @@
     {
      "id": "troy-saglik3",
      "url": "https://www.teb.com.tr/sizin-icin/troy-saglik3",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -28971,7 +28901,7 @@
     {
      "id": "istanbulkart-300",
      "url": "https://www.teb.com.tr/sizin-icin/istanbulkart-300",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -29041,7 +28971,7 @@
     {
      "id": "giyim-kampanyasi",
      "url": "https://www.teb.com.tr/sizin-icin/giyim-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -29104,7 +29034,7 @@
     {
      "id": "akasya-otopark-bilgi",
      "url": "https://www.teb.com.tr/sizin-icin/akasya-otopark-bilgi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -29171,7 +29101,7 @@
     {
      "id": "restoran-harcama-kampanya",
      "url": "https://www.teb.com.tr/sizin-icin/restoran-harcama-kampanya",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -29237,7 +29167,7 @@
     {
      "id": "ulasim-iade",
      "url": "https://www.teb.com.tr/sizin-icin/ulasim-iade",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -29298,7 +29228,7 @@
     {
      "id": "debit-iade-e-ticaret",
      "url": "https://www.teb.com.tr/sizin-icin/debit-iade-e-ticaret",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -29359,7 +29289,7 @@
     {
      "id": "debit-karekod",
      "url": "https://www.teb.com.tr/sizin-icin/debit-karekod",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -29427,7 +29357,7 @@
     {
      "id": "debit-seyahat",
      "url": "https://www.teb.com.tr/sizin-icin/debit-seyahat",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -29495,7 +29425,7 @@
     {
      "id": "visa-iade",
      "url": "https://www.teb.com.tr/sizin-icin/visa-iade",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -29570,7 +29500,7 @@
     {
      "id": "18-aralik-2026-–-20-ocak-2027-tarihleri-arasinda-worldcard-ile-ozdilek-magazalarindan-ve-marketlerin",
      "url": "https://www.worldcard.com.tr/kampanyalar/18-aralik-2026-–-20-ocak-2027-tarihleri-arasinda-worldcard-ile-ozdilek-magazalarindan-ve-marketlerin",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -29633,7 +29563,7 @@
     {
      "id": "world-platinum-ile-restoranda-10-indirim",
      "url": "https://www.worldcard.com.tr/kampanyalar/world-platinum-ile-restoranda-10-indirim",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -29708,7 +29638,7 @@
     {
      "id": "ikeada-pesin-fiyatina-6-taksit-firsati-2026",
      "url": "https://www.worldcard.com.tr/kampanyalar/ikeada-pesin-fiyatina-6-taksit-firsati-2026",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -30571,7 +30501,7 @@
     {
      "id": "maximumdan-birikimli-market-alisverislerinize-maxipuan-kampanyasi",
      "url": "https://www.maximum.com.tr/kampanyalar/maximumdan-birikimli-market-alisverislerinize-maxipuan-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -30641,7 +30571,7 @@
     {
      "id": "maximum-ile-yurtici-ucak-biletlerinde-taksit-firsati-etsde",
      "url": "https://www.maximum.com.tr/kampanyalar/maximum-ile-yurtici-ucak-biletlerinde-taksit-firsati-etsde",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -30715,7 +30645,7 @@
     {
      "id": "hepsiburadada-pesin-fiyatina-6-taksit-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/hepsiburadada-pesin-fiyatina-6-taksit-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -30789,7 +30719,7 @@
     {
      "id": "market-alisverisinize-maxipuan",
      "url": "https://www.maximum.com.tr/kampanyalar/market-alisverisinize-maxipuan",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -30864,7 +30794,7 @@
     {
      "id": "troy-logolu-kartlar-ile-restoran-odemelerinde-maxipuan-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/troy-logolu-kartlar-ile-restoran-odemelerinde-maxipuan-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -30931,7 +30861,7 @@
     {
      "id": "mobil-temassiz-ve-tr-karekod-odemelerinize-maxipuan-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/mobil-temassiz-ve-tr-karekod-odemelerinize-maxipuan-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -31000,7 +30930,7 @@
     {
      "id": "maximum-kartinizla-market-alisverislerinize-maxipuan-hediye",
      "url": "https://www.maximum.com.tr/kampanyalar/maximum-kartinizla-market-alisverislerinize-maxipuan-hediye",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -31065,7 +30995,7 @@
     {
      "id": "maximum-uniq-bkm-etkinliklerinde-maximum-karta-yuzde-10-geri-kazanin",
      "url": "https://www.maximum.com.tr/kampanyalar/maximum-uniq-bkm-etkinliklerinde-maximum-karta-yuzde-10-geri-kazanin",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -31136,7 +31066,7 @@
     {
      "id": "amazon-da-maxipuan-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/amazon-da-maxipuan-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -31212,7 +31142,7 @@
     {
      "id": "taksitli-e-ticaret-alisverislerinizde-maxipuan-kampanyasi",
      "url": "https://www.maximum.com.tr/kampanyalar/taksitli-e-ticaret-alisverislerinizde-maxipuan-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -31283,7 +31213,7 @@
     {
      "id": "pazarama-markete-ozel-pazaramapuan-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/pazarama-markete-ozel-pazaramapuan-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -31352,7 +31282,7 @@
     {
      "id": "pazaramada-pazaramapuan-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/pazaramada-pazaramapuan-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -31425,7 +31355,7 @@
     {
      "id": "e-ticaret-alisverislerinizde-maxipuan-kampanyasi",
      "url": "https://www.maximum.com.tr/kampanyalar/e-ticaret-alisverislerinizde-maxipuan-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -31491,7 +31421,7 @@
     {
      "id": "pazaramada-ucretsiz-aylik-pazarama-plus-uyeligi-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/pazaramada-ucretsiz-aylik-pazarama-plus-uyeligi-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -31560,7 +31490,7 @@
     {
      "id": "ptt-avm-de-taksit-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/ptt-avm-de-taksit-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -31629,7 +31559,7 @@
     {
      "id": "pazarama-tatil-arac-kiralama-taksit-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/pazarama-tatil-arac-kiralama-taksit-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -31702,7 +31632,7 @@
     {
      "id": "trendyolda-taksit-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/trendyolda-taksit-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -31768,7 +31698,7 @@
     {
      "id": "maximumdan-s-sport-plusta-ayricalik-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/maximumdan-s-sport-plusta-ayricalik-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -31838,7 +31768,7 @@
     {
      "id": "cinemapink-by-maximum-bufelerinde-indirim",
      "url": "https://www.maximum.com.tr/kampanyalar/cinemapink-by-maximum-bufelerinde-indirim",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -31909,7 +31839,7 @@
     {
      "id": "n11de-taksit-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/n11de-taksit-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -31978,7 +31908,7 @@
     {
      "id": "pazarama-tatilden-yapacaginiz-yurtici-otel-rezervasyonlarinda-taksit-firsatlari",
      "url": "https://www.maximum.com.tr/kampanyalar/pazarama-tatilden-yapacaginiz-yurtici-otel-rezervasyonlarinda-taksit-firsatlari",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -32047,7 +31977,7 @@
     {
      "id": "trendyolmilla-ve-dolapta-taksit-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/trendyolmilla-ve-dolapta-taksit-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -32114,7 +32044,7 @@
     {
      "id": "esim-bookingte-yapacaginiz-esim-odemelerinde-indirim-ayricaligi",
      "url": "https://www.maximum.com.tr/kampanyalar/esim-bookingte-yapacaginiz-esim-odemelerinde-indirim-ayricaligi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -32182,7 +32112,7 @@
     {
      "id": "mavi-maxipuan-kampanyasi",
      "url": "https://www.maximum.com.tr/kampanyalar/mavi-maxipuan-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -32250,7 +32180,7 @@
     {
      "id": "windycardan-arac-kiralamada-indirim-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/windycardan-arac-kiralamada-indirim-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -32325,7 +32255,7 @@
     {
      "id": "adore-oyuncakta-maxipuan",
      "url": "https://www.maximum.com.tr/kampanyalar/adore-oyuncakta-maxipuan",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -32403,7 +32333,7 @@
     {
      "id": "amazoncomtrde-taksit-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/amazoncomtrde-taksit-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -32467,7 +32397,7 @@
     {
      "id": "yurt-disi-internet-alisverislerinize-maxipuan-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/yurt-disi-internet-alisverislerinize-maxipuan-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -32531,7 +32461,7 @@
     {
      "id": "yurt-disi-alisverisinize-maxipuan-kampanyasi",
      "url": "https://www.maximum.com.tr/kampanyalar/yurt-disi-alisverisinize-maxipuan-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -32602,7 +32532,7 @@
     {
      "id": "maximumdan-vignetimde-indirim-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/maximumdan-vignetimde-indirim-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -32669,7 +32599,7 @@
     {
      "id": "mavide-taksit-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/mavide-taksit-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -32737,7 +32667,7 @@
     {
      "id": "toyzz-shopta-taksit-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/toyzz-shopta-taksit-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -32819,7 +32749,7 @@
     {
      "id": "maximum-karta-ozel-ikea-da-pesin-fiyatina-9-taksit-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/maximum-karta-ozel-ikea-da-pesin-fiyatina-9-taksit-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -32888,7 +32818,7 @@
     {
      "id": "sabiha-gokcen-havalimaninda-indirimli-lounge-hizmeti-ayricaligi",
      "url": "https://www.maximum.com.tr/kampanyalar/sabiha-gokcen-havalimaninda-indirimli-lounge-hizmeti-ayricaligi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -32959,7 +32889,7 @@
     {
      "id": "sportivede-vade-farksiz-taksit-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/sportivede-vade-farksiz-taksit-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -33028,7 +32958,7 @@
     {
      "id": "forever21de-pesin-fiyatina-taksit-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/forever21de-pesin-fiyatina-taksit-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -33097,7 +33027,7 @@
     {
      "id": "marks-spencer-magazalarinda-taksit-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/marks-spencer-magazalarinda-taksit-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -33166,7 +33096,7 @@
     {
      "id": "yurt-disi-alisverisinize-maxipuan-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/yurt-disi-alisverisinize-maxipuan-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -33238,7 +33168,7 @@
     {
      "id": "elektrikli-sarj-istasyonlari-harcamalariniza-maxipuan-kampanyasi",
      "url": "https://www.maximum.com.tr/kampanyalar/elektrikli-sarj-istasyonlari-harcamalariniza-maxipuan-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -33310,7 +33240,7 @@
     {
      "id": "euroleague-mac-biletlerine-bubilette-indirim-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/euroleague-mac-biletlerine-bubilette-indirim-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -33375,7 +33305,7 @@
     {
      "id": "alive-sports-areada-10-indirim-ayricaligi",
      "url": "https://www.maximum.com.tr/kampanyalar/alive-sports-areada-10-indirim-ayricaligi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -33445,7 +33375,7 @@
     {
      "id": "is-bankasi-visa-logolu-bireysel-kredi-kartlari-ile-emirates-ten-300-usd-ye-varan-indirim-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/is-bankasi-visa-logolu-bireysel-kredi-kartlari-ile-emirates-ten-300-usd-ye-varan-indirim-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -33514,7 +33444,7 @@
     {
      "id": "12-aya-varan-amazon-prime-uyeligi",
      "url": "https://www.maximum.com.tr/kampanyalar/12-aya-varan-amazon-prime-uyeligi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -33583,7 +33513,7 @@
     {
      "id": "yuzde-100-capride-vade-farksiz-taksit-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/yuzde-100-capride-vade-farksiz-taksit-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -33651,7 +33581,7 @@
     {
      "id": "zara-magazalarinda-taksit-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/zara-magazalarinda-taksit-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -33719,7 +33649,7 @@
     {
      "id": "leftiesden-taksit-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/leftiesden-taksit-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -33787,7 +33717,7 @@
     {
      "id": "massimo_dutti-taksit-kampanyasi",
      "url": "https://www.maximum.com.tr/kampanyalar/massimo_dutti-taksit-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -33855,7 +33785,7 @@
     {
      "id": "stradivarius-da-taksit-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/stradivarius-da-taksit-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -33922,7 +33852,7 @@
     {
      "id": "allways-hizli-gecis-fast-track-hizmetine-indirim-ayricaligi",
      "url": "https://www.maximum.com.tr/kampanyalar/allways-hizli-gecis-fast-track-hizmetine-indirim-ayricaligi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -33994,7 +33924,7 @@
     {
      "id": "toyzz-shopta-maxipuan-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/toyzz-shopta-maxipuan-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -34063,7 +33993,7 @@
     {
      "id": "lululemonda-pesin-fiyatina-taksit-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/lululemonda-pesin-fiyatina-taksit-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -34132,7 +34062,7 @@
     {
      "id": "gap-magazalarinda-taksit-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/gap-magazalarinda-taksit-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -34200,7 +34130,7 @@
     {
      "id": "zara-home-da-taksit-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/zara-home-da-taksit-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -34272,7 +34202,7 @@
     {
      "id": "euroleague-mac-biletlerine-passoda-indirim-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/euroleague-mac-biletlerine-passoda-indirim-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -34340,7 +34270,7 @@
     {
      "id": "pull-bearde-taksit-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/pull-bearde-taksit-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -34408,7 +34338,7 @@
     {
      "id": "bershka-magazalarinda-vade-farksiz-taksit-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/bershka-magazalarinda-vade-farksiz-taksit-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -34476,7 +34406,7 @@
     {
      "id": "oysho-magazalarinda-vade-farksiz-taksit-firsati",
      "url": "https://www.maximum.com.tr/kampanyalar/oysho-magazalarinda-vade-farksiz-taksit-firsati",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
