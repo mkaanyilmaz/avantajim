@@ -10,14 +10,14 @@
   "axess": "2027-01-01",
   "teb": "2027-01-02",
   "world": "2027-01-02",
-  "enpara": "2027-01-01",
-  "getirfinans": "2027-01-01",
+  "enpara": "2027-01-02",
+  "getirfinans": "2027-01-02",
   "maximum": "2027-01-02",
-  "bankkart": "2027-01-01",
+  "bankkart": "2027-01-02",
   "qnb": "2027-01-01",
-  "paycell": "2027-01-01",
-  "hopi": "2027-01-01",
-  "chippin": "2027-01-01",
+  "paycell": "2027-01-02",
+  "hopi": "2027-01-02",
+  "chippin": "2027-01-02",
   "trendyol": "2027-01-01",
   "hepsiburada": "2027-01-01"
  },
@@ -29704,7 +29704,7 @@
     {
      "id": "chatgpt-gemini-kampanyasi",
      "url": "https://www.enpara.com/kampanyalar/chatgpt-gemini-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -29768,7 +29768,7 @@
     {
      "id": "encard-genc-kampanyasi",
      "url": "https://www.enpara.com/kampanyalar/encard-genc-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -29836,7 +29836,7 @@
     {
      "id": "netflix-spotify-youtube-kampanyasi",
      "url": "https://www.enpara.com/kampanyalar/netflix-spotify-youtube-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -29904,7 +29904,7 @@
     {
      "id": "uber-kampanyasi",
      "url": "https://www.enpara.com/kampanyalar/uber-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -29975,7 +29975,7 @@
     {
      "id": "oyun-kampanyasi",
      "url": "https://www.enpara.com/kampanyalar/oyun-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -30042,7 +30042,7 @@
     {
      "id": "ogrenci-kampanyasi",
      "url": "https://www.enpara.com/kampanyalar/ogrenci-kampanyasi",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -30109,7 +30109,7 @@
     {
      "id": "trendyol-plus-uyelik-ucretiniz-bizden",
      "url": "https://www.enpara.com/kampanyalar/trendyol-plus-uyelik-ucretiniz-bizden",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -30177,7 +30177,7 @@
     {
      "id": "egitim-saglik-harcamalarinizi-ve-vergi-odemelerinizi-faizsiz-sonradan-taksitlendirin",
      "url": "https://www.enpara.com/kampanyalar/egitim-saglik-harcamalarinizi-ve-vergi-odemelerinizi-faizsiz-sonradan-taksitlendirin",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -30243,7 +30243,7 @@
     {
      "id": "yurt-disi-avantaj",
      "url": "https://www.getirfinans.com/kampanyalar/yurt-disi-avantaj",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -30308,7 +30308,7 @@
     {
      "id": "mavi-taksit",
      "url": "https://www.getirfinans.com/kampanyalar/mavi-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -30370,7 +30370,7 @@
     {
      "id": "massimo-dutti-pesin-fiyatina-taksit",
      "url": "https://www.getirfinans.com/kampanyalar/massimo-dutti-pesin-fiyatina-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -30432,7 +30432,7 @@
     {
      "id": "zara-pesin-fiyatina-taksit",
      "url": "https://www.getirfinans.com/kampanyalar/zara-pesin-fiyatina-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -34486,7 +34486,7 @@
     {
      "id": "tatilbudurda-7500-tlye-varan-jest-lira",
      "url": "https://www.bankkart.com.tr/kampanyalar/turizm-ve-seyahat/tatilbudurda-7500-tlye-varan-jest-lira",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -34553,7 +34553,7 @@
     {
      "id": "mediamarktta-9-aya-varan-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/elektronik-ve-telekomunikasyon/mediamarktta-9-aya-varan-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -34620,7 +34620,7 @@
     {
      "id": "samsungda-6ya-varan-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/elektronik-ve-telekomunikasyon/samsungda-6ya-varan-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -34695,7 +34695,7 @@
     {
      "id": "monsterda-10000-tl-jest-lira-ve-6-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/elektronik-ve-telekomunikasyon/monsterda-10000-tl-jest-lira-ve-6-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -34763,7 +34763,7 @@
     {
      "id": "totalenergiesde-550-tl-jest-lira",
      "url": "https://www.bankkart.com.tr/kampanyalar/akaryakit/totalenergiesde-550-tl-jest-lira",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -34831,7 +34831,7 @@
     {
      "id": "m-oilde-550-tl-jest-lira",
      "url": "https://www.bankkart.com.tr/kampanyalar/akaryakit/m-oilde-550-tl-jest-lira",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -34895,7 +34895,7 @@
     {
      "id": "elektrikli-sarj-istasyonlarinda-750-tl-jest-lira",
      "url": "https://www.bankkart.com.tr/kampanyalar/akaryakit/elektrikli-sarj-istasyonlarinda-750-tl-jest-lira",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -34962,7 +34962,7 @@
     {
      "id": "dysonda-6-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/beyaz-esya-ve-ev-aletleri/dysonda-6-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -35027,7 +35027,7 @@
     {
      "id": "enplusta-4-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/beyaz-esya-ve-ev-aletleri/enplusta-4-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -35092,7 +35092,7 @@
     {
      "id": "mielede-6-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/beyaz-esya-ve-ev-aletleri/mielede-6-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -35158,7 +35158,7 @@
     {
      "id": "fakirde-9-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/beyaz-esya-ve-ev-aletleri/fakirde-9-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -35226,7 +35226,7 @@
     {
      "id": "vestelde-9-aya-varan-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/beyaz-esya-ve-ev-aletleri/vestelde-9-aya-varan-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -35294,7 +35294,7 @@
     {
      "id": "karacada-3-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/beyaz-esya-ve-ev-aletleri/karacada-3-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -35360,7 +35360,7 @@
     {
      "id": "schaferda-9-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/beyaz-esya-ve-ev-aletleri/schaferda-9-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -35428,7 +35428,7 @@
     {
      "id": "ugur-derin-dondurucuda-9-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/beyaz-esya-ve-ev-aletleri/ugur-derin-dondurucuda-9-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -35497,7 +35497,7 @@
     {
      "id": "bridgestoneda-5-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/diger-kampanyalar/bridgestoneda-5-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -35562,7 +35562,7 @@
     {
      "id": "pirellide-6-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/diger-kampanyalar/pirellide-6-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -35631,7 +35631,7 @@
     {
      "id": "lassada-5-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/diger-kampanyalar/lassada-5-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -35696,7 +35696,7 @@
     {
      "id": "continentalde-7-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/diger-kampanyalar/continentalde-7-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -35763,7 +35763,7 @@
     {
      "id": "goodyearda-4-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/diger-kampanyalar/goodyearda-4-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -35831,7 +35831,7 @@
     {
      "id": "michelinde-4-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/diger-kampanyalar/michelinde-4-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -35902,7 +35902,7 @@
     {
      "id": "trendyolda-6-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/trendyolda-6-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -35976,7 +35976,7 @@
     {
      "id": "amazonda-9-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/amazonda-9-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -36040,7 +36040,7 @@
     {
      "id": "n11de-3-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/n11de-3-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -36109,7 +36109,7 @@
     {
      "id": "e-ticaret-alisverisleriniz-ile-toplam-1000-tl-jest-lira",
      "url": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/e-ticaret-alisverisleriniz-ile-toplam-1000-tl-jest-lira",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -36176,7 +36176,7 @@
     {
      "id": "pazaramada-400-tl-jest-lira",
      "url": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/pazaramada-400-tl-jest-lira",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -36239,7 +36239,7 @@
     {
      "id": "trendyolda-2-aylik-trendyol-plus-uyelik-ucreti-bizden",
      "url": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/trendyolda-2-aylik-trendyol-plus-uyelik-ucreti-bizden",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -36301,7 +36301,7 @@
     {
      "id": "bankkart-genclilere-kitap-ve-kirtasiyede-750-tl-jest-lira",
      "url": "https://www.bankkart.com.tr/kampanyalar/egitim-kitap-ve-kirtasiye/bankkart-genclilere-kitap-ve-kirtasiyede-750-tl-jest-lira",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -36367,7 +36367,7 @@
     {
      "id": "troy-apple-magazalari-ve-troyestorecomda-pesin-fiyatina-3-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/elektronik-ve-telekomunikasyon/troy-apple-magazalari-ve-troyestorecomda-pesin-fiyatina-3-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -36435,7 +36435,7 @@
     {
      "id": "vatanda-3-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/elektronik-ve-telekomunikasyon/vatanda-3-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -36508,7 +36508,7 @@
     {
      "id": "teknosada-3e-varan-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/elektronik-ve-telekomunikasyon/teknosada-3e-varan-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -36575,7 +36575,7 @@
     {
      "id": "gurgenclerde-3-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/elektronik-ve-telekomunikasyon/gurgenclerde-3-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -36640,7 +36640,7 @@
     {
      "id": "beymende-4-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/beymende-4-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -36705,7 +36705,7 @@
     {
      "id": "vakkoda-4-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/vakkoda-4-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -36770,7 +36770,7 @@
     {
      "id": "vakkoramada-4-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/vakkoramada-4-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -36835,7 +36835,7 @@
     {
      "id": "ipekyolda-4-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/ipekyolda-4-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -36900,7 +36900,7 @@
     {
      "id": "yargicida-5-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/yargicida-5-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -36965,7 +36965,7 @@
     {
      "id": "kipte-4-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/kipte-4-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -37032,7 +37032,7 @@
     {
      "id": "ramseyde-4-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/ramseyde-4-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -37098,7 +37098,7 @@
     {
      "id": "cacharelde-5-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/giyim-ve-aksesuar/cacharelde-5-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -37166,7 +37166,7 @@
     {
      "id": "bankkart-genclilere-dijital-platform-odemelerinde-50-jest-lira",
      "url": "https://www.bankkart.com.tr/kampanyalar/hobi-ve-oyuncak/bankkart-genclilere-dijital-platform-odemelerinde-50-jest-lira",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -37231,7 +37231,7 @@
     {
      "id": "sami-saatte-6-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/kuyum-optik-ve-saat/sami-saatte-6-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -37297,7 +37297,7 @@
     {
      "id": "saatsaatte-5-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/kuyum-optik-ve-saat/saatsaatte-5-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -37362,7 +37362,7 @@
     {
      "id": "sunglass-hutta-6-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/kuyum-optik-ve-saat/sunglass-hutta-6-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -37430,7 +37430,7 @@
     {
      "id": "opmar-optikte-4-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/kuyum-optik-ve-saat/opmar-optikte-4-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -37497,7 +37497,7 @@
     {
      "id": "atasun-optikte-5-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/kuyum-optik-ve-saat/atasun-optikte-5-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -37563,7 +37563,7 @@
     {
      "id": "zen-pirlantada-3-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/kuyum-optik-ve-saat/zen-pirlantada-3-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -37634,7 +37634,7 @@
     {
      "id": "optik-alisverisinize-500-tl-jest-lira",
      "url": "https://www.bankkart.com.tr/kampanyalar/kuyum-optik-ve-saat/optik-alisverisinize-500-tl-jest-lira",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -37699,7 +37699,7 @@
     {
      "id": "a101de-6-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/market-ve-gida/a101de-6-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -37764,7 +37764,7 @@
     {
      "id": "carrefoursada-pesin-fiyatina-4-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/market-ve-gida/carrefoursada-pesin-fiyatina-4-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -37830,7 +37830,7 @@
     {
      "id": "tespoda-2-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/market-ve-gida/tespoda-2-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -37899,7 +37899,7 @@
     {
      "id": "mastercard-logolu-bankkart-ile-150-tl-carrefoursa-puan",
      "url": "https://www.bankkart.com.tr/kampanyalar/market-ve-gida/mastercard-logolu-bankkart-ile-150-tl-carrefoursa-puan",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -37968,7 +37968,7 @@
     {
      "id": "market-alisverislerinize-toplam-1500-tl-jest-lira",
      "url": "https://www.bankkart.com.tr/kampanyalar/market-ve-gida/market-alisverislerinize-toplam-1500-tl-jest-lira",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -38035,7 +38035,7 @@
     {
      "id": "bankkart-genclilere-marketlerde-750-tl-jest-lira",
      "url": "https://www.bankkart.com.tr/kampanyalar/market-ve-gida/bankkart-genclilere-marketlerde-750-tl-jest-lira",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -38101,7 +38101,7 @@
     {
      "id": "yatas-beddingde-7-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/mobilya-ve-dekorasyon/yatas-beddingde-7-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -38166,7 +38166,7 @@
     {
      "id": "chakrada-6-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/mobilya-ve-dekorasyon/chakrada-6-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -38231,7 +38231,7 @@
     {
      "id": "lazzonide-9-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/mobilya-ve-dekorasyon/lazzonide-9-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -38299,7 +38299,7 @@
     {
      "id": "enza-homeda-7-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/mobilya-ve-dekorasyon/enza-homeda-7-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -38365,7 +38365,7 @@
     {
      "id": "dogtasta-6-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/mobilya-ve-dekorasyon/dogtasta-6-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -38433,7 +38433,7 @@
     {
      "id": "kelebekte-6-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/mobilya-ve-dekorasyon/kelebekte-6-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -38501,7 +38501,7 @@
     {
      "id": "bellonada-5-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/mobilya-ve-dekorasyon/bellonada-5-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -38569,7 +38569,7 @@
     {
      "id": "cilek-mobilyada-9-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/mobilya-ve-dekorasyon/cilek-mobilyada-9-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -38636,7 +38636,7 @@
     {
      "id": "seturda-6-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/turizm-ve-seyahat/seturda-6-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -38704,7 +38704,7 @@
     {
      "id": "budgetta-33-indirim-ve-5-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/turizm-ve-seyahat/budgetta-33-indirim-ve-5-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -38778,7 +38778,7 @@
     {
      "id": "bankkart-seyahatte-7500-tlye-varan-jest-lira",
      "url": "https://www.bankkart.com.tr/kampanyalar/turizm-ve-seyahat/bankkart-seyahatte-7500-tlye-varan-jest-lira",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -38858,7 +38858,7 @@
     {
      "id": "coral-travelda-7500-tlye-varan-jest-lira",
      "url": "https://www.bankkart.com.tr/kampanyalar/turizm-ve-seyahat/coral-travelda-7500-tlye-varan-jest-lira",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -38930,7 +38930,7 @@
     {
      "id": "biletcomda-300-tl-jest-lira",
      "url": "https://www.bankkart.com.tr/kampanyalar/turizm-ve-seyahat/biletcomda-300-tl-jest-lira",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -39008,7 +39008,7 @@
     {
      "id": "turkish-airlines-holidaysde-7500-tlye-varan-jest-lira",
      "url": "https://www.bankkart.com.tr/kampanyalar/turizm-ve-seyahat/turkish-airlines-holidaysde-7500-tlye-varan-jest-lira",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -39083,7 +39083,7 @@
     {
      "id": "hava-yolu-bilet-aliminizda-1500-tl-jest-lira",
      "url": "https://www.bankkart.com.tr/kampanyalar/turizm-ve-seyahat/hava-yolu-bilet-aliminizda-1500-tl-jest-lira",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -39157,7 +39157,7 @@
     {
      "id": "jest-sektoru-ulasim-ve-seyahat",
      "url": "https://www.bankkart.com.tr/kampanyalar/turizm-ve-seyahat/jest-sektoru-ulasim-ve-seyahat",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -39222,7 +39222,7 @@
     {
      "id": "viessmannda-12-aya-varan-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/yapi-sektoru-ve-iklimlendirme/viessmannda-12-aya-varan-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -39290,7 +39290,7 @@
     {
      "id": "eca-kombide-12-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/yapi-sektoru-ve-iklimlendirme/eca-kombide-12-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -39358,7 +39358,7 @@
     {
      "id": "alarko-carrierda-6-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/yapi-sektoru-ve-iklimlendirme/alarko-carrierda-6-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -39426,7 +39426,7 @@
     {
      "id": "bauhausta-3-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/yapi-sektoru-ve-iklimlendirme/bauhausta-3-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -39495,7 +39495,7 @@
     {
      "id": "daikinde-1000-tl-jest-lira-ve-pesin-fiyatina-12-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/yapi-sektoru-ve-iklimlendirme/daikinde-1000-tl-jest-lira-ve-pesin-fiyatina-12-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -39559,7 +39559,7 @@
     {
      "id": "yapi-market-alisverislerinize-500-tl-jestlira",
      "url": "https://www.bankkart.com.tr/kampanyalar/yapi-sektoru-ve-iklimlendirme/yapi-market-alisverislerinize-500-tl-jestlira",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -39623,7 +39623,7 @@
     {
      "id": "klima-ve-kombi-alisverisinize-1000-tl-jest-lira",
      "url": "https://www.bankkart.com.tr/kampanyalar/yapi-sektoru-ve-iklimlendirme/klima-ve-kombi-alisverisinize-1000-tl-jest-lira",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -39690,7 +39690,7 @@
     {
      "id": "demirdokumde-1000-tl-jest-lira-ve-9-aya-varan-taksit",
      "url": "https://www.bankkart.com.tr/kampanyalar/yapi-sektoru-ve-iklimlendirme/demirdokumde-1000-tl-jest-lira-ve-9-aya-varan-taksit",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -40593,7 +40593,7 @@
     {
      "id": "odi-yemek-harcamalarinda-yuzde-50-nakit-iade",
      "url": "https://www.paycell.com.tr/kampanyalar/odi-yemek-harcamalarinda-yuzde-50-nakit-iade",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -40657,7 +40657,7 @@
     {
      "id": "paycell-kartla-store-harcamana-100-tl-nakit-iade",
      "url": "https://www.paycell.com.tr/kampanyalar/paycell-kartla-store-harcamana-100-tl-nakit-iade",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -40718,7 +40718,7 @@
     {
      "id": "sticker-kart-ile300-tl-nakit-iade",
      "url": "https://www.paycell.com.tr/kampanyalar/sticker-kart-ile300-tl-nakit-iade",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -40781,7 +40781,7 @@
     {
      "id": "okulyo-kart-ile-150-tl-nakit-iade",
      "url": "https://www.paycell.com.tr/kampanyalar/okulyo-kart-ile-150-tl-nakit-iade",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -40843,7 +40843,7 @@
     {
      "id": "1685605",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-3-e-varan-paracik/1685605",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -40909,7 +40909,7 @@
     {
      "id": "1689769",
      "url": "https://www.hopi.com.tr/kampanya/alisverisinde-500-tl-daha-az-ode/1689769",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -40984,7 +40984,7 @@
     {
      "id": "1694012",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-3-750-tl-daha-az-ode/1694012",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -41049,7 +41049,7 @@
     {
      "id": "1677113",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-25-daha-az-ode/1677113",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -41115,7 +41115,7 @@
     {
      "id": "1689956",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-1-000-tl-daha-az-ode/1689956",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -41180,7 +41180,7 @@
     {
      "id": "1555457",
      "url": "https://www.hopi.com.tr/kampanya/1-500-tl-alisveriste-10-paracik-kazan/1555457",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -41244,7 +41244,7 @@
     {
      "id": "1685687",
      "url": "https://www.hopi.com.tr/kampanya/alisverisinde-1-000-tl-daha-az-ode/1685687",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -41309,7 +41309,7 @@
     {
      "id": "1679081",
      "url": "https://www.hopi.com.tr/kampanya/3-000-tl-alisverisinde-15-daha-az-ode/1679081",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -41379,7 +41379,7 @@
     {
      "id": "1685695",
      "url": "https://www.hopi.com.tr/kampanya/15-000-tl-ve-uzerine-500-tl-daha-az-ode/1685695",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -41444,7 +41444,7 @@
     {
      "id": "1689957",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-5-paracik-kazan/1689957",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -41508,7 +41508,7 @@
     {
      "id": "1672806",
      "url": "https://www.hopi.com.tr/kampanya/2-500-tl-ve-uzerine-500-tl-daha-az-ode/1672806",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -41578,7 +41578,7 @@
     {
      "id": "1681178",
      "url": "https://www.hopi.com.tr/kampanya/gozluk-ve-parfum-alisverislerinde-1-000-tl-daha-az-ode/1681178",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -41648,7 +41648,7 @@
     {
      "id": "1685693",
      "url": "https://www.hopi.com.tr/kampanya/gallery-crystal-online-da-500-tl-daha-az-ode/1685693",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -41713,7 +41713,7 @@
     {
      "id": "1685669",
      "url": "https://www.hopi.com.tr/kampanya/alisverisinde-500-tl-daha-az-ode/1685669",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -41778,7 +41778,7 @@
     {
      "id": "1689771",
      "url": "https://www.hopi.com.tr/kampanya/5-000-tl-ve-uzerine-1-500-tl-daha-az-ode/1689771",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -41848,7 +41848,7 @@
     {
      "id": "1683662",
      "url": "https://www.hopi.com.tr/kampanya/gallery-crystal-magazalarinda-500-tl-daha-az-ode/1683662",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -41913,7 +41913,7 @@
     {
      "id": "1685670",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-15-paracik-kazan/1685670",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -41977,7 +41977,7 @@
     {
      "id": "1637584",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1637584",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -42041,7 +42041,7 @@
     {
      "id": "1643946",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-1-paracik-kazan/1643946",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -42115,7 +42115,7 @@
     {
      "id": "1679453",
      "url": "https://www.hopi.com.tr/kampanya/alisverisinde-1-500-tl-daha-az-ode/1679453",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -42182,7 +42182,7 @@
     {
      "id": "1596543",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-4-paracik-kazan/1596543",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -42246,7 +42246,7 @@
     {
      "id": "1670650",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-5-paracik-kazan/1670650",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -42310,7 +42310,7 @@
     {
      "id": "1685668",
      "url": "https://www.hopi.com.tr/kampanya/alisverisinde-500-tl-daha-az-ode/1685668",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -42375,7 +42375,7 @@
     {
      "id": "1679256",
      "url": "https://www.hopi.com.tr/kampanya/5-daha-az-ode-1-5-paracik-kazan/1679256",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -42439,7 +42439,7 @@
     {
      "id": "1679256",
      "url": "https://www.hopi.com.tr/kampanya/5-daha-az-ode-1-5-paracik-kazan/1679256",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -42503,7 +42503,7 @@
     {
      "id": "1666569",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-4-paracik-kazan/1666569",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -42567,7 +42567,7 @@
     {
      "id": "1689785",
      "url": "https://www.hopi.com.tr/kampanya/alisverisinde-500-tl-daha-az-ode/1689785",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -42632,7 +42632,7 @@
     {
      "id": "1598675",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1598675",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -42706,7 +42706,7 @@
     {
      "id": "1677435",
      "url": "https://www.hopi.com.tr/kampanya/1-250-tl-daha-az-ode-50-paracik-kazan/1677435",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -42771,7 +42771,7 @@
     {
      "id": "1685528",
      "url": "https://www.hopi.com.tr/kampanya/1-000-tl-alisveriste-5-paracik-kazan/1685528",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -42835,7 +42835,7 @@
     {
      "id": "1670765",
      "url": "https://www.hopi.com.tr/kampanya/2-000-tl-alisveriste-150-paracik-kazan/1670765",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -42899,7 +42899,7 @@
     {
      "id": "1670642",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1670642",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -42963,7 +42963,7 @@
     {
      "id": "1689444",
      "url": "https://www.hopi.com.tr/kampanya/50-000-tl-alisverislerinde-500-tl-daha-az-ode/1689444",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -43027,7 +43027,7 @@
     {
      "id": "1677621",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-paracik-kazan/1677621",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -43093,7 +43093,7 @@
     {
      "id": "1681517",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-4-paracik-kazan/1681517",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -43157,7 +43157,7 @@
     {
      "id": "1670669",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-1-paracik-kazan/1670669",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -43221,7 +43221,7 @@
     {
      "id": "1675093",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-5-paracik-kazan/1675093",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -43285,7 +43285,7 @@
     {
      "id": "1670641",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-1-5-paracik-kazan/1670641",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -43349,7 +43349,7 @@
     {
      "id": "1681334",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1681334",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -43413,7 +43413,7 @@
     {
      "id": "1635747",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-paracik-kazan/1635747",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -43492,7 +43492,7 @@
     {
      "id": "1673098",
      "url": "https://www.hopi.com.tr/kampanya/20-000-tl-ve-uzerine-2-000-tl-daha-az-ode/1673098",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -43557,7 +43557,7 @@
     {
      "id": "1670632",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-5-paracik-kazan/1670632",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -43621,7 +43621,7 @@
     {
      "id": "1673473",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-paracik-kazan/1673473",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -43685,7 +43685,7 @@
     {
      "id": "1679338",
      "url": "https://www.hopi.com.tr/kampanya/17-500-tl-alisveriste-750-paracik-kazan/1679338",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -43749,7 +43749,7 @@
     {
      "id": "1600723",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-5-paracik-kazan/1600723",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -43813,7 +43813,7 @@
     {
      "id": "1584681",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-5-paracik-kazan/1584681",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -43877,7 +43877,7 @@
     {
      "id": "1405241",
      "url": "https://www.hopi.com.tr/kampanya/1-000-tl-indirime-ek-4-paracik-kazan/1405241",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -43941,7 +43941,7 @@
     {
      "id": "1645875",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-5-paracik-kazan/1645875",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -44005,7 +44005,7 @@
     {
      "id": "1687767",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-6-paracik-kazan/1687767",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -44070,7 +44070,7 @@
     {
      "id": "1606944",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1606944",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -44134,7 +44134,7 @@
     {
      "id": "1606944",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1606944",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -44198,7 +44198,7 @@
     {
      "id": "1679712",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1679712",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -44272,7 +44272,7 @@
     {
      "id": "1689935",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-6-000-tl-daha-az-ode/1689935",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -44337,7 +44337,7 @@
     {
      "id": "1689912",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-50-paracik-kazan/1689912",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -44411,7 +44411,7 @@
     {
      "id": "1685379",
      "url": "https://www.hopi.com.tr/kampanya/5-000-tl-ve-uzerine-1-500-tl-daha-az-ode/1685379",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -44477,7 +44477,7 @@
     {
      "id": "1586298",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1586298",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -44541,7 +44541,7 @@
     {
      "id": "1586298",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1586298",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -44605,7 +44605,7 @@
     {
      "id": "1683290",
      "url": "https://www.hopi.com.tr/kampanya/arac-kiralamalarinda-10-daha-az-ode/1683290",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -44671,7 +44671,7 @@
     {
      "id": "1689906",
      "url": "https://www.hopi.com.tr/kampanya/alisverisinde-10-paracik-kazan/1689906",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -44735,7 +44735,7 @@
     {
      "id": "1672807",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-250-paracik-kazan/1672807",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -44799,7 +44799,7 @@
     {
      "id": "1685643",
      "url": "https://www.hopi.com.tr/kampanya/4-000-tl-ve-uzerine-500-tl-daha-az-ode/1685643",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -44863,7 +44863,7 @@
     {
      "id": "1553265",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-paracik-kazan/1553265",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -44927,7 +44927,7 @@
     {
      "id": "1677559",
      "url": "https://www.hopi.com.tr/kampanya/esim-satin-almadan-once-tikla-30-indirim-kazan/1677559",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -44991,7 +44991,7 @@
     {
      "id": "1647882",
      "url": "https://www.hopi.com.tr/kampanya/1-500-tl-ve-uzerine-100-tl-daha-az-ode/1647882",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -45056,7 +45056,7 @@
     {
      "id": "1685647",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-15-indirim-kazan/1685647",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -45118,7 +45118,7 @@
     {
      "id": "1677468",
      "url": "https://www.hopi.com.tr/kampanya/paraciklarinla-500-tl-daha-az-ode/1677468",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -45183,7 +45183,7 @@
     {
      "id": "1637766",
      "url": "https://www.hopi.com.tr/kampanya/4-500-tl-alisveriste-3-paracik-kazan/1637766",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -45247,7 +45247,7 @@
     {
      "id": "1588603",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-5-paracik-kazan/1588603",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -45311,7 +45311,7 @@
     {
      "id": "1621333",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-1-5-paracik-kazan/1621333",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -45375,7 +45375,7 @@
     {
      "id": "1621333",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-1-5-paracik-kazan/1621333",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -45439,7 +45439,7 @@
     {
      "id": "1619238",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-5-paracik-kazan/1619238",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -45503,7 +45503,7 @@
     {
      "id": "1672680",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-5-paracik-kazan/1672680",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -45567,7 +45567,7 @@
     {
      "id": "1580293",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-20-paracik-kazan/1580293",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -45631,7 +45631,7 @@
     {
      "id": "1668612",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-1-5-paracik-kazan/1668612",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -45695,7 +45695,7 @@
     {
      "id": "1683458",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-1-500-tl-daha-az-ode/1683458",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -45760,7 +45760,7 @@
     {
      "id": "1675192",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-4-paracik-kazan/1675192",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -45829,7 +45829,7 @@
     {
      "id": "1687638",
      "url": "https://www.hopi.com.tr/kampanya/8-000-tl-alisverisinde-1-000-tl-daha-az-ode/1687638",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -45894,7 +45894,7 @@
     {
      "id": "1586320",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-5-paracik-kazan/1586320",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -45957,7 +45957,7 @@
     {
      "id": "1679223",
      "url": "https://www.hopi.com.tr/kampanya/villa-rezervasyonlarinda-2-500-paracik-kazan/1679223",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -46031,7 +46031,7 @@
     {
      "id": "1673474",
      "url": "https://www.hopi.com.tr/kampanya/15-000-tl-ve-uzerine-3-500-tl-daha-az-ode/1673474",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -46096,7 +46096,7 @@
     {
      "id": "1683578",
      "url": "https://www.hopi.com.tr/kampanya/online-alisverislerinde-200-paracik-kazan/1683578",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -46160,7 +46160,7 @@
     {
      "id": "1637770",
      "url": "https://www.hopi.com.tr/kampanya/4-500-tl-alisveriste-3-paracik-kazan/1637770",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -46239,7 +46239,7 @@
     {
      "id": "1691985",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-5-000-tl-daha-az-ode/1691985",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -46304,7 +46304,7 @@
     {
      "id": "1683415",
      "url": "https://www.hopi.com.tr/kampanya/2-500-tl-alisveriste-100-paracik-kazan/1683415",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -46368,7 +46368,7 @@
     {
      "id": "1633623",
      "url": "https://www.hopi.com.tr/kampanya/mudo-home-da-3-paracik-kazan/1633623",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -46442,7 +46442,7 @@
     {
      "id": "1647961",
      "url": "https://www.hopi.com.tr/kampanya/20-000-tl-ve-uzerine-1-500-paracik-kazan/1647961",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -46507,7 +46507,7 @@
     {
      "id": "1218637",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-35-daha-az-ode-100-paracik-kazan/1218637",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -46571,7 +46571,7 @@
     {
      "id": "1672805",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-paracik-kazan/1672805",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -46640,7 +46640,7 @@
     {
      "id": "1677292",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-20-paracik-kazan/1677292",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -46704,7 +46704,7 @@
     {
      "id": "1666690",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-5-paracik-kazan/1666690",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -46768,7 +46768,7 @@
     {
      "id": "1689873",
      "url": "https://www.hopi.com.tr/kampanya/erken-rezervasyonlarinda-2-500-tl-daha-az-ode/1689873",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -46832,7 +46832,7 @@
     {
      "id": "1666570",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-5-paracik-kazan/1666570",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -46896,7 +46896,7 @@
     {
      "id": "1584285",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-1-paracik-kazan/1584285",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -46960,7 +46960,7 @@
     {
      "id": "1637912",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-5-paracik-kazan/1637912",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -47024,7 +47024,7 @@
     {
      "id": "1633682",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-5-paracik-kazan/1633682",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -47088,7 +47088,7 @@
     {
      "id": "1633682",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-5-paracik-kazan/1633682",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -47152,7 +47152,7 @@
     {
      "id": "1633583",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-5-paracik-kazan/1633583",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -47216,7 +47216,7 @@
     {
      "id": "1672902",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-4-paracik-kazan/1672902",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -47280,7 +47280,7 @@
     {
      "id": "1643772",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1643772",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -47344,7 +47344,7 @@
     {
      "id": "1637604",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-1-5-paracik-kazan/1637604",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -47413,7 +47413,7 @@
     {
      "id": "1685461",
      "url": "https://www.hopi.com.tr/kampanya/12-000-tl-ve-uzerine-1-750-tl-daha-az-ode/1685461",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -47478,7 +47478,7 @@
     {
      "id": "1668622",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-4-paracik-kazan/1668622",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -47542,7 +47542,7 @@
     {
      "id": "1670643",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-5-paracik-kazan/1670643",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -47606,7 +47606,7 @@
     {
      "id": "1588684",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-5-paracik-kazan/1588684",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -47672,7 +47672,7 @@
     {
      "id": "1623269",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-5-paracik-kazan/1623269",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -47737,7 +47737,7 @@
     {
      "id": "1654065",
      "url": "https://www.hopi.com.tr/kampanya/1-250-tl-alisveriste-50-paracik-kazan/1654065",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -47801,7 +47801,7 @@
     {
      "id": "1588663",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-5-paracik-kazan/1588663",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -47865,7 +47865,7 @@
     {
      "id": "1670634",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1670634",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -47929,7 +47929,7 @@
     {
      "id": "1598722",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-1-5-paracik-kazan/1598722",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -47993,7 +47993,7 @@
     {
      "id": "1694002",
      "url": "https://www.hopi.com.tr/kampanya/2-000-tl-ve-uzerine-100-tl-daha-az-ode/1694002",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -48058,7 +48058,7 @@
     {
      "id": "1668608",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1668608",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -48132,7 +48132,7 @@
     {
      "id": "1683396",
      "url": "https://www.hopi.com.tr/kampanya/20-000-tl-ve-uzerine-1-000-tl-daha-az-ode/1683396",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -48197,7 +48197,7 @@
     {
      "id": "1673389",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-1-paracik-kazan/1673389",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -48261,7 +48261,7 @@
     {
      "id": "1668616",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1668616",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -48335,7 +48335,7 @@
     {
      "id": "1685267",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-2-000-tl-daha-az-ode/1685267",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -48400,7 +48400,7 @@
     {
      "id": "1590363",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-5-paracik-kazan/1590363",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -48464,7 +48464,7 @@
     {
      "id": "1672803",
      "url": "https://www.hopi.com.tr/kampanya/2-000-tl-ve-uzerine-300-tl-daha-az-ode/1672803",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -48529,7 +48529,7 @@
     {
      "id": "1689860",
      "url": "https://www.hopi.com.tr/kampanya/kayak-oteli-rezervasyonunda-2-500-tl-daha-az-ode/1689860",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -48593,7 +48593,7 @@
     {
      "id": "1553264",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-paracik-kazan/1553264",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -48657,7 +48657,7 @@
     {
      "id": "1687688",
      "url": "https://www.hopi.com.tr/kampanya/doga-otelleri-rezervasyonunda-1-000-tl-daha-az-ode/1687688",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -48721,7 +48721,7 @@
     {
      "id": "1685646",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-15-indirim-kazan/1685646",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -48783,7 +48783,7 @@
     {
      "id": "1681296",
      "url": "https://www.hopi.com.tr/kampanya/hediye-paraciklarinla-500-tl-daha-az-ode/1681296",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -48848,7 +48848,7 @@
     {
      "id": "1596564",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-5-paracik-kazan/1596564",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -48912,7 +48912,7 @@
     {
      "id": "1584686",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-5-paracik-kazan/1584686",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -48976,7 +48976,7 @@
     {
      "id": "1672678",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-1-5-paracik-kazan/1672678",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -49040,7 +49040,7 @@
     {
      "id": "1598643",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-5-paracik-kazan/1598643",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -49104,7 +49104,7 @@
     {
      "id": "1670659",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-1-5-paracik-kazan/1670659",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -49168,7 +49168,7 @@
     {
      "id": "1606945",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-paracik-kazan/1606945",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -49232,7 +49232,7 @@
     {
      "id": "1606945",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-paracik-kazan/1606945",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -49296,7 +49296,7 @@
     {
      "id": "1677239",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-5-paracik-kazan/1677239",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -49360,7 +49360,7 @@
     {
      "id": "1639885",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1639885",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -49435,7 +49435,7 @@
     {
      "id": "1683528",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-2-500-tl-daha-az-ode/1683528",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -49500,7 +49500,7 @@
     {
      "id": "1673581",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-5-paracik-kazan/1673581",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -49569,7 +49569,7 @@
     {
      "id": "1683540",
      "url": "https://www.hopi.com.tr/kampanya/8-000-tl-ve-uzerine-1-000-tl-daha-az-ode/1683540",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -49634,7 +49634,7 @@
     {
      "id": "1668614",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-1-5-paracik-kazan/1668614",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -49698,7 +49698,7 @@
     {
      "id": "1611038",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-4-paracik-kazan/1611038",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -49762,7 +49762,7 @@
     {
      "id": "1621253",
      "url": "https://www.hopi.com.tr/kampanya/ic-hatlarda-0-50-dis-hatlarda-20-paracik-kazan/1621253",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -49836,7 +49836,7 @@
     {
      "id": "1691963",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-2-000-tl-daha-az-ode/1691963",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -49901,7 +49901,7 @@
     {
      "id": "1675169",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1675169",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -49966,7 +49966,7 @@
     {
      "id": "1685558",
      "url": "https://www.hopi.com.tr/kampanya/arac-kiralamalarinda-20-indirime-ek-10-paracik-kazan/1685558",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -50031,7 +50031,7 @@
     {
      "id": "1679410",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-paracik-kazan/1679410",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -50095,7 +50095,7 @@
     {
      "id": "1687566",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-10-paracik-kazan/1687566",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -50159,7 +50159,7 @@
     {
      "id": "1668615",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-5-paracik-kazan/1668615",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -50223,7 +50223,7 @@
     {
      "id": "1668613",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1668613",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -50287,7 +50287,7 @@
     {
      "id": "1598376",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-0-80-paracik-kazan/1598376",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -50353,7 +50353,7 @@
     {
      "id": "1584475",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-5-paracik-kazan/1584475",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -50417,7 +50417,7 @@
     {
      "id": "1670656",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-4-paracik-kazan/1670656",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -50483,7 +50483,7 @@
     {
      "id": "1687395",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1687395",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -50547,7 +50547,7 @@
     {
      "id": "1672677",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-10-paracik-kazan/1672677",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -50611,7 +50611,7 @@
     {
      "id": "1604789",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1604789",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -50675,7 +50675,7 @@
     {
      "id": "1590323",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1590323",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -50739,7 +50739,7 @@
     {
      "id": "1687747",
      "url": "https://www.hopi.com.tr/kampanya/doga-otelleri-rezervasyonunda-500-tl-daha-az-ode/1687747",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -50803,7 +50803,7 @@
     {
      "id": "1666555",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-paracik-kazan/1666555",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -50867,7 +50867,7 @@
     {
      "id": "1637658",
      "url": "https://www.hopi.com.tr/kampanya/mudo-giyim-de-3-paracik-kazan/1637658",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -50931,7 +50931,7 @@
     {
      "id": "1677240",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-10-paracik-kazan/1677240",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -50997,7 +50997,7 @@
     {
      "id": "1598685",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1598685",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -51066,7 +51066,7 @@
     {
      "id": "1673450",
      "url": "https://www.hopi.com.tr/kampanya/kadin-koleksiyonu-alisverislerinde-1-000-tl-daha-az-ode/1673450",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -51131,7 +51131,7 @@
     {
      "id": "1689825",
      "url": "https://www.hopi.com.tr/kampanya/5-000-tl-ve-uzerine-500-tl-daha-az-ode/1689825",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -51196,7 +51196,7 @@
     {
      "id": "1683192",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-5-paracik-kazan/1683192",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -51260,7 +51260,7 @@
     {
      "id": "1689414",
      "url": "https://www.hopi.com.tr/kampanya/yurt-disi-arac-kiralamalarinda-15-daha-az-ode/1689414",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -51324,7 +51324,7 @@
     {
      "id": "1666683",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-1-5-paracik-kazan/1666683",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -51388,7 +51388,7 @@
     {
      "id": "1670752",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-1-paracik-kazan/1670752",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -51452,7 +51452,7 @@
     {
      "id": "1611042",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1611042",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -51516,7 +51516,7 @@
     {
      "id": "1681502",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1681502",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -51580,7 +51580,7 @@
     {
      "id": "1685586",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-1-5-paracik-kazan/1685586",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -51645,7 +51645,7 @@
     {
      "id": "1555310",
      "url": "https://www.hopi.com.tr/kampanya/200-tl-ve-uzerine-50-tl-daha-az-ode/1555310",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -51710,7 +51710,7 @@
     {
      "id": "1590341",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-5-paracik-kazan/1590341",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -51774,7 +51774,7 @@
     {
      "id": "1637690",
      "url": "https://www.hopi.com.tr/kampanya/mudo-concept-te-3-paracik-kazan/1637690",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -51838,7 +51838,7 @@
     {
      "id": "1580313",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-5-paracik-kazan/1580313",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -51902,7 +51902,7 @@
     {
      "id": "1683191",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-5-paracik-kazan/1683191",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -51966,7 +51966,7 @@
     {
      "id": "1518812",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1518812",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -52030,7 +52030,7 @@
     {
      "id": "1518812",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1518812",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -52094,7 +52094,7 @@
     {
      "id": "1629577",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-3-paracik-kazan/1629577",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -52158,7 +52158,7 @@
     {
      "id": "1673580",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-2-5-paracik-kazan/1673580",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -52222,7 +52222,7 @@
     {
      "id": "1586618",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-4-paracik-kazan/1586618",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -52286,7 +52286,7 @@
     {
      "id": "1687539",
      "url": "https://www.hopi.com.tr/kampanya/ders-paketi-satin-almadan-once-tikla-15-paracik-kazan/1687539",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -52350,7 +52350,7 @@
     {
      "id": "1685568",
      "url": "https://www.hopi.com.tr/kampanya/alisveristen-once-tikla-1-5-paracik-kazan/1685568",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -52414,7 +52414,7 @@
     {
      "id": "1687440",
      "url": "https://www.hopi.com.tr/kampanya/bkm-kitap-ta-tum-indirimlere-ek-5-paracik-kazan/1687440",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -52478,7 +52478,7 @@
     {
      "id": "1685380",
      "url": "https://www.hopi.com.tr/kampanya/2-000-tl-alisveriste-300-paracik-kazan/1685380",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -52544,7 +52544,7 @@
     {
      "id": "1696112",
      "url": "https://www.hopi.com.tr/kampanya/alisverisinde-20-paracik-kazan/1696112",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -52608,7 +52608,7 @@
     {
      "id": "1692003",
      "url": "https://www.hopi.com.tr/kampanya/10-000-tl-ve-uzerinde-500-tl-daha-az-ode/1692003",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -52673,7 +52673,7 @@
     {
      "id": "1694055",
      "url": "https://www.hopi.com.tr/kampanya/alisverisinde-20-daha-az-ode/1694055",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -52736,7 +52736,7 @@
     {
      "id": "1689967",
      "url": "https://www.hopi.com.tr/kampanya/alisverisinde-15-paracik-kazan/1689967",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -52811,7 +52811,7 @@
     {
      "id": "1694044",
      "url": "https://www.hopi.com.tr/kampanya/10-000-tl-ve-uzerine-1-000-tl-daha-az-ode/1694044",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -52876,7 +52876,7 @@
     {
      "id": "1696079",
      "url": "https://www.hopi.com.tr/kampanya/1-500-tl-ve-uzeri-alisverisinde-15-daha-az-ode/1696079",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -52938,7 +52938,7 @@
     {
      "id": "1689958",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-5-paracik-kazan/1689958",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -53002,7 +53002,7 @@
     {
      "id": "1696078",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-500-tl-daha-az-ode/1696078",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -53068,7 +53068,7 @@
     {
      "id": "1694010",
      "url": "https://www.hopi.com.tr/kampanya/alisverisinde-7-paracik-kazan/1694010",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -53132,7 +53132,7 @@
     {
      "id": "1689922",
      "url": "https://www.hopi.com.tr/kampanya/2-000-tl-ve-uzeri-alisverisinde-25-daha-az-ode/1689922",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -53195,7 +53195,7 @@
     {
      "id": "1689921",
      "url": "https://www.hopi.com.tr/kampanya/alisverisinde-10-paracik-kazan/1689921",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -53259,7 +53259,7 @@
     {
      "id": "1689920",
      "url": "https://www.hopi.com.tr/kampanya/1-500-tl-ve-uzeri-alisverisinde-15-paracik-kazan/1689920",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -53324,7 +53324,7 @@
     {
      "id": "1696049",
      "url": "https://www.hopi.com.tr/kampanya/alisverisinde-15-paracik-kazan/1696049",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -53388,7 +53388,7 @@
     {
      "id": "1691953",
      "url": "https://www.hopi.com.tr/kampanya/2-000-tl-ve-uzeri-alisverisinde-25-daha-az-ode/1691953",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -53451,7 +53451,7 @@
     {
      "id": "1696046",
      "url": "https://www.hopi.com.tr/kampanya/alisverisinde-10-paracik-kazan/1696046",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -53515,7 +53515,7 @@
     {
      "id": "1689915",
      "url": "https://www.hopi.com.tr/kampanya/1-400-tl-ve-uzeri-alisverisinde-300-tl-daha-az-ode/1689915",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -53577,7 +53577,7 @@
     {
      "id": "1689913",
      "url": "https://www.hopi.com.tr/kampanya/alisverisinde-12-daha-az-ode/1689913",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -53645,7 +53645,7 @@
     {
      "id": "1696041",
      "url": "https://www.hopi.com.tr/kampanya/5-000-tl-alisverisinde-40-paracik-kazan/1696041",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -53729,7 +53729,7 @@
     {
      "id": "1685649",
      "url": "https://www.hopi.com.tr/kampanya/30-000-tl-ve-uzerine-4-500-tl-daha-az-ode/1685649",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -53795,7 +53795,7 @@
     {
      "id": "1690013",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-10-daha-az-ode/1690013",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -53858,7 +53858,7 @@
     {
      "id": "1690002",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-35-daha-az-ode-2-paracik-kazan/1690002",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -53924,7 +53924,7 @@
     {
      "id": "1689997",
      "url": "https://www.hopi.com.tr/kampanya/20-000-tl-ve-uzerine-1-000-tl-daha-az-ode/1689997",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -53990,7 +53990,7 @@
     {
      "id": "1692036",
      "url": "https://www.hopi.com.tr/kampanya/30-000-tl-ve-uzerine-1-000-tl-daha-az-ode/1692036",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -54065,7 +54065,7 @@
     {
      "id": "1694133",
      "url": "https://www.hopi.com.tr/kampanya/15-000-tl-ve-uzerine-750-tl-daha-az-ode/1694133",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -54131,7 +54131,7 @@
     {
      "id": "1696168",
      "url": "https://www.hopi.com.tr/kampanya/yolculuklarinda-35-daha-az-ode-5-paracik-kazan/1696168",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -54197,7 +54197,7 @@
     {
      "id": "1692073",
      "url": "https://www.hopi.com.tr/kampanya/cruise-rezervasyonlarinda-1-500-paracik-kazan/1692073",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -54267,7 +54267,7 @@
     {
      "id": "1694123",
      "url": "https://www.hopi.com.tr/kampanya/6-000-tl-ve-uzerine-600-tl-daha-az-ode/1694123",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -54334,7 +54334,7 @@
     {
      "id": "1692075",
      "url": "https://www.hopi.com.tr/kampanya/erken-rezervasyonlarinda-2-500-paracik-kazan/1692075",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -54400,7 +54400,7 @@
     {
      "id": "1692076",
      "url": "https://www.hopi.com.tr/kampanya/yurt-ici-rezervasyonlarinda-2-750-paracik-kazan/1692076",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -54465,7 +54465,7 @@
     {
      "id": "1694124",
      "url": "https://www.hopi.com.tr/kampanya/6-000-tl-alisveriste-600-tl-daha-az-ode/1694124",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -54530,7 +54530,7 @@
     {
      "id": "1696192",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-10-daha-az-ode/1696192",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -54595,7 +54595,7 @@
     {
      "id": "1696196",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-20-daha-az-ode/1696196",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [],
@@ -54658,7 +54658,7 @@
     {
      "id": "1696197",
      "url": "https://www.hopi.com.tr/kampanya/alisverislerinde-5-paracik-kazan/1696197",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -54723,7 +54723,7 @@
     {
      "id": "1696185",
      "url": "https://www.hopi.com.tr/kampanya/3-000-tl-alisveriste-300-tl-daha-az-ode/1696185",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -54793,7 +54793,7 @@
     {
      "id": "1692062",
      "url": "https://www.hopi.com.tr/kampanya/10-000-tl-ve-uzerine-1-000-tl-daha-az-ode/1692062",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -54864,7 +54864,7 @@
     {
      "id": "kampanyalar#V5RSY5LQIN22RS9QYLURERYZEI9QJYBX",
      "url": "https://www.chippin.com/kampanyalar#V5RSY5LQIN22RS9QYLURERYZEI9QJYBX",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -54930,7 +54930,7 @@
     {
      "id": "kampanyalar#JVONN66M6SHWI26HJ2B54FLPKZCYX46R",
      "url": "https://www.chippin.com/kampanyalar#JVONN66M6SHWI26HJ2B54FLPKZCYX46R",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -54994,7 +54994,7 @@
     {
      "id": "kampanyalar#OZESI1DMUWX74MUKGRA4MCCSC16FESMF",
      "url": "https://www.chippin.com/kampanyalar#OZESI1DMUWX74MUKGRA4MCCSC16FESMF",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -55058,7 +55058,7 @@
     {
      "id": "kampanyalar#DVJ009T6FBJDUR1227S13JT3484YTWTR",
      "url": "https://www.chippin.com/kampanyalar#DVJ009T6FBJDUR1227S13JT3484YTWTR",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -55127,7 +55127,7 @@
     {
      "id": "kampanyalar#TJIB0HR05DVQD47L46277MXXBHTOV67R",
      "url": "https://www.chippin.com/kampanyalar#TJIB0HR05DVQD47L46277MXXBHTOV67R",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -55192,7 +55192,7 @@
     {
      "id": "kampanyalar#AY06PDRBLY3MZ1GBBRIC4Y3GYK3Q70AT",
      "url": "https://www.chippin.com/kampanyalar#AY06PDRBLY3MZ1GBBRIC4Y3GYK3Q70AT",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -55257,7 +55257,7 @@
     {
      "id": "kampanyalar#H1O7PQB5BAWURUKRX9E8MGWCLGX9B63C",
      "url": "https://www.chippin.com/kampanyalar#H1O7PQB5BAWURUKRX9E8MGWCLGX9B63C",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -55321,7 +55321,7 @@
     {
      "id": "kampanyalar#7B524AMADXLPOWOTUZPCMRO482HMG5Q8",
      "url": "https://www.chippin.com/kampanyalar#7B524AMADXLPOWOTUZPCMRO482HMG5Q8",
-     "seen_at": "2027-01-01"
+     "seen_at": "2027-01-02"
     }
    ],
    "notes": [
@@ -56328,6 +56328,22 @@
   {
    "title": "Flormar mağazalarında Hopi müşterilerine özel All I Want Kıvrım & Hacim Veren Maskara 399 TL!",
    "url": "https://www.hopi.com.tr/kampanya/all-i-want-kivrim-hacim-veren-maskara-399-tl/1696150"
+  },
+  {
+   "title": "Mudo'da her ödemede %2 ChipPuan hediye",
+   "url": "https://www.chippin.com/kampanyalar#4M1Q86I85F4NH8BE0ZOZKVFL7OP82NRF"
+  },
+  {
+   "title": "Mudo Concept'te her ödemede %2 ChipPuan hediye",
+   "url": "https://www.chippin.com/kampanyalar#GTBNQCJUVZYTSNVW2KNTFXPNYXSXEW3E"
+  },
+  {
+   "title": "Mudo Home'da her ödemede %2 ChipPuan hediye",
+   "url": "https://www.chippin.com/kampanyalar#TF19T440N036UXWDILSN9163DWEAUZRU"
+  },
+  {
+   "title": "Royal Canin Online'da 3.000 TL üzeri alışverişler için indirim kodu",
+   "url": "https://www.chippin.com/kampanyalar#E2KM4EUOTCSHSPFQLCR92UJ6K59EIHUR"
   }
  ]
 }
